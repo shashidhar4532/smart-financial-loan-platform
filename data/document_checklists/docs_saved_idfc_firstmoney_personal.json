@@ -1,0 +1,40 @@
+{
+  "id": "docs_saved_idfc_firstmoney_personal",
+  "category": "personal",
+  "lender": "IDFC FIRST Bank",
+  "product_ids": [
+    "idfc_firstmoney_personal"
+  ],
+  "scope": "personal",
+  "caveat": "digital_only",
+  "caveat_evidence": "You don’t need to upload any documents during the application process.",
+  "items": [
+    {
+      "id": "pan_aadhaar",
+      "labels": {
+        "en": "PAN and Aadhaar details",
+        "hi": "पैन और आधार विवरण",
+        "kn": "ಪ್ಯಾನ್ ಮತ್ತು ಆಧಾರ್ ವಿವರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Aadhaar and PAN number for application"
+    },
+    {
+      "id": "physical_pan",
+      "labels": {
+        "en": "Physical PAN card for video KYC",
+        "hi": "वीडियो KYC के लिए मूल पैन कार्ड",
+        "kn": "ವೀಡಿಯೊ KYC ಗಾಗಿ ಭೌತಿಕ ಪ್ಯಾನ್ ಕಾರ್ಡ್"
+      },
+      "condition": "all",
+      "evidence": "Physical PAN card to be displayed during the video KYC"
+    }
+  ],
+  "source": {
+    "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan",
+    "retrieved_at_utc": "2026-11-17T06:41:30.015289+00:00",
+    "source_file": "data/raw/multi_category/monthly_076b803cd627d4b4_20261117T064130Z.html",
+    "sha256": "7b1c17da87041495e8e5bd11375fa956051b4daf7304b4257d43eb427c176609"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.379229+00:00"
+}

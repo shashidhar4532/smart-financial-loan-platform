@@ -1,0 +1,55 @@
+{
+  "schema_version": "category-v1",
+  "id": "dhanlaxmi_dhanam_personal",
+  "category": "personal",
+  "lender": "Dhanlaxmi Bank",
+  "product_name": "Dhanam Personal Loan",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "processing_fee": {
+      "percentage": null,
+      "minimum_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_amount",
+      "operator": "confirmation",
+      "value": null,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Dhanam Personal Loan",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.dhan.bank.in/pdf/Pricing-of-Loan-products-effective-from-01-Jul-2026.pdf",
+      "final_url": "https://www.dhan.bank.in/pdf/Pricing-of-Loan-products-effective-from-01-Jul-2026.pdf",
+      "retrieved_at_utc": "2026-11-16T17:32:45.801079+00:00",
+      "source_file": "data/raw/personal_expansion/dhanlaxmi_dhanam_personal_20261116T173245Z.pdf",
+      "sha256": "1536f4639dc9631a7b04d50edabdb3009214161ddce8bd330611401b2a816fc4",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "The official pricing PDF confirms a Dhanam Personal Loan rate grid by internal rating and tenure, but does not establish the borrower eligibility or amount limits.",
+    "This information-only record is excluded from automated eligibility and recommendations. No minimum across rating buckets is presented as a personalized starting rate.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

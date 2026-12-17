@@ -1,0 +1,30 @@
+{
+  "id": "docs_saved_union_personal_private",
+  "category": "personal",
+  "lender": "Union Bank of India",
+  "product_ids": [
+    "union_personal_private"
+  ],
+  "scope": "personal",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "salary",
+      "labels": {
+        "en": "Latest salary slip / salary certificate",
+        "hi": "नवीनतम वेतन पर्ची / वेतन प्रमाणपत्र",
+        "kn": "ಇತ್ತೀಚಿನ ವೇತನ ಚೀಟಿ / ವೇತನ ಪ್ರಮಾಣಪತ್ರ"
+      },
+      "condition": "salaried",
+      "evidence": "submit their latest salary slips"
+    }
+  ],
+  "source": {
+    "url": "https://www.unionbankofindia.bank.in/en/details/union-personal-scheme-for-salaried-individual-other-than-government-employees",
+    "retrieved_at_utc": "2026-11-17T06:42:09.384039+00:00",
+    "source_file": "data/raw/multi_category/monthly_3d7fd23910e9a6e6_20261117T064209Z.html",
+    "sha256": "946b3a8cf0adb233ef01888f129c5fedf977456bb7620909ea2e81bc1991cac8"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.399227+00:00"
+}

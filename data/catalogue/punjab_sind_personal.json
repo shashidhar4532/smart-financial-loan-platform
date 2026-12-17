@@ -1,0 +1,75 @@
+{
+  "schema_version": "category-v1",
+  "id": "punjab_sind_personal",
+  "category": "personal",
+  "lender": "Punjab & Sind Bank",
+  "product_name": "PSB Personal Loan",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": 2000000
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 84
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "processing_fee": {
+      "percentage": null,
+      "minimum_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 21,
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Minimum Entry Age: 21 years",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 84,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Maximum repayment period would be 84 months",
+      "source_index": 0
+    },
+    {
+      "field": "loan_amount",
+      "operator": "max",
+      "value": 2000000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Max 20.00 Lakh",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.punjabandsind.bank.in/content/psbpersonal-loan",
+      "final_url": "https://www.punjabandsind.bank.in/content/psbpersonal-loan",
+      "retrieved_at_utc": "2026-11-17T06:41:44.162766+00:00",
+      "source_file": "data/raw/multi_category/monthly_eb9e20d581833cd9_20261117T064144Z.html",
+      "sha256": "e7f3bb25c1b4b396190d4ec750615a8fac188360840b53dffc548d996030ee22",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "Employer, salary-account history, pensioner status and guarantee conditions vary. Source minimum-amount wording and retirement-linked limits require confirmation.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

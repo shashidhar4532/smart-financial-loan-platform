@@ -1,0 +1,127 @@
+{
+  "schema_version": "category-v1",
+  "id": "union_education",
+  "category": "education",
+  "lender": "Union Bank of India",
+  "product_name": "Union Special Education Loan (premier abroad, Category A)",
+  "repayment_type": "deferred_emi",
+  "sources": [
+    {
+      "url": "https://www.unionbankofindia.bank.in/en/details/special-union-education-loan-schemes-for-premier-institute-abroad-studies",
+      "final_url": "https://www.unionbankofindia.bank.in/en/details/special-union-education-loan-schemes-for-premier-institute-abroad-studies",
+      "retrieved_at_utc": "2026-11-17T06:38:53.884056+00:00",
+      "source_file": "data/raw/multi_category/monthly_dee0ca24ac4336af_20261117T063853Z.html",
+      "sha256": "5cab84c35371c734bb484e78eb82e316992fe9566b9f704475aa1e1e04c3daa0",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    },
+    {
+      "url": "https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf",
+      "final_url": "https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf",
+      "retrieved_at_utc": "2026-11-17T06:38:55.172615+00:00",
+      "source_file": "data/raw/multi_category/monthly_f93017b0c3bae064_20261117T063855Z.pdf",
+      "sha256": "379b05874753f5f8507e59566c57b54438dc9cc9b417170b51bd157915e32187",
+      "fetch_method": "public_pdf",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": 750000,
+      "max": 15000000,
+      "status": "partially_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "interest_rate": {
+      "starting_rate": 8.5,
+      "maximum_rate": 9.5,
+      "rate_type": "floating",
+      "quote_type": "published_range",
+      "personalized": false,
+      "status": "published",
+      "original_text": "Rate of Interest for Cat ‘A’ Institute : Quantum of Loan Collateral Coverage Rate of Interest Effective ROI Up to Rs. 40 Lakh Without Collateral EBLR + 1.25% 9.50% Up to Rs.150.00 Lakh 50% Up to <100% Collateral EBLR + 0.50% 8.75% 100% and above Collateral EBLR + 0.25% 8.50%",
+      "source_index": 1,
+      "conditions": "Category A only: 9.50% unsecured up to ₹40 lakh; 8.75% for 50–<100% collateral; 8.50% for ≥100% collateral, subject to the scheme."
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 180,
+      "status": "partially_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    }
+  },
+  "rules": [
+    {
+      "field": "indian_national",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "The student should be an Indian National",
+      "label": "Indian nationality",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "admission_secured",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "Secured admission in full time Post Graduate Courses",
+      "label": "Admission secured",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "co_borrower_available",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "Either of the parents or spouse to be made co-applicant / guarantor",
+      "label": "Co-applicant available",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_amount",
+      "operator": "min",
+      "value": 750000.0,
+      "source_index": 0,
+      "evidence": "Minimum : Rs.7.50 Lakhs",
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_amount",
+      "operator": "max",
+      "value": 15000000.0,
+      "source_index": 0,
+      "evidence": "Maximum : Rs.150.00 Lakhs",
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 180.0,
+      "source_index": 0,
+      "evidence": "180 months /15 years (After moratorium period)",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Category A premier overseas full-time postgraduate program only; the named university/course must appear on the lender list. Category B/C terms are not used.",
+    "Co-borrower/guarantor credit history, margin, collateral and accrued course-plus-one-year interest require lender assessment. Student credit score is not substituted for the co-borrower score."
+  ],
+  "documents": {}
+}

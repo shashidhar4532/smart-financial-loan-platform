@@ -1,0 +1,42 @@
+[
+  {
+    "id": "sbi_yono_home",
+    "success": true,
+    "rules": 4
+  },
+  {
+    "id": "sbi_student_education",
+    "success": true,
+    "rules": 3
+  },
+  {
+    "id": "sbi_new_car_vehicle",
+    "success": true,
+    "rules": 4
+  },
+  {
+    "id": "sbi_gold_emi",
+    "success": true,
+    "rules": 3
+  },
+  {
+    "id": "icici_home",
+    "success": true,
+    "rules": 2
+  },
+  {
+    "id": "icici_education",
+    "success": true,
+    "rules": 3
+  },
+  {
+    "id": "icici_car_vehicle",
+    "success": true,
+    "rules": 2
+  },
+  {
+    "id": "icici_gold",
+    "success": true,
+    "rules": 1
+  }
+]

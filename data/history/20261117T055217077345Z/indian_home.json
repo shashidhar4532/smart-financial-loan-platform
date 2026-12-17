@@ -1,0 +1,79 @@
+{
+  "id": "indian_home",
+  "category": "home",
+  "lender": "Indian Bank",
+  "product_ids": [
+    "indian_home"
+  ],
+  "scope": "home_purpose",
+  "caveat": null,
+  "items": [
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Applicants generally need identity proof"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "address proof, income proof"
+    },
+    {
+      "id": "income",
+      "labels": {
+        "en": "Income proof",
+        "hi": "आय प्रमाण",
+        "kn": "ಆದಾಯದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "income proof, bank statements"
+    },
+    {
+      "id": "bank",
+      "labels": {
+        "en": "Bank statements",
+        "hi": "बैंक विवरण",
+        "kn": "ಬ್ಯಾಂಕ್ ವಿವರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "bank statements, property documents"
+    },
+    {
+      "id": "property",
+      "labels": {
+        "en": "Property-related documents",
+        "hi": "संपत्ति संबंधी दस्तावेज़",
+        "kn": "ಆಸ್ತಿಗೆ ಸಂಬಂಧಿಸಿದ ದಾಖಲೆಗಳು"
+      },
+      "condition": "property_purpose",
+      "evidence": "property documents, passport-size photographs"
+    },
+    {
+      "id": "photos",
+      "labels": {
+        "en": "Passport-size photographs",
+        "hi": "पासपोर्ट आकार के फ़ोटो",
+        "kn": "ಪಾಸ್‌ಪೋರ್ಟ್ ಗಾತ್ರದ ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "passport-size photographs"
+    }
+  ],
+  "source": {
+    "url": "https://indianbank.bank.in/en/ib-home-loan",
+    "retrieved_at_utc": "2026-11-16T18:34:03.593207+00:00",
+    "source_file": "data/raw/multi_category/indian_home_20261116T183403Z.html",
+    "sha256": "8e51e862d40d89a152face7b3a39e41656b1875d582c6641daee7d182584eb49"
+  },
+  "reviewed_at_utc": "2026-11-17T05:48:34.552035+00:00"
+}

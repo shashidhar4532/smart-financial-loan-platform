@@ -1,0 +1,90 @@
+{
+  "id": "docs_saved_bandhan_personal",
+  "category": "personal",
+  "lender": "Bandhan Bank",
+  "product_ids": [
+    "bandhan_personal"
+  ],
+  "scope": "personal",
+  "caveat": "preapproved",
+  "caveat_evidence": "Not applicable for online application basis pre-qualified offer",
+  "items": [
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Identity & address proof - passport/driving license"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Identity & address proof - passport/driving license"
+    },
+    {
+      "id": "photos",
+      "labels": {
+        "en": "Passport-size photographs",
+        "hi": "पासपोर्ट आकार के फ़ोटो",
+        "kn": "ಪಾಸ್‌ಪೋರ್ಟ್ ಗಾತ್ರದ ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "One recent photograph"
+    },
+    {
+      "id": "salary3",
+      "labels": {
+        "en": "Latest 3 salary slips",
+        "hi": "नवीनतम 3 वेतन पर्चियाँ",
+        "kn": "ಇತ್ತೀಚಿನ 3 ವೇತನ ಚೀಟಿಗಳು"
+      },
+      "condition": "salaried",
+      "evidence": "Last three months' salary slip & salary account statement for salaried"
+    },
+    {
+      "id": "bank3",
+      "labels": {
+        "en": "Last 3 months’ bank statements",
+        "hi": "पिछले 3 महीनों का बैंक विवरण",
+        "kn": "ಕಳೆದ 3 ತಿಂಗಳ ಬ್ಯಾಂಕ್ ವಿವರಗಳು"
+      },
+      "condition": "salaried",
+      "evidence": "Last three months' salary slip & salary account statement for salaried"
+    },
+    {
+      "id": "bank12",
+      "labels": {
+        "en": "Last 12 months’ bank statements",
+        "hi": "पिछले 12 महीनों का बैंक विवरण",
+        "kn": "ಕಳೆದ 12 ತಿಂಗಳ ಬ್ಯಾಂಕ್ ವಿವರಗಳು"
+      },
+      "condition": "self_employed",
+      "evidence": "last 12 months main business account statement for self-employed"
+    },
+    {
+      "id": "itr",
+      "labels": {
+        "en": "Income-tax returns, as requested for the applicant",
+        "hi": "आवेदक के लिए माँगे गए आयकर रिटर्न",
+        "kn": "ಅರ್ಜಿದಾರರಿಗೆ ಕೇಳಿರುವ ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್‌ಗಳು"
+      },
+      "condition": "self_employed",
+      "evidence": "ITR with computation & last 12 months"
+    }
+  ],
+  "source": {
+    "url": "https://www.bandhan.bank.in/bandhan-personal-loan",
+    "retrieved_at_utc": "2026-11-17T06:39:22.461698+00:00",
+    "source_file": "data/raw/multi_category/monthly_981a6dd7614c4423_20261117T063922Z.html",
+    "sha256": "7f64605f2be9a43e558459bba7f5c7d0f4bfbed28516a22a05b55b8d651e6fa1"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.327714+00:00"
+}

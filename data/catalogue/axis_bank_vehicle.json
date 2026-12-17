@@ -1,0 +1,90 @@
+{
+  "schema_version": "category-v1",
+  "id": "axis_bank_vehicle",
+  "category": "vehicle",
+  "lender": "Axis Bank",
+  "product_name": "Axis Bank New Car Loan",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://www.axis.bank.in/loans/car-loan",
+      "final_url": "https://www.axis.bank.in/loans/car-loan",
+      "retrieved_at_utc": "2026-11-17T06:42:11.525996+00:00",
+      "source_file": "data/raw/multi_category/monthly_f081b2134492569c_20261117T064211Z.html",
+      "sha256": "489ad4f8699ee86ed143984a1cf1d1d4e2cc2f051a4f8cfacae012f2c3edb8a6",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": 100000,
+      "max": null,
+      "status": "partially_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "interest_rate": {
+      "starting_rate": 8.85,
+      "maximum_rate": 11.7,
+      "rate_type": "fixed",
+      "quote_type": "published_range",
+      "personalized": false,
+      "status": "published",
+      "original_text": "Effective ROI Range (per annum) 8.85% - 11.70%",
+      "source_index": 0
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 84,
+      "status": "partially_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "processing_fee": {
+      "percentage": 2,
+      "fixed_amount": null,
+      "maximum_amount": null,
+      "fee_type": "up_to",
+      "taxes_excluded": true,
+      "status": "published",
+      "original_text": "Processing Fee Upto 2% of the loan amount + GST",
+      "source_index": 0
+    }
+  },
+  "rules": [
+    {
+      "field": "vehicle_type",
+      "operator": "equals",
+      "value": "new_car",
+      "source_index": 0,
+      "evidence": "Axis Bank's New Car Loan facility",
+      "label": "Vehicle type",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_amount",
+      "operator": "min",
+      "value": 100000.0,
+      "source_index": 0,
+      "evidence": "Loan Amount ₹1 lakh onward",
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 84.0,
+      "source_index": 0,
+      "evidence": "Maximum Tenure Up to 7 years",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "New-car variant only; used cars and refinance have different terms. The calculator slider extends to eight years but the product maximum is seven.",
+    "Age limits depend on employment and age at maturity; annual-income thresholds depend on approved model. These are not replaced with a universal salary threshold. Dealer, valuation and credit assessment remain unresolved."
+  ],
+  "documents": {}
+}

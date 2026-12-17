@@ -1,0 +1,26 @@
+digraph G {
+      graph [bgcolor="white",pad=.35,nodesep=.4,ranksep=.65,fontname="Arial",fontsize=19,compound=true];
+      node [shape=box,style="rounded,filled",fillcolor="#EDF3FC",color="#486C96",penwidth=1.3,fontname="Arial",fontsize=17,margin=".19,.14"];
+      edge [color="#486C96",fontcolor="#34475F",fontname="Arial",fontsize=13,arrowsize=.8];
+      rankdir=TB;
+      
+  start [label="Receive category and profile",shape=oval];
+  input [label="Valid request?",shape=diamond];
+  error [label="Return input error\nRequest corrected values",fillcolor="#FFF5E6"];
+  load [label="Load candidate product and evidence"];
+  source [label="Sufficient source evidence?",shape=diamond];
+  insufficient [label="INSUFFICIENT SOURCE EVIDENCE\nDo not label as eligible",fillcolor="#FFF5E6"];
+  criteria [label="Evaluate applicable criteria\nPASS | FAIL | UNKNOWN | INFO"];
+  fail [label="Any applicable FAIL?",shape=diamond];
+  reject [label="NOT ELIGIBLE\nBased on published criteria",fillcolor="#FCEEEE"];
+  unknown [label="Any relevant UNKNOWN?",shape=diamond];
+  conditional [label="CONDITIONAL\nLender confirmation required",fillcolor="#FFF5E6"];
+  match [label="ELIGIBILITY CRITERIA MATCH",fillcolor="#E9F6F4"];
+  output [label="Return criterion reasons and provenance\nINFO never causes rejection\nA match is not loan approval"];
+  start -> input; input -> error [label="no"];input -> load [label="yes"];
+  load -> source;source -> insufficient [label="no"];source -> criteria [label="yes"];
+  criteria -> fail;fail -> reject [label="yes"];fail -> unknown [label="no"];
+  unknown -> conditional [label="yes"];unknown -> match [label="no"];
+  reject -> output;conditional -> output;match -> output;insufficient -> output;
+
+    }

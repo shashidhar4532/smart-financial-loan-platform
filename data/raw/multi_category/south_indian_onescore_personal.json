@@ -1,0 +1,12 @@
+{
+  "id": "south_indian_onescore_personal",
+  "lender": "South Indian Bank",
+  "product_name": "SIB-OneScore Personal Loan",
+  "url": "https://online.southindianbank.bank.in/OneScore/docs/",
+  "final_url": "https://online.southindianbank.bank.in/OneScore/docs/",
+  "retrieved_at_utc": "2026-11-17T06:41:48.361469+00:00",
+  "text": "Product Summary Product Summary â SIB-ONESCORE PERSONAL LOAN Type of Loan Unsecured Term Loan Purpose of the loan Any personal use (Purpose should not be for hoarding, speculation, or activity restricted by GOI or State Governments or local bodies.) Age Minimum -21 years Maximum- 56 years at the time of Personal Loan sanction Loan amount Rs 50000 â Rs 5,00,000 Loan Tenure Minimum- 6 months Maximum- 48 months Mode of availing loan Online mode through OneScore app Processing Fee 1% of Loan amount",
+  "source_file": "data/raw/multi_category/monthly_e6537b1c460b9cd7_20261117T064148Z.html",
+  "sha256": "4a5d620756f986c83cf9134c4644a32ccdcb13b602490f809cb7e094c11f9790",
+  "fetch_method": "public_html"
+}

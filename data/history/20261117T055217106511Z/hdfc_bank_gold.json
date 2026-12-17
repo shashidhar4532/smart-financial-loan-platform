@@ -1,0 +1,49 @@
+{
+  "id": "hdfc_bank_gold",
+  "category": "gold",
+  "lender": "HDFC Bank",
+  "product_ids": [
+    "hdfc_bank_gold"
+  ],
+  "scope": "gold",
+  "caveat": null,
+  "items": [
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Identity Proof Valid Passport Valid Driving Licence Voters’ ID Card Aadhaar Card issued by UIDAI"
+    },
+    {
+      "id": "pan_form60",
+      "labels": {
+        "en": "PAN card or Form 60, as applicable",
+        "hi": "पैन कार्ड या फॉर्म 60, जहाँ लागू हो",
+        "kn": "ಪ್ಯಾನ್ ಕಾರ್ಡ್ ಅಥವಾ ಫಾರ್ಮ್ 60, ಅನ್ವಯಿಸಿದಂತೆ"
+      },
+      "condition": "all",
+      "evidence": "PAN Card or Form 60"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Address Proof Valid Passport Valid Driving Licence Voters’ ID Card Aadhaar Card issued by UIDAI"
+    }
+  ],
+  "source": {
+    "url": "https://www.hdfc.bank.in/gold-loan",
+    "retrieved_at_utc": "2026-11-16T18:25:06.097275+00:00",
+    "source_file": "data/raw/multi_category/hdfc_bank_gold_20261116T182506Z.html",
+    "sha256": "b7bed05e6da275e90ff9b6b566fe678f68c7d15cfef7930d1e7ee7948e783d7c"
+  },
+  "reviewed_at_utc": "2026-11-17T05:48:34.578139+00:00"
+}

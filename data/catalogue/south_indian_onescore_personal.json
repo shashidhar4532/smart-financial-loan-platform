@@ -1,0 +1,107 @@
+{
+  "schema_version": "category-v1",
+  "id": "south_indian_onescore_personal",
+  "category": "personal",
+  "lender": "South Indian Bank",
+  "product_name": "SIB-OneScore Personal Loan",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": 50000,
+      "max": 500000
+    },
+    "tenure": {
+      "min_months": 6,
+      "max_months": 48
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "processing_fee": {
+      "percentage": 1.0,
+      "minimum_amount": null,
+      "maximum_amount": null,
+      "original_text": "Processing Fee 1% of Loan amount"
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 21,
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Minimum -21 years",
+      "source_index": 0
+    },
+    {
+      "field": "age",
+      "operator": "max",
+      "value": 56,
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Maximum- 56 years",
+      "source_index": 0
+    },
+    {
+      "field": "loan_amount",
+      "operator": "min",
+      "value": 50000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Loan amount Rs 50000",
+      "source_index": 0
+    },
+    {
+      "field": "loan_amount",
+      "operator": "max",
+      "value": 500000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Rs 5,00,000",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "min",
+      "value": 6,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Minimum- 6 months",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 48,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Maximum- 48 months",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://online.southindianbank.bank.in/OneScore/docs/",
+      "final_url": "https://online.southindianbank.bank.in/OneScore/docs/",
+      "retrieved_at_utc": "2026-11-17T06:41:48.361469+00:00",
+      "source_file": "data/raw/multi_category/monthly_e6537b1c460b9cd7_20261117T064148Z.html",
+      "sha256": "4a5d620756f986c83cf9134c4644a32ccdcb13b602490f809cb7e094c11f9790",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "This is specifically the SIB-OneScore partner-channel product, not every South Indian Bank personal-loan scheme.",
+    "Channel/offer eligibility, income and internal credit criteria require confirmation. The product summary does not establish an interest rate.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

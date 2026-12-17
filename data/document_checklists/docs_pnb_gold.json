@@ -1,0 +1,31 @@
+{
+  "id": "docs_pnb_gold",
+  "category": "gold",
+  "lender": "Punjab National Bank",
+  "product_ids": [
+    "pnb_gold_bullet",
+    "pnb_gold_emi"
+  ],
+  "scope": "gold",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "gold_application",
+      "labels": {
+        "en": "Application for loan against gold jewellery / ornaments (Annexure B)",
+        "hi": "स्वर्ण आभूषण ऋण का आवेदन (अनुलग्नक B)",
+        "kn": "ಚಿನ್ನದ ಆಭರಣಗಳ ಸಾಲದ ಅರ್ಜಿ (ಅನುಬಂಧ B)"
+      },
+      "condition": "all",
+      "evidence": "Application for Loan against Gold Jewellery / Ornaments Annexure-B."
+    }
+  ],
+  "source": {
+    "url": "https://pnb.bank.in/checklist.html",
+    "retrieved_at_utc": "2026-11-17T06:43:48.619093+00:00",
+    "source_file": "data/raw/multi_category/monthly_509426e3011c7d02_20261117T064348Z.html",
+    "sha256": "6f2fdf777dc215239a1a4dec373291710eadc832ff78b62885025dc91d8e45dc"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.472750+00:00"
+}

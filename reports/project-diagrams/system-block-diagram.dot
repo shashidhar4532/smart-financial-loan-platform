@@ -1,0 +1,24 @@
+digraph G {
+      graph [bgcolor="white",pad=.35,nodesep=.4,ranksep=.65,fontname="Arial",fontsize=19,compound=true];
+      node [shape=box,style="rounded,filled",fillcolor="#EDF3FC",color="#486C96",penwidth=1.3,fontname="Arial",fontsize=17,margin=".19,.14"];
+      edge [color="#486C96",fontcolor="#34475F",fontname="Arial",fontsize=13,arrowsize=.8];
+      rankdir=TB;
+      
+  borrower [label="Borrower",shape=oval];
+  app [label="Android application\nForms | Search | Chat | Comparison"];
+  api [label="Express REST API\nValidation | Orchestration | Security"];
+  python [label="Python / FastAPI\nEligibility | EMI | Ranking | Model"];
+  catalogue [label="Reviewed catalogue\nLocal JSON / optional MongoDB",shape=cylinder];
+  sources [label="Official lender pages and PDFs",shape=folder];
+  pipeline [label="Collection and normalization\nEvidence validation | Refresh"];
+  evidence [label="Source evidence and history",shape=cylinder];
+  borrower -> app [label="requests / profile"];
+  app -> api [label="REST / JSON",dir=both]; api -> python [label="financial requests",dir=both];
+  catalogue -> api [label="published terms"];
+  catalogue -> python [label="reviewed rules"];
+  sources -> pipeline [label="HTML / PDF evidence"];
+  pipeline -> catalogue [label="validated products"];
+  pipeline -> evidence [label="hashes / dates / snapshots"];
+  {rank=same;api;catalogue;} {rank=same;pipeline;evidence;}
+
+    }

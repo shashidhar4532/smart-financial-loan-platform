@@ -1,0 +1,252 @@
+[
+  {
+    "id": "docs_sbi_personal",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_hdfc_personal",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "canara_home",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "indian_home",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "canara_education",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "indian_education",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "canara_vehicle",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "indian_vehicle",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "hdfc_bank_gold",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "axis_bank_home",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "bank_of_baroda_home",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "bank_of_baroda_education",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "axis_bank_education",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "hdfc_bank_education",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "axis_bank_vehicle",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "bank_of_baroda_vehicle",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_icici_gold",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_sbi_gold",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_icici_personal",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_axis_personal",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_bob_personal",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_kotak_personal",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_canara_personal",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_saved_bandhan_personal",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_saved_bank_of_maharashtra_personal",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_saved_canara_ready_cash",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_saved_city_union_pqpl_personal",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_saved_federal_digital_personal",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_saved_idbi_personal",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_saved_idfc_firstmoney_personal",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_saved_indian_bank_salary",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_saved_indusind_personal",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_saved_rbl_personal",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_saved_union_personal_private",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_saved_icici_education",
+    "success": true,
+    "items": 4
+  },
+  {
+    "id": "docs_saved_sbi_student_education",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_saved_sbi_new_car_vehicle",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_saved_hdfc_home",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_saved_indian_gold_bullet",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_icici_home",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_union_home",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_union_vehicle",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_icici_vehicle",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_pnb_home",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_pnb_education",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_saved_kvb_unsecured_personal",
+    "success": true,
+    "items": 1
+  },
+  {
+    "id": "docs_iob_personal",
+    "success": true,
+    "items": 3
+  },
+  {
+    "id": "docs_uco_personal",
+    "success": true,
+    "items": 9
+  },
+  {
+    "id": "docs_union_education",
+    "success": true,
+    "unchanged": true
+  },
+  {
+    "id": "docs_pnb_gold",
+    "success": true,
+    "unchanged": true
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "id": "axis_bank_education",
+  "category": "education",
+  "lender": "Axis Bank",
+  "product_ids": [
+    "axis_bank_education"
+  ],
+  "scope": "education",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "kyc",
+      "labels": {
+        "en": "Applicant and co-applicant KYC documents, as applicable",
+        "hi": "आवेदक और सह-आवेदक के KYC दस्तावेज़, जहाँ लागू हों",
+        "kn": "ಅರ್ಜಿದಾರ ಮತ್ತು ಸಹ ಅರ್ಜಿದಾರರ KYC ದಾಖಲೆಗಳು, ಅನ್ವಯಿಸಿದಂತೆ"
+      },
+      "condition": "all",
+      "evidence": "Student/Applicant: KYC documents (Aadhaar, PAN, Voter ID, Driving license, etc."
+    },
+    {
+      "id": "admission",
+      "labels": {
+        "en": "Admission / offer letter",
+        "hi": "प्रवेश / ऑफ़र पत्र",
+        "kn": "ಪ್ರವೇಶ / ಆಫರ್ ಪತ್ರ"
+      },
+      "condition": "all",
+      "evidence": "Admission proof (Copy of admission letter of the institute along with fees schedule)"
+    },
+    {
+      "id": "expenses",
+      "labels": {
+        "en": "Course fee / study-expense schedule",
+        "hi": "पाठ्यक्रम शुल्क / पढ़ाई खर्च का विवरण",
+        "kn": "ಪಠ್ಯಕ್ರಮ ಶುಲ್ಕ / ಶಿಕ್ಷಣ ವೆಚ್ಚದ ವಿವರ"
+      },
+      "condition": "all",
+      "evidence": "Copy of admission letter of the institute along with fees schedule"
+    },
+    {
+      "id": "academic",
+      "labels": {
+        "en": "Academic records / qualifying marksheets",
+        "hi": "शैक्षणिक रिकॉर्ड / योग्यता अंकपत्र",
+        "kn": "ಶೈಕ್ಷಣಿಕ ದಾಖಲೆಗಳು / ಅರ್ಹತಾ ಅಂಕಪಟ್ಟಿಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Past educational documents (Mark sheets / passing certificates of S.S.C., H.S.C, Degree courses)"
+    },
+    {
+      "id": "co_financials",
+      "labels": {
+        "en": "Co-applicant / guardian financial documents for their employment type",
+        "hi": "सह-आवेदक / अभिभावक के रोजगार प्रकार के अनुसार वित्तीय दस्तावेज़",
+        "kn": "ಸಹ ಅರ್ಜಿದಾರ / ಪೋಷಕರ ಉದ್ಯೋಗ ಪ್ರಕಾರಕ್ಕೆ ಅನುಗುಣವಾದ ಹಣಕಾಸು ದಾಖಲೆಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Co-applicant/Guardian KYC documents (Aadhaar, PAN, Voter ID, Driving License, etc.) Financial documents Salaried (Bank statement, Pass book of last 6 months, Salary slip, etc.) Self employed (Bank statement, GST, ITR, etc.)"
+    }
+  ],
+  "source": {
+    "url": "https://www.axis.bank.in/loans/education-loan",
+    "retrieved_at_utc": "2026-11-17T06:38:36.898880+00:00",
+    "source_file": "data/raw/multi_category/monthly_d05d12dd7e9d886f_20261117T063836Z.html",
+    "sha256": "c925a5afe62180f3e94d882f57af7c0cf14e09ce7194b7e423126702ef1ab30b"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.274718+00:00"
+}

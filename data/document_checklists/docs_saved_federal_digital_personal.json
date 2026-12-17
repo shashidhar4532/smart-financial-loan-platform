@@ -1,0 +1,30 @@
+{
+  "id": "docs_saved_federal_digital_personal",
+  "category": "personal",
+  "lender": "Federal Bank",
+  "product_ids": [
+    "federal_digital_personal"
+  ],
+  "scope": "personal",
+  "caveat": "digital_only",
+  "caveat_evidence": "No manual documentation.",
+  "items": [
+    {
+      "id": "aadhaar_otp",
+      "labels": {
+        "en": "Aadhaar-linked OTP consent / e-sign verification",
+        "hi": "आधार से जुड़े OTP द्वारा सहमति / ई-साइन सत्यापन",
+        "kn": "ಆಧಾರ್‌ಗೆ ಜೋಡಿಸಿದ OTP ಮೂಲಕ ಒಪ್ಪಿಗೆ / ಇ-ಸಹಿ ಪರಿಶೀಲನೆ"
+      },
+      "condition": "all",
+      "evidence": "Only e-sign of loan documents through Aadhar OTP"
+    }
+  ],
+  "source": {
+    "url": "https://www.federal.bank.in/digital-personal-loans",
+    "retrieved_at_utc": "2026-11-17T06:40:40.154937+00:00",
+    "source_file": "data/raw/multi_category/monthly_7935b36a7aab1cd1_20261117T064040Z.html",
+    "sha256": "acc1c311e627d04b928394ac18d961576bf30ecdea5cbeccadec0f2ad1f04c32"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.370226+00:00"
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "category-v1",
+  "id": "icici_car_vehicle",
+  "category": "vehicle",
+  "lender": "ICICI Bank",
+  "product_name": "ICICI Bank Car Loan",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://www.icici.bank.in/personal-banking/loans/car-loan/faqs",
+      "final_url": "https://www.icici.bank.in/personal-banking/loans/car-loan/faqs",
+      "retrieved_at_utc": "2026-11-17T06:42:47.282322+00:00",
+      "source_file": "data/raw/multi_category/monthly_26ffb46ec91399e8_20261117T064247Z.html",
+      "sha256": "4fc6ccd39de16140a8626db945c13e180e83476f91abb59cf3b248d28d306408",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": 100000,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 84
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 84.0,
+      "source_index": 0,
+      "evidence": "Tenure: up to 7 years (84 months)",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_amount",
+      "operator": "min",
+      "value": 100000.0,
+      "source_index": 0,
+      "evidence": "Minimum loan amount: ₹1 lakh",
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "New, used, refinance and top-up products have different conditions. Vehicle variant and borrower-specific eligibility require confirmation.",
+    "Financing of the on-road price is subject to eligibility; a headline percentage is not a guaranteed sanction."
+  ],
+  "documents": {}
+}

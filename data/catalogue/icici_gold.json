@@ -1,0 +1,56 @@
+{
+  "schema_version": "category-v1",
+  "id": "icici_gold",
+  "category": "gold",
+  "lender": "ICICI Bank",
+  "product_name": "ICICI Bank Gold Loan",
+  "repayment_type": "unknown",
+  "sources": [
+    {
+      "url": "https://www.icici.bank.in/personal-banking/loans/gold-loan",
+      "final_url": "https://www.icici.bank.in/personal-banking/loans/gold-loan",
+      "retrieved_at_utc": "2026-11-17T06:38:56.886548+00:00",
+      "source_file": "data/raw/multi_category/monthly_6279c94cd1e25367_20261117T063856Z.html",
+      "sha256": "4ee41cc6ce21667cedf927eccd88639c04b0860bd9561d22d351579b32c3f97d",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": null
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "confirmation",
+      "value": null,
+      "source_index": 0,
+      "evidence": "Any individual above the age of 18-85 can avail of a Gold Loan",
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "The page's age wording is ambiguous at the endpoints and is not converted into a hard pass/fail boundary.",
+    "Gold appraisal, ownership, eligible margin and repayment variant require confirmation. EMI is not assumed for an unspecified repayment variant."
+  ],
+  "documents": {}
+}

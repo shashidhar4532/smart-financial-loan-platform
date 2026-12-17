@@ -1,0 +1,60 @@
+{
+  "id": "axis_bank_vehicle",
+  "category": "vehicle",
+  "lender": "Axis Bank",
+  "product_ids": [
+    "axis_bank_vehicle"
+  ],
+  "scope": "vehicle",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "age",
+      "labels": {
+        "en": "One accepted age / date-of-birth proof",
+        "hi": "एक स्वीकार्य आयु / जन्मतिथि प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಯಸ್ಸು / ಜನ್ಮದಿನಾಂಕದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of age: Birth certificate, Aadhaar card, Driving License (any one)"
+    },
+    {
+      "id": "signature",
+      "labels": {
+        "en": "One accepted signature proof",
+        "hi": "एक स्वीकार्य हस्ताक्षर प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಸಹಿಯ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of signature: Passport, PAN or Banker’s verification (any one)"
+    },
+    {
+      "id": "kyc",
+      "labels": {
+        "en": "Applicant and co-applicant KYC documents, as applicable",
+        "hi": "आवेदक और सह-आवेदक के KYC दस्तावेज़, जहाँ लागू हों",
+        "kn": "ಅರ್ಜಿದಾರ ಮತ್ತು ಸಹ ಅರ್ಜಿದಾರರ KYC ದಾಖಲೆಗಳು, ಅನ್ವಯಿಸಿದಂತೆ"
+      },
+      "condition": "all",
+      "evidence": "KYC documents: Passport, Driving license, Aadhaar card, Voter ID"
+    },
+    {
+      "id": "income",
+      "labels": {
+        "en": "Income proof",
+        "hi": "आय प्रमाण",
+        "kn": "ಆದಾಯದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of income: Salary slips, ITR forms"
+    }
+  ],
+  "source": {
+    "url": "https://www.axis.bank.in/loans/car-loan",
+    "retrieved_at_utc": "2026-11-17T06:42:11.525996+00:00",
+    "source_file": "data/raw/multi_category/monthly_f081b2134492569c_20261117T064211Z.html",
+    "sha256": "489ad4f8699ee86ed143984a1cf1d1d4e2cc2f051a4f8cfacae012f2c3edb8a6"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.284707+00:00"
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": "category-v1",
+  "id": "pnb_education",
+  "category": "education",
+  "lender": "Punjab National Bank",
+  "product_name": "PNB Saraswati (study in India)",
+  "repayment_type": "deferred_emi",
+  "sources": [
+    {
+      "url": "https://pnb.bank.in/pnbsaraswatiloan.html",
+      "final_url": "https://pnb.bank.in/pnbsaraswatiloan.html",
+      "retrieved_at_utc": "2026-11-16T18:26:02.777728+00:00",
+      "source_file": "data/raw/multi_category/pnb_education_20261116T182602Z.html",
+      "sha256": "cd44baf9206e14771f4b6795002e775604153f13e1cba8ccd0d749339331cc27",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 180
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "resident_indian",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "Should be a resident Indian",
+      "label": "Resident Indian",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "admission_secured",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "Should have secured admission to a higher education course",
+      "label": "Admission secured",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 180.0,
+      "source_index": 0,
+      "evidence": "Repayment (Maximum) Maximum upto 15 years",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Study in recognized Indian institutions after HSC; entrance/merit and management-quota exceptions require confirmation.",
+    "Parent/guardian joint borrowing, margin and collateral depend on amount. Course plus one year moratorium and accrued interest are not modeled as immediate EMI."
+  ],
+  "documents": {}
+}

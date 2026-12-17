@@ -1,0 +1,91 @@
+{
+  "schema_version": "category-v1",
+  "id": "indian_education",
+  "category": "education",
+  "lender": "Indian Bank",
+  "product_name": "IB Education Loan IBA (regular higher education)",
+  "repayment_type": "deferred_emi",
+  "sources": [
+    {
+      "url": "https://indianbank.bank.in/en/ib-education-loan-iba",
+      "final_url": "https://indianbank.bank.in/en/ib-education-loan-iba",
+      "retrieved_at_utc": "2026-11-17T06:38:47.560565+00:00",
+      "source_file": "data/raw/multi_category/monthly_142fcc829bea7dd9_20261117T063847Z.html",
+      "sha256": "413ae474fbba35332887745ed8420b48920ae54572995a195ee4c829332937f8",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    },
+    {
+      "url": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products",
+      "final_url": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products",
+      "retrieved_at_utc": "2026-11-17T06:38:49.723991+00:00",
+      "source_file": "data/raw/multi_category/monthly_9567236a30a77ee2_20261117T063849Z.html",
+      "sha256": "9f0d2b6277ec258e38d6bf72101240a7e1f5a7fa196ca8b2d0fdeb6e3c02145e",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    },
+    {
+      "url": "https://indianbank.bank.in/en/processing-fee-on-personal-segment-loan-products",
+      "final_url": "https://indianbank.bank.in/en/processing-fee-on-personal-segment-loan-products",
+      "retrieved_at_utc": "2026-11-17T06:38:50.632612+00:00",
+      "source_file": "data/raw/multi_category/monthly_c7e4a067797d31ee_20261117T063850Z.html",
+      "sha256": "55eb1cfed87f5b79f09e7b3a003bfce23a28de5d710a25868192183bf94b848a",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "interest_rate": {
+      "starting_rate": 7.3,
+      "maximum_rate": 10.4,
+      "rate_type": "floating",
+      "quote_type": "published_range",
+      "personalized": false,
+      "status": "published",
+      "original_text": "Education Loan 7.30% to 10.40%",
+      "source_index": 1,
+      "conditions": "Floating schedule snapshot; borrower-specific quote and applicable concessions require confirmation."
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 180,
+      "status": "partially_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null,
+      "fee_type": "conditional",
+      "taxes_excluded": true,
+      "status": "published",
+      "original_text": "IB Educational Loan – Study In India & Studies Abroad Upto ₹10 lakhs: Nil Above ₹10 lakhs: 0.15% max. ₹3000.00",
+      "source_index": 2,
+      "conditions": "Amount-specific slabs and applicable concessions apply; GST extra. See published evidence below."
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 180.0,
+      "source_index": 0,
+      "evidence": "Education Loan (Study in India, Abroad): Upto 180 EMIs",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Regular higher-education scope only; executive/part-time management has a different 120-EMI schedule with no holiday and is excluded.",
+    "Admission may include conditional overseas offers; it is not converted into a universal admission-confirmed rejection rule. Nationality/residency exceptions, recognized course, co-borrower, margin and security require assessment.",
+    "EMIs start after the course and applicable holiday. Accrued interest and capitalization remain unknown."
+  ],
+  "documents": {}
+}

@@ -1,0 +1,60 @@
+{
+  "id": "docs_icici_personal",
+  "category": "personal",
+  "lender": "ICICI Bank",
+  "product_ids": [
+    "icici_bank"
+  ],
+  "scope": "personal",
+  "caveat": "icici_digital",
+  "caveat_evidence": "There is no need to submit physical documents for a pre-approved Personal Loan.",
+  "items": [
+    {
+      "id": "aadhaar_pan",
+      "labels": {
+        "en": "Aadhaar and PAN details for the digital application",
+        "hi": "डिजिटल आवेदन के लिए आधार और पैन विवरण",
+        "kn": "ಡಿಜಿಟಲ್ ಅರ್ಜಿಗಾಗಿ ಆಧಾರ್ ಮತ್ತು ಪ್ಯಾನ್ ವಿವರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Aadhaar and PAN details are mandatory for applicants and co-applicants (wherever applicable)"
+    },
+    {
+      "id": "income",
+      "labels": {
+        "en": "Income proof",
+        "hi": "आय प्रमाण",
+        "kn": "ಆದಾಯದ ದಾಖಲೆ"
+      },
+      "condition": "if_applicable",
+      "evidence": "Salaried individuals may be asked to submit salary slips and bank statements"
+    },
+    {
+      "id": "bank",
+      "labels": {
+        "en": "Bank statements",
+        "hi": "बैंक विवरण",
+        "kn": "ಬ್ಯಾಂಕ್ ವಿವರಗಳು"
+      },
+      "condition": "self_employed",
+      "evidence": "self-employed applicants may need to provide audited financial statements and bank records"
+    },
+    {
+      "id": "office",
+      "labels": {
+        "en": "Office-address proof, where requested",
+        "hi": "कार्यालय के पते का प्रमाण, यदि माँगा जाए",
+        "kn": "ಕೇಳಿದಾಗ ಕಚೇರಿ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "self_employed",
+      "evidence": "For self-employed applicants, office address proof may be required."
+    }
+  ],
+  "source": {
+    "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/documentation",
+    "retrieved_at_utc": "2026-11-17T06:43:08.983359+00:00",
+    "source_file": "data/raw/multi_category/monthly_2fd06bdc2892e2ac_20261117T064308Z.html",
+    "sha256": "518b7efff842da2c10a1af173ccd1308646de5460a56d7a6bc1f7ed5f99e311f"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.298705+00:00"
+}

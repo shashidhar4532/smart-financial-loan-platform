@@ -1,0 +1,60 @@
+{
+  "id": "docs_icici_home",
+  "category": "home",
+  "lender": "ICICI Bank",
+  "product_ids": [
+    "icici_home"
+  ],
+  "scope": "home",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Identity proof and address proof of individuals"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Identity proof and address proof of individuals"
+    },
+    {
+      "id": "age",
+      "labels": {
+        "en": "One accepted age / date-of-birth proof",
+        "hi": "एक स्वीकार्य आयु / जन्मतिथि प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಯಸ್ಸು / ಜನ್ಮದಿನಾಂಕದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "DOB Proof: Passport/Driving License/Voter ID/NREGA Card"
+    },
+    {
+      "id": "property",
+      "labels": {
+        "en": "Property-related documents",
+        "hi": "संपत्ति संबंधी दस्तावेज़",
+        "kn": "ಆಸ್ತಿಗೆ ಸಂಬಂಧಿಸಿದ ದಾಖಲೆಗಳು"
+      },
+      "condition": "property_purpose",
+      "evidence": "property documents"
+    }
+  ],
+  "source": {
+    "url": "https://www.icici.bank.in/personal-banking/loans/home-loan/documents-required",
+    "retrieved_at_utc": "2026-11-17T06:43:13.123173+00:00",
+    "source_file": "data/raw/multi_category/monthly_da0e32eceaa1bf2f_20261117T064313Z.html",
+    "sha256": "ac9b83b891d2ad8b349cdd8afac6e85a35d68ca3441b024706c4213be62e3934"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.429236+00:00"
+}

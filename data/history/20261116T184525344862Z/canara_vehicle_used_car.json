@@ -1,0 +1,66 @@
+{
+  "schema_version": "category-v1",
+  "id": "canara_vehicle_used_car",
+  "category": "vehicle",
+  "lender": "Canara Bank",
+  "product_name": "Canara Vehicle (pre-owned four-wheeler)",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://www.canarabank.bank.in/canara-vehicle",
+      "final_url": "https://www.canarabank.bank.in/canara-vehicle",
+      "retrieved_at_utc": "2026-11-16T18:34:34.482083+00:00",
+      "source_file": "data/raw/multi_category/canara_vehicle_20261116T183434Z.html",
+      "sha256": "e7fa332300341c6e9cbf854390238e4233d97f16024ff3fc9361e3b655927381",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 60
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "vehicle_type",
+      "operator": "equals",
+      "value": "used_car",
+      "source_index": 0,
+      "evidence": "Purchase of Pre-Owned 4-Wheeler",
+      "label": "Vehicle type",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 60.0,
+      "source_index": 0,
+      "evidence": "60 months for Preowned vehicles",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Pre-owned cars must be no more than three years old; useful remaining life can shorten tenure. Ownership/vehicle-age evidence requires confirmation.",
+    "Income, credit history, employment, valuation and financing margin require assessment. New-vehicle terms do not establish two-wheeler eligibility. Published pre-owned margin descriptions differ and remain conditional."
+  ],
+  "documents": {}
+}

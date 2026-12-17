@@ -1,0 +1,100 @@
+{
+  "id": "bank_of_baroda_education",
+  "category": "education",
+  "lender": "Bank of Baroda",
+  "product_ids": [
+    "bank_of_baroda_education"
+  ],
+  "scope": "education",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "kyc",
+      "labels": {
+        "en": "Applicant and co-applicant KYC documents, as applicable",
+        "hi": "आवेदक और सह-आवेदक के KYC दस्तावेज़, जहाँ लागू हों",
+        "kn": "ಅರ್ಜಿದಾರ ಮತ್ತು ಸಹ ಅರ್ಜಿದಾರರ KYC ದಾಖಲೆಗಳು, ಅನ್ವಯಿಸಿದಂತೆ"
+      },
+      "condition": "all",
+      "evidence": "KYC of applicant and co-applicants"
+    },
+    {
+      "id": "academic",
+      "labels": {
+        "en": "Academic records / qualifying marksheets",
+        "hi": "शैक्षणिक रिकॉर्ड / योग्यता अंकपत्र",
+        "kn": "ಶೈಕ್ಷಣಿಕ ದಾಖಲೆಗಳು / ಅರ್ಹತಾ ಅಂಕಪಟ್ಟಿಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Academic Records Proof of admission"
+    },
+    {
+      "id": "admission",
+      "labels": {
+        "en": "Admission / offer letter",
+        "hi": "प्रवेश / ऑफ़र पत्र",
+        "kn": "ಪ್ರವೇಶ / ಆಫರ್ ಪತ್ರ"
+      },
+      "condition": "all",
+      "evidence": "Proof of admission Entrance Exam"
+    },
+    {
+      "id": "entrance",
+      "labels": {
+        "en": "Entrance-exam result, if applicable",
+        "hi": "प्रवेश परीक्षा परिणाम, जहाँ लागू हो",
+        "kn": "ಪ್ರವೇಶ ಪರೀಕ್ಷೆಯ ಫಲಿತಾಂಶ, ಅನ್ವಯಿಸಿದರೆ"
+      },
+      "condition": "if_applicable",
+      "evidence": "Entrance Exam Result(if applicable)"
+    },
+    {
+      "id": "expenses",
+      "labels": {
+        "en": "Course fee / study-expense schedule",
+        "hi": "पाठ्यक्रम शुल्क / पढ़ाई खर्च का विवरण",
+        "kn": "ಪಠ್ಯಕ್ರಮ ಶುಲ್ಕ / ಶಿಕ್ಷಣ ವೆಚ್ಚದ ವಿವರ"
+      },
+      "condition": "all",
+      "evidence": "Statement of cost of study/ Schedule of expenses"
+    },
+    {
+      "id": "co_income",
+      "labels": {
+        "en": "Co-applicant / guarantor income proof",
+        "hi": "सह-आवेदक / गारंटर का आय प्रमाण",
+        "kn": "ಸಹ ಅರ್ಜಿದಾರ / ಖಾತರಿದಾರರ ಆದಾಯ ದಾಖಲೆ"
+      },
+      "condition": "if_applicable",
+      "evidence": "Income Proof for Salaried Co-applicant/ Guarantor (if applicable)"
+    },
+    {
+      "id": "bank6",
+      "labels": {
+        "en": "Last 6 months’ bank statements",
+        "hi": "पिछले 6 महीनों का बैंक विवरण",
+        "kn": "ಕಳೆದ 6 ತಿಂಗಳ ಬ್ಯಾಂಕ್ ವಿವರ"
+      },
+      "condition": "all",
+      "evidence": "Bank account statement for last 6 months"
+    },
+    {
+      "id": "property",
+      "labels": {
+        "en": "Property-related documents",
+        "hi": "संपत्ति संबंधी दस्तावेज़",
+        "kn": "ಆಸ್ತಿಗೆ ಸಂಬಂಧಿಸಿದ ದಾಖಲೆಗಳು"
+      },
+      "condition": "if_applicable",
+      "evidence": "Property Documents (if applicable)"
+    }
+  ],
+  "source": {
+    "url": "https://bankofbaroda.bank.in/loans/education-loan/baroda-gyan",
+    "retrieved_at_utc": "2026-11-17T06:38:44.764482+00:00",
+    "source_file": "data/raw/multi_category/monthly_3261c01a5dab8e58_20261117T063844Z.html",
+    "sha256": "ca56d4f7e8f9ada807827b23122e2ef08e08f43c052a34fd44f22bef75ee1bd8"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.270704+00:00"
+}

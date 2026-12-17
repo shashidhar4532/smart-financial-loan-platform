@@ -1,0 +1,69 @@
+{
+  "schema_version": "category-v1",
+  "id": "sbi_gold_emi",
+  "category": "gold",
+  "lender": "State Bank of India",
+  "product_name": "SBI Personal Gold Loan (EMI variant)",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 36
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 18,
+      "label": "Age",
+      "source_index": 0,
+      "evidence": "Age : 18 years and above"
+    },
+    {
+      "field": "steady_income",
+      "operator": "equals",
+      "value": true,
+      "label": "Steady source of income",
+      "source_index": 0,
+      "evidence": "with Steady source of income"
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 36,
+      "label": "Loan Tenure",
+      "source_index": 0,
+      "evidence": "Gold Loan (EMI based): 36 months"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://sbi.bank.in/web/personal-banking/loans/gold-loan/personal-gold-loans",
+      "final_url": "https://sbi.bank.in/web/personal-banking/loans/gold-loan/personal-gold-loans",
+      "retrieved_at_utc": "2026-11-16T16:55:37.887824+00:00",
+      "verification_status": "published_facts_checked",
+      "source_file": "data/raw/categories/sbi_gold_emi_20261116T165537.html",
+      "sha256": "c7de681883881b385461432afbaa99a6a5ff3bbcebb62677d46791f4a4925163"
+    }
+  ],
+  "notes": [
+    "Only the EMI variant is represented here. Bullet and overdraft variants are different products.",
+    "Eligible gold, purity, valuation and the applicable margin require lender confirmation.",
+    "Income evidence and processing charges depend on amount and applicable terms; no universal waiver is assumed."
+  ]
+}

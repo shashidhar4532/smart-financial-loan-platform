@@ -1,0 +1,76 @@
+{
+  "schema_version": "category-v1",
+  "id": "canara_gold",
+  "category": "gold",
+  "lender": "Canara Bank",
+  "product_name": "Canara Swarna Loan (bullet)",
+  "repayment_type": "bullet",
+  "sources": [
+    {
+      "url": "https://www.canarabank.bank.in/web/guest/swarna-loan",
+      "final_url": "https://www.canarabank.bank.in/swarna-loan",
+      "retrieved_at_utc": "2026-11-16T18:26:04.642849+00:00",
+      "source_file": "data/raw/multi_category/canara_gold_20261116T182604Z.html",
+      "sha256": "bfa7e078bab830b61c090e1721fa45bdfe2bbb686f743f0902a5d11a8e50daf2",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": 5000,
+      "max": 5000000
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 12
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_amount",
+      "operator": "min",
+      "value": 5000.0,
+      "source_index": 0,
+      "evidence": "Minimum Amount - Rs. 5000",
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_amount",
+      "operator": "max",
+      "value": 5000000.0,
+      "source_index": 0,
+      "evidence": "Maximum amount - Rs. 50 Lakh",
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 12.0,
+      "source_index": 0,
+      "evidence": "Loan to be repaid within 12 months from the date of sanction as bullet payment along with interest",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "₹50 lakh is aggregate exposure across four Swarna schemes, not an additional limit for each scheme.",
+    "Gold ownership, appraisal, existing Swarna exposure and applicable charges require confirmation. Principal and interest are due as bullet repayment; monthly EMI is not shown."
+  ],
+  "documents": {}
+}

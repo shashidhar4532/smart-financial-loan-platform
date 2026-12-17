@@ -1,0 +1,9 @@
+[
+  {
+    "id": "yes_bank_personal",
+    "lender": "YES Bank",
+    "success": false,
+    "error": "Public page did not render usable product content (0 characters; title (no title)); restrictions were not bypassed",
+    "previous_record_preserved": true
+  }
+]

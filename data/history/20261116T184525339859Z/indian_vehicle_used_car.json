@@ -1,0 +1,76 @@
+{
+  "schema_version": "category-v1",
+  "id": "indian_vehicle_used_car",
+  "category": "vehicle",
+  "lender": "Indian Bank",
+  "product_name": "IB Vehicle Loan (used car)",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://indianbank.bank.in/en/ib-vehicle-loan",
+      "final_url": "https://indianbank.bank.in/en/ib-vehicle-loan",
+      "retrieved_at_utc": "2026-11-16T18:34:36.693634+00:00",
+      "source_file": "data/raw/multi_category/indian_vehicle_20261116T183436Z.html",
+      "sha256": "352c94b8bc8ea6375b8fc811378dea29b65ee95f0b9cff90a28992c56d0374f4",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": 30000000
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 72
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "vehicle_type",
+      "operator": "equals",
+      "value": "used_car",
+      "source_index": 0,
+      "evidence": "Comparison of Vehicle Loan Features – New Car, New Two Wheeler and Used Car",
+      "label": "Vehicle type",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 72.0,
+      "source_index": 0,
+      "evidence": "Maximum Repayment Period 84 months 48 months 72 months",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_amount",
+      "operator": "max",
+      "value": 30000000.0,
+      "source_index": 0,
+      "evidence": "Quantum of Loan Upto Rs. 5 crores Upto Rs.10 lakhs Upto Rs.3 crore",
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Variant selected from its own comparison-table column; other vehicle columns do not set its limits.",
+    "Gross salary, net salary, pension and annual ITR thresholds differ by vehicle and occupation; a universal monthly-income threshold is not imposed. Applicable income definition, debt deductions, margin, vehicle age/valuation and documents need confirmation."
+  ],
+  "documents": {}
+}

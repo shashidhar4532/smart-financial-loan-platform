@@ -1,0 +1,12 @@
+{
+  "id": "docs_uco_personal",
+  "lender": "UCO Bank",
+  "product_name": "UCO Cash",
+  "url": "https://www.uco.bank.in/documents/d/guest/uco-cash-loan",
+  "final_url": "https://www.uco.bank.in/documents/d/guest/uco-cash-loan",
+  "retrieved_at_utc": "2026-11-17T06:20:40.244724+00:00",
+  "text": " UCO Cash Loan - LIST OF DOCUMENTS TO BE OBTAINED ALONG WITH APPLICATION 1) Identity Proof (Any one of the followings) a) Voter Identity Card b) PAN Card c) Aadhaar Card d) Driving License e) Passport 2) Address Proof (Any one of the following documents) a) Voter Identity Card b) Aadhaar Card c) Driving License d) Passport e) Electricity Bill f) Ration Card 3) Office Identity Card 4) Proof of business such as GSTIN, Udyam Regn., ICAI Regn., Medical Council Regn., etc, as applicable 5) Salary Slips for last three months 6) Form 16 issued by the Office 7) Income tax Return/Assessment Order. 8) Two Passport size photographs of Applicant(s) & Guarantor(s) 9) Statement of Means of Applicant(s) & Guarantor(s) 10) Annexure – C (revised) and Annexure – D (revised) 11) Annexure – 1 and Annexure - 2 12) Additional documents (if any) should be taken as per terms and conditions of UCO Cash Loan Scheme as well as norms and guidelines of the Bank ",
+  "source_file": "data/raw/multi_category/docs_uco_personal_20261117T062040Z.pdf",
+  "sha256": "5c001c9d1641e2ab92c78c33fb7b18fe8128bf2304dd6f2767899adf95e36980",
+  "fetch_method": "public_pdf"
+}

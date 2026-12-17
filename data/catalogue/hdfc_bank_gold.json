@@ -1,0 +1,72 @@
+{
+  "schema_version": "category-v1",
+  "id": "hdfc_bank_gold",
+  "category": "gold",
+  "lender": "HDFC Bank",
+  "product_name": "HDFC Bank Gold Loan (variant to be confirmed)",
+  "repayment_type": "unknown",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/gold-loan",
+      "final_url": "https://www.hdfc.bank.in/gold-loan",
+      "retrieved_at_utc": "2026-11-17T06:38:56.431818+00:00",
+      "source_file": "data/raw/multi_category/monthly_e4d87cce0499613c_20261117T063856Z.html",
+      "sha256": "b7bed05e6da275e90ff9b6b566fe678f68c7d15cfef7930d1e7ee7948e783d7c",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "interest_rate": {
+      "starting_rate": 9.1,
+      "maximum_rate": 24,
+      "rate_type": "not_specified",
+      "quote_type": "published_range",
+      "personalized": false,
+      "status": "published",
+      "original_text": "Minimum of 9.10%* p.a. to a maximum of 24%* p.a.",
+      "source_index": 0,
+      "conditions": "Published range across gold options; actual variant and quote require confirmation. No EMI is inferred for an unspecified schedule."
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "processing_fee": {
+      "percentage": 1,
+      "fixed_amount": null,
+      "maximum_amount": null,
+      "fee_type": "up_to",
+      "taxes_excluded": true,
+      "status": "published",
+      "original_text": "Loan processing charge (processing fee) Maximum 1% of Disbursal Amount",
+      "source_index": 0,
+      "conditions": "Published maximum before taxes; promotional nil-fee headline is conditional. Valuation and other charges are additional."
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_tenure_months",
+      "operator": "confirmation",
+      "value": null,
+      "source_index": 0,
+      "evidence": "Tenure: Gold Loans available for tenure ranging from 6 to 42 months",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Page mixes interest-only, bullet, EMI and overdraft options. The 6–42 month headline is not assigned to every variant; repayment and tenure require confirmation.",
+    "Gold ownership, purity, valuation, margin and borrower eligibility require assessment. No EMI is estimated for an unspecified variant."
+  ],
+  "documents": {}
+}

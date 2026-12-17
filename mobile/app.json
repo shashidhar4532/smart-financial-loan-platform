@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Smart Loans",
+    "slug": "smart-financial-loans",
+    "version": "1.0.0",
+    "scheme": "smartloans",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.smartfinancial.loans",
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#123EA5",
+          "image": "./assets/icon.png",
+          "imageWidth": 180,
+          "resizeMode": "contain"
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow Smart Loans to use your microphone for voice input.",
+          "speechRecognitionPermission": "Allow Smart Loans to recognize spoken loan questions."
+        }
+      ],
+      "expo-build-properties"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "icon": "./assets/icon.png",
+    "extra": {
+      "collegeDemo": false,
+      "router": {},
+      "eas": {
+        "projectId": "4adeec47-cf0e-4312-b164-d550d271b606"
+      }
+    },
+    "owner": "clgid2k27"
+  }
+}

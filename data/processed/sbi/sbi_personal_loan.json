@@ -1,0 +1,73 @@
+{
+  "lender": "State Bank of India",
+  "category": "Personal Loan",
+  "product_name": "SBI Personal Loan",
+  "loan_amount": {
+    "min": 100000,
+    "max": 5000000,
+    "currency": "INR",
+    "original_text": "Minimum: ₹ 1 lakh Maximum: ₹ 50 lakh, subject to EMI/NMI Ratio upto 65% & 30-times NMI, whichever is lower"
+  },
+  "interest_rate": {
+    "starting_rate": 10.0,
+    "unit": "percent",
+    "original_text": "interest rates starting from 10.00%"
+  },
+  "age_requirement": {
+    "min": 21,
+    "max": 60,
+    "unit": "years",
+    "original_text": "Age: 21-60 years"
+  },
+  "minimum_salary": {
+    "government_defence": {
+      "minimum_monthly_salary": 20000,
+      "currency": "INR",
+      "original_text": "Government/ Defence Sector employees: ₹20,000"
+    },
+    "corporate": {
+      "minimum_monthly_salary": 25000,
+      "currency": "INR",
+      "original_text": "Corporate Sector employees: ₹25,000"
+    }
+  },
+  "minimum_service_period": {
+    "government_defence": {
+      "minimum_months": 6,
+      "original_text": "Government/ Defence Sector employees: 6 months"
+    },
+    "corporate": {
+      "minimum_months": 12,
+      "original_text": "Corporate Sector employees: 12 months"
+    }
+  },
+  "credit_score_requirement": "Employee should have a decent Credit score, as per Bank’s internal policy",
+  "processing_fee": "Processing fee: Up to 1.50% of the Loan Amount (subject to minimum ₹1000/- & maximum ₹15000/-), plus GST. Defense sector employees: 100% waiver Platinum & Rhodium variant Salary Package customers: 100% waiver Government sector employees: 50% waiver i.e., 0.75% of the loan amount plus GST (Minimum ₹1000/- & Maximum ₹15000/-, plus GST Customers having CIC (CIBIL) Score of >= 800: 50% waiver i.e., 0.75% of the loan amount plus GST (Minimum ₹1000/- & Maximum ₹15000/-, plus GST)",
+  "required_documents": "Documents required Permanent Account Number (PAN) 6 months’ Salary Slips Documentary evidence for ascertaining the employment details viz. Identity Card issued by Employer/ Service Certificate/ Contract Letter/ Canteen ID. Latest ITR/ Form 16, if applicable. 6 months’ Salary Account Statement (i.e. account statement(s) where last 6 months’ salary is credited) KYC Documents:",
+  "eligibility": [
+    "Employees working with Government sector (Central Government/ State Government/ Railway/ Police/ PSU) Defence sector (Defence/ Indian Coast Guard/ Central Armed Police) Corporate sector",
+    "Government sector (Central Government/ State Government/ Railway/ Police/ PSU)",
+    "Defence sector (Defence/ Indian Coast Guard/ Central Armed Police)",
+    "Corporate sector",
+    "Employee should have Salary Package Account with SBI. Click here to know more about benefits of maintaining Salary Account with SBI",
+    "Minimum Service: Government/ Defence Sector employees: 6 months Corporate Sector employees: 12 months",
+    "Government/ Defence Sector employees: 6 months",
+    "Corporate Sector employees: 12 months",
+    "Age: 21-60 years. Loans to Government/ Defense sector employees in service & having age more than 60 years may be considered on case-to-case basis.",
+    "Minimum Net Monthly Salary: Government/ Defence Sector employees: ₹20,000/- Corporate Sector employees: ₹25,000/-",
+    "Government/ Defence Sector employees: ₹20,000/-",
+    "Corporate Sector employees: ₹25,000/-",
+    "Employee should be an Indian National",
+    "Employee should have a decent Credit score, as per Bank’s internal policy"
+  ],
+  "source": {
+    "url": "https://sbi.co.in/web/personal-banking/loans/personal-loans/sbi-personal-loan",
+    "source_type": "official_lender_website",
+    "retrieved_at_utc": "2026-09-17T10:54:03.376946+00:00",
+    "last_updated_on_page": "Wednesday, 06-05-2026"
+  },
+  "validation": {
+    "status": "passed",
+    "warnings": []
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "docs_sbi_gold",
+  "category": "gold",
+  "lender": "State Bank of India",
+  "product_ids": [
+    "sbi_gold_emi"
+  ],
+  "scope": "gold",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "photos",
+      "labels": {
+        "en": "Passport-size photographs",
+        "hi": "पासपोर्ट आकार के फ़ोटो",
+        "kn": "ಪಾಸ್‌ಪೋರ್ಟ್ ಗಾತ್ರದ ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Two Passport Size Photographs."
+    },
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of identity with proof of Address (OVD)"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of identity with proof of Address (OVD)"
+    }
+  ],
+  "source": {
+    "url": "https://sbi.bank.in/web/personal-banking/loans/gold-loan/personal-gold-loans",
+    "retrieved_at_utc": "2026-11-17T06:38:59.909048+00:00",
+    "source_file": "data/raw/multi_category/monthly_59ab970d4dda2578_20261117T063859Z.html",
+    "sha256": "e11776c8d481b1128614ccf01ee5eb30f72fa63b7738ccd42cb415e253792bf0"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.292704+00:00"
+}

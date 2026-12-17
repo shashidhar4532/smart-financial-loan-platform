@@ -1,0 +1,97 @@
+{
+  "schema_version": "category-v1",
+  "id": "indian_gold_bullet",
+  "category": "gold",
+  "lender": "Indian Bank",
+  "product_name": "Indian Bank Retail Jewel Loan (bullet)",
+  "repayment_type": "bullet",
+  "sources": [
+    {
+      "url": "https://indianbank.bank.in/en/jewel-loan1",
+      "final_url": "https://indianbank.bank.in/en/jewel-loan1",
+      "retrieved_at_utc": "2026-11-17T06:38:57.877518+00:00",
+      "source_file": "data/raw/multi_category/monthly_6bf07ffa45fc1c16_20261117T063857Z.html",
+      "sha256": "a8c919916c7d9de27adc221f07cd12084fe0be47c59e5c734998f600c3cf5f48",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    },
+    {
+      "url": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products",
+      "final_url": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products",
+      "retrieved_at_utc": "2026-11-17T06:38:49.723991+00:00",
+      "source_file": "data/raw/multi_category/monthly_9567236a30a77ee2_20261117T063849Z.html",
+      "sha256": "9f0d2b6277ec258e38d6bf72101240a7e1f5a7fa196ca8b2d0fdeb6e3c02145e",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "interest_rate": {
+      "starting_rate": 9.35,
+      "maximum_rate": 9.35,
+      "rate_type": "floating",
+      "quote_type": "published_range",
+      "personalized": false,
+      "status": "published",
+      "original_text": "Term Loan with Bullet Repayment (3M, 6M, 12M) 9.35%",
+      "source_index": 1,
+      "conditions": "Floating schedule snapshot; borrower-specific quote and applicable concessions require confirmation."
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 12,
+      "status": "partially_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 21.0,
+      "source_index": 0,
+      "evidence": "Entry Age – Minimum 21 years",
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "age",
+      "operator": "max_at_maturity",
+      "value": 70.0,
+      "source_index": 0,
+      "evidence": "Exit Age – Maximum 70 years",
+      "label": "Age at maturity",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 12.0,
+      "source_index": 0,
+      "evidence": "Bullet Repayment Maximum Tenor: 12 months",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Retail jewel-loan variant only. Aggregate exposure across agriculture, retail and MSME and multiple accounts requires confirmation; the cross-column exposure table is not converted into a universal new-loan limit.",
+    "Gold ownership, purity, appraisal, margin and repayment capacity require assessment. Income declaration/proof rules vary by amount and repayment type. Bullet schedules do not use monthly EMI."
+  ],
+  "documents": {}
+}

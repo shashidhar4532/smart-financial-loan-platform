@@ -1,0 +1,61 @@
+{
+  "id": "docs_saved_indian_gold_bullet",
+  "category": "gold",
+  "lender": "Indian Bank",
+  "product_ids": [
+    "indian_gold_bullet",
+    "indian_gold_emi"
+  ],
+  "scope": "gold",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "generally need valid identity proof"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "address proof, passport-size photographs"
+    },
+    {
+      "id": "photos",
+      "labels": {
+        "en": "Passport-size photographs",
+        "hi": "पासपोर्ट आकार के फ़ोटो",
+        "kn": "ಪಾಸ್‌ಪೋರ್ಟ್ ಗಾತ್ರದ ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "passport-size photographs, and the eligible gold"
+    },
+    {
+      "id": "income",
+      "labels": {
+        "en": "Income proof",
+        "hi": "आय प्रमाण",
+        "kn": "ಆದಾಯದ ದಾಖಲೆ"
+      },
+      "condition": "gold_threshold",
+      "evidence": "income proof (ITR, Form 16, Other documents if any) is mandatory"
+    }
+  ],
+  "source": {
+    "url": "https://indianbank.bank.in/en/jewel-loan1",
+    "retrieved_at_utc": "2026-11-17T06:38:57.877518+00:00",
+    "source_file": "data/raw/multi_category/monthly_6bf07ffa45fc1c16_20261117T063857Z.html",
+    "sha256": "a8c919916c7d9de27adc221f07cd12084fe0be47c59e5c734998f600c3cf5f48"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.424237+00:00"
+}

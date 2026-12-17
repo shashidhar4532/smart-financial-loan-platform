@@ -1,0 +1,109 @@
+{
+  "id": "canara_home",
+  "category": "home",
+  "lender": "Canara Bank",
+  "product_ids": [
+    "canara_home"
+  ],
+  "scope": "home_purpose",
+  "caveat": null,
+  "items": [
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of Identity PAN CARD/Driver’s License/Voter ID /Passport/ Aadhar Card etc."
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of Residence Driver’s License/Voter Id/Passport / Aadhar Card / Electricity Bill/Telephone Bill etc."
+    },
+    {
+      "id": "application",
+      "labels": {
+        "en": "Completed application and photographs",
+        "hi": "भरा हुआ आवेदन और फ़ोटो",
+        "kn": "ಪೂರ್ಣ ಅರ್ಜಿ ಮತ್ತು ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Stipulated Loan Application with 2 passport size photos of applicant / Co-applicants or guarantor."
+    },
+    {
+      "id": "title13",
+      "labels": {
+        "en": "Property title and linked documents for 13 years",
+        "hi": "13 वर्षों के संपत्ति स्वामित्व और संबंधित दस्तावेज़",
+        "kn": "13 ವರ್ಷಗಳ ಆಸ್ತಿ ಹಕ್ಕು ಮತ್ತು ಸಂಬಂಧಿತ ದಾಖಲೆಗಳು"
+      },
+      "condition": "property_purpose",
+      "evidence": "Title deeds of the property and link documents for the last 13 years."
+    },
+    {
+      "id": "encumbrance13",
+      "labels": {
+        "en": "Encumbrance certificate for 13 years",
+        "hi": "13 वर्षों का भार-मुक्ति प्रमाणपत्र",
+        "kn": "13 ವರ್ಷಗಳ ಋಣಭಾರ ಪ್ರಮಾಣಪತ್ರ"
+      },
+      "condition": "property_purpose",
+      "evidence": "Encumbrance Certificate for past 13 years."
+    },
+    {
+      "id": "approved_plan",
+      "labels": {
+        "en": "Approved building / construction plan",
+        "hi": "स्वीकृत भवन / निर्माण योजना",
+        "kn": "ಅನುಮೋದಿತ ಕಟ್ಟಡ / ನಿರ್ಮಾಣ ಯೋಜನೆ"
+      },
+      "condition": "construction",
+      "evidence": "Copy of the approved plan for the proposed construction / extension / addition."
+    },
+    {
+      "id": "salary_bank6",
+      "labels": {
+        "en": "Salary-account statement for 6 months",
+        "hi": "6 महीनों का वेतन खाते का विवरण",
+        "kn": "6 ತಿಂಗಳ ವೇತನ ಖಾತೆಯ ವಿವರ"
+      },
+      "condition": "salaried",
+      "evidence": "Bank statement of salary account for past 6 months."
+    },
+    {
+      "id": "financials3",
+      "labels": {
+        "en": "Three years’ balance sheets and profit/loss accounts",
+        "hi": "3 वर्षों की बैलेंस शीट और लाभ/हानि खाते",
+        "kn": "3 ವರ್ಷಗಳ ಬ್ಯಾಲೆನ್ಸ್ ಶೀಟ್ ಮತ್ತು ಲಾಭ/ನಷ್ಟ ಖಾತೆಗಳು"
+      },
+      "condition": "self_employed",
+      "evidence": "Balance Sheet and Profit & Loss account for past three assessment years."
+    },
+    {
+      "id": "itr3",
+      "labels": {
+        "en": "Three years’ income-tax returns",
+        "hi": "3 वर्षों के आयकर रिटर्न",
+        "kn": "3 ವರ್ಷಗಳ ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್‌ಗಳು"
+      },
+      "condition": "self_employed",
+      "evidence": "ITR/ITAO filed for past three assessment years."
+    }
+  ],
+  "source": {
+    "url": "https://www.canarabank.bank.in/pages/housing-loan",
+    "retrieved_at_utc": "2026-11-16T18:34:03.192722+00:00",
+    "source_file": "data/raw/multi_category/canara_home_20261116T183403Z.html",
+    "sha256": "eac956e467be6fc2ea68235a792936ac5bbf442863bfca05f9ab047bc347aea6"
+  },
+  "reviewed_at_utc": "2026-11-17T05:48:34.547034+00:00"
+}

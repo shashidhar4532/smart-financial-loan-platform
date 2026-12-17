@@ -1,0 +1,120 @@
+{
+  "schema_version": "category-v1",
+  "id": "federal_digital_personal",
+  "category": "personal",
+  "lender": "Federal Bank",
+  "product_name": "Federal Bank Digital Personal Loan",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": 50000,
+      "max": 500000
+    },
+    "tenure": {
+      "min_months": 12,
+      "max_months": 60
+    },
+    "interest_rate": {
+      "starting_rate": 11.99,
+      "maximum_rate": 17.49,
+      "rate_type": "published_range",
+      "original_text": "Interest Rate ranges from 11.99% to 17.49%"
+    },
+    "processing_fee": {
+      "percentage": 2.0,
+      "minimum_amount": null,
+      "maximum_amount": null,
+      "original_text": "Processing Fee collected is 2%"
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 21,
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "age limit of 21 years to 55 years",
+      "source_index": 0
+    },
+    {
+      "field": "age",
+      "operator": "max",
+      "value": 55,
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "age limit of 21 years to 55 years",
+      "source_index": 0
+    },
+    {
+      "field": "loan_amount",
+      "operator": "min",
+      "value": 50000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Minimum Loan Amount – Rs. 50000",
+      "source_index": 0
+    },
+    {
+      "field": "loan_amount",
+      "operator": "max",
+      "value": 500000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Maximum Loan Amount – Rs. 500000",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "min",
+      "value": 12,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Loan tenure ranges from 12 months to 60 months",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 60,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Loan tenure ranges from 12 months to 60 months",
+      "source_index": 0
+    },
+    {
+      "field": "employment_type",
+      "operator": "in",
+      "value": [
+        "corporate",
+        "government",
+        "salaried"
+      ],
+      "label": "Employment",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "extended to Salaried individuals",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.federal.bank.in/digital-personal-loans",
+      "final_url": "https://validate.perfdrive.com/?ssa=4ffc2f9f-7090-4498-876f-3c09f8f77198&ssb=73914366860&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fdigital-personal-loans&ssi=b1207d2f-e42i-49fb-b9b4-18fe7313048d&ssk=botmanager_support@radware.com&ssm=52136341685165532108508498422348&ssn=c8246e7749b5f5a99a6fdc1c89dd37c0fb49c31ae4d2-47d4-4e30-a89575&sso=1d6ccef7-1d539be2996863f131ae415e14f5713718bb8684f625f621&ssp=77054029101794863032179480556683910&ssq=22860695035628588685450356646774745814659&ssr=MTA2LjIwMi4xMDMuMjI0&sst=SmartLoanAcademicProject/1.0%20(public%20product%20data;%20manual%20refresh)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjMzFhZTRkMi00N2Q0LTRlMzAtYWVmNy0xZDUzOWJlMjk5NjgxLTE3OTQ4NTAzNTY2NDMwLTAwMWRhZjg0ZTk3ZDljNzlmMDAxMCIsInV6bXgiOiI3ZmMwMDAwZmMxYzRmMy1iYTc1LTQ4MTUtYTYwYi02MGRiZDJkMzFkYTkxLTE3OTQ4NTAzNTY2NDMwLTAwZWFhMGZmYjczNGY5OTBlODYxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0=",
+      "retrieved_at_utc": "2026-11-16T17:25:17+00:00",
+      "source_file": "data/raw/personal_expansion/federal_digital_personal_20261116T172517Z.html",
+      "sha256": "4fef8f62ded335241976a35e6ce63fecee7533dd3d5eee423de5966b36bfb199",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "This digital product has different limits from other Federal personal-loan schemes. Income, liabilities and internal credit assessment remain conditional.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

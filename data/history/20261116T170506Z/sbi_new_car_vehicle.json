@@ -1,0 +1,77 @@
+{
+  "schema_version": "category-v1",
+  "id": "sbi_new_car_vehicle",
+  "category": "vehicle",
+  "lender": "State Bank of India",
+  "product_name": "SBI New Car Loan",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 84
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 21,
+      "label": "Age",
+      "source_index": 0,
+      "evidence": "individual aged 21 to 70 years"
+    },
+    {
+      "field": "age",
+      "operator": "max",
+      "value": 70,
+      "label": "Age",
+      "source_index": 0,
+      "evidence": "individual aged 21 to 70 years"
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 84,
+      "label": "Loan Tenure",
+      "source_index": 0,
+      "evidence": "Repayment Tenure (7 years)"
+    },
+    {
+      "field": "vehicle_type",
+      "operator": "equals",
+      "value": "new_car",
+      "label": "Vehicle type",
+      "source_index": 0,
+      "evidence": "SBI New Car Loan"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://sbi.bank.in/web/personal-banking/loans/auto-loans/sbi-new-car-loan-scheme",
+      "final_url": "https://sbi.bank.in/web/personal-banking/loans/auto-loans/sbi-new-car-loan-scheme",
+      "retrieved_at_utc": "2026-11-16T16:55:37.543123+00:00",
+      "verification_status": "published_facts_checked",
+      "source_file": "data/raw/categories/sbi_new_car_vehicle_20261116T165537.html",
+      "sha256": "c9727bebabd4a59c31a40c559c119e62520588eb31ae2f08452078f9f8e085c1"
+    }
+  ],
+  "notes": [
+    "Published income and borrowing limits vary by employment/income category and co-applicant; a single salary threshold is not applied.",
+    "Vehicle quotation, hypothecation, income evidence and financing percentage require lender assessment.",
+    "Flexi-pay schedules require a separate calculation and are not assumed by the standard EMI calculator."
+  ]
+}

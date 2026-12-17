@@ -1,0 +1,27 @@
+digraph G {
+      graph [bgcolor="white",pad=.35,nodesep=.4,ranksep=.65,fontname="Arial",fontsize=19,compound=true];
+      node [shape=box,style="rounded,filled",fillcolor="#EDF3FC",color="#486C96",penwidth=1.3,fontname="Arial",fontsize=17,margin=".19,.14"];
+      edge [color="#486C96",fontcolor="#34475F",fontname="Arial",fontsize=13,arrowsize=.8];
+      rankdir=TB;
+      
+  subgraph cluster_mobile {label="PRESENTATION LAYER"; app [label="React Native + Expo + TypeScript\nNavigation | Forms | Localization | Network states"];}
+  subgraph cluster_api {label="API / ORCHESTRATION LAYER"; api [label="Node.js + Express\nSchemas | CORS | Errors | Rate limiting"];}
+  subgraph cluster_fin {label="FINANCIAL SERVICE LAYER";
+    engine [label="FastAPI adapter\nLegacy and category eligibility rules"];
+    cost [label="EMI and cost estimates\nExplainable ranking"];
+    docs [label="Exact-product\ndocument guidance"];
+    model [label="Separate experimental\nsynthetic approval model",fillcolor="#E9F6F4"];
+    {rank=same;engine;cost;docs;model;}
+  }
+  subgraph cluster_data {label="DATA AND EVIDENCE LAYER";
+    data [label="Normalized / reviewed JSON\nOptional MongoDB catalogue",shape=cylinder];
+    raw [label="Official evidence\nHistory | Refresh reports",shape=cylinder];
+    artifact [label="Versioned model JSON\nFeature contract and audit",shape=cylinder];
+    {rank=same;data;raw;artifact;}
+  }
+  app -> api [label="REST / JSON"]; api -> engine; api -> cost; api -> docs; api -> model;
+  data -> engine [constraint=false]; data -> cost [constraint=false]; raw -> docs [constraint=false]; artifact -> model [constraint=false];
+  engine -> data [style=invis]; docs -> raw [style=invis];model -> artifact [style=invis];
+  raw -> data [label="reviewed refresh",style=dashed];
+
+    }

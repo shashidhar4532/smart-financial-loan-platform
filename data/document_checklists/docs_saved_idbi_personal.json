@@ -1,0 +1,80 @@
+{
+  "id": "docs_saved_idbi_personal",
+  "category": "personal",
+  "lender": "IDBI Bank",
+  "product_ids": [
+    "idbi_personal"
+  ],
+  "scope": "personal",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "you need to submit identity and residence proof"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "you need to submit identity and residence proof"
+    },
+    {
+      "id": "salary",
+      "labels": {
+        "en": "Latest salary slip / salary certificate",
+        "hi": "नवीनतम वेतन पर्ची / वेतन प्रमाणपत्र",
+        "kn": "ಇತ್ತೀಚಿನ ವೇತನ ಚೀಟಿ / ವೇತನ ಪ್ರಮಾಣಪತ್ರ"
+      },
+      "condition": "salaried",
+      "evidence": "latest salary slip, form no.16"
+    },
+    {
+      "id": "itr_form16",
+      "labels": {
+        "en": "Latest ITR / Form 16, where applicable",
+        "hi": "नवीनतम आयकर रिटर्न / फॉर्म 16, जहाँ लागू हो",
+        "kn": "ಇತ್ತೀಚಿನ ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್ / ಫಾರ್ಮ್ 16, ಅನ್ವಯಿಸಿದರೆ"
+      },
+      "condition": "salaried",
+      "evidence": "form no.16, last six month"
+    },
+    {
+      "id": "bank6",
+      "labels": {
+        "en": "Last 6 months’ bank statements",
+        "hi": "पिछले 6 महीनों का बैंक विवरण",
+        "kn": "ಕಳೆದ 6 ತಿಂಗಳ ಬ್ಯಾಂಕ್ ವಿವರ"
+      },
+      "condition": "all",
+      "evidence": "last six month’s bank statement"
+    },
+    {
+      "id": "application",
+      "labels": {
+        "en": "Completed application and photographs",
+        "hi": "भरा हुआ आवेदन और फ़ोटो",
+        "kn": "ಪೂರ್ಣ ಅರ್ಜಿ ಮತ್ತು ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "affix a photograph on the application"
+    }
+  ],
+  "source": {
+    "url": "https://www.idbi.bank.in/faq-personal-loan.aspx",
+    "retrieved_at_utc": "2026-11-16T17:39:13.917196+00:00",
+    "source_file": "data/raw/personal_expansion/idbi_personal_20261116T173913Z.html",
+    "sha256": "7a1235f93970e54f828c359571e6620f7aa0ad085901dd828af8bc2ac98e5e73"
+  },
+  "reviewed_at_utc": "2026-11-17T06:18:33.116433+00:00"
+}

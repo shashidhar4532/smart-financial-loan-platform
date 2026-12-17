@@ -1,0 +1,79 @@
+{
+  "schema_version": "category-v1",
+  "id": "indian_bank_salary",
+  "category": "personal",
+  "lender": "Indian Bank",
+  "product_name": "Salary Loan - IB Clean Loan to Salaried Class",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 84
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "processing_fee": {
+      "percentage": null,
+      "minimum_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 21,
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Minimum Entry Age 21 years",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 84,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Repayment tenor: Max 84 months",
+      "source_index": 0
+    },
+    {
+      "field": "total_work_experience_months",
+      "operator": "min",
+      "value": 24,
+      "label": "Total Work Experience",
+      "employment_types": [
+        "corporate",
+        "government",
+        "salaried"
+      ],
+      "exhaustive": false,
+      "evidence": "minimum service/ experience of 2 years",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://indianbank.bank.in/en/salary-loan-ib-clean-loan-to-salaried-class",
+      "final_url": "https://indianbank.bank.in/en/salary-loan-ib-clean-loan-to-salaried-class",
+      "retrieved_at_utc": "2026-11-16T17:32:35.358552+00:00",
+      "source_file": "data/raw/personal_expansion/indian_bank_salary_20261116T173235Z.html",
+      "sha256": "ba314ffad4450ad78249ede5481101d9095cfadb915ca4f9e2a15e889fb939a0",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "This record is the salary term-loan variant, not the overdraft. Amount caps differ by salary/check-off arrangement; there is no universal INR 50-lakh cap.",
+    "Take-home pay, employer eligibility and closure before superannuation require confirmation.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

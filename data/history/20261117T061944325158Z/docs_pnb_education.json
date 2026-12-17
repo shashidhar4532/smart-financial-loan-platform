@@ -1,0 +1,110 @@
+{
+  "id": "docs_pnb_education",
+  "category": "education",
+  "lender": "Punjab National Bank",
+  "product_ids": [
+    "pnb_education"
+  ],
+  "scope": "education",
+  "caveat": "pnb_education",
+  "caveat_evidence": "If PAN is not available at the time of sanction, the same must be obtained before disbursement of loan. ** Copy of Visa is required before first disbursement",
+  "items": [
+    {
+      "id": "home_application",
+      "labels": {
+        "en": "Completed home-loan application forms",
+        "hi": "भरे हुए गृह ऋण आवेदन पत्र",
+        "kn": "ಪೂರ್ಣಗೊಳಿಸಿದ ಗೃಹ ಸಾಲ ಅರ್ಜಿಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Loan application on Bank`s format."
+    },
+    {
+      "id": "photos",
+      "labels": {
+        "en": "Passport-size photographs",
+        "hi": "पासपोर्ट आकार के फ़ोटो",
+        "kn": "ಪಾಸ್‌ಪೋರ್ಟ್ ಗಾತ್ರದ ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Passport size photograph."
+    },
+    {
+      "id": "kyc",
+      "labels": {
+        "en": "Applicant and co-applicant KYC documents, as applicable",
+        "hi": "आवेदक और सह-आवेदक के KYC दस्तावेज़, जहाँ लागू हों",
+        "kn": "ಅರ್ಜಿದಾರ ಮತ್ತು ಸಹ ಅರ್ಜಿದಾರರ KYC ದಾಖಲೆಗಳು, ಅನ್ವಯಿಸಿದಂತೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of Identity and Address as per Bank’s KYC Guidelines."
+    },
+    {
+      "id": "age",
+      "labels": {
+        "en": "One accepted age / date-of-birth proof",
+        "hi": "एक स्वीकार्य आयु / जन्मतिथि प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಯಸ್ಸು / ಜನ್ಮದಿನಾಂಕದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of Age."
+    },
+    {
+      "id": "pan",
+      "labels": {
+        "en": "PAN card",
+        "hi": "पैन कार्ड",
+        "kn": "ಪ್ಯಾನ್ ಕಾರ್ಡ್"
+      },
+      "condition": "all",
+      "evidence": "Copy of PAN*."
+    },
+    {
+      "id": "academic",
+      "labels": {
+        "en": "Academic records / qualifying marksheets",
+        "hi": "शैक्षणिक रिकॉर्ड / योग्यता अंकपत्र",
+        "kn": "ಶೈಕ್ಷಣಿಕ ದಾಖಲೆಗಳು / ಅರ್ಹತಾ ಅಂಕಪಟ್ಟಿಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Proof of having cleared last qualifying examination."
+    },
+    {
+      "id": "admission",
+      "labels": {
+        "en": "Admission / offer letter",
+        "hi": "प्रवेश / ऑफ़र पत्र",
+        "kn": "ಪ್ರವೇಶ / ಆಫರ್ ಪತ್ರ"
+      },
+      "condition": "all",
+      "evidence": "Letter of admission."
+    },
+    {
+      "id": "expenses",
+      "labels": {
+        "en": "Course fee / study-expense schedule",
+        "hi": "पाठ्यक्रम शुल्क / पढ़ाई खर्च का विवरण",
+        "kn": "ಪಠ್ಯಕ್ರಮ ಶುಲ್ಕ / ಶಿಕ್ಷಣ ವೆಚ್ಚದ ವಿವರ"
+      },
+      "condition": "all",
+      "evidence": "Prospectus of the course wherein charges like Admission Fee, Examination Fee, Hostel Charges etc. are mentioned."
+    },
+    {
+      "id": "passport",
+      "labels": {
+        "en": "Passport for overseas studies",
+        "hi": "विदेश में पढ़ाई के लिए पासपोर्ट",
+        "kn": "ವಿದೇಶದ ಶಿಕ್ಷಣಕ್ಕಾಗಿ ಪಾಸ್‌ಪೋರ್ಟ್"
+      },
+      "condition": "overseas",
+      "evidence": "Photocopy of passport and visa for studies abroad"
+    }
+  ],
+  "source": {
+    "url": "https://pnb.bank.in/checklist.html",
+    "retrieved_at_utc": "2026-11-17T06:12:13.066469+00:00",
+    "source_file": "data/raw/multi_category/docs_pnb_checklist_20261117T061213Z.html",
+    "sha256": "36af9cb43865c54ea06c63f397cc9064ea00c06ed6930fcccf7122cdef21d464"
+  },
+  "reviewed_at_utc": "2026-11-17T06:18:33.174663+00:00"
+}

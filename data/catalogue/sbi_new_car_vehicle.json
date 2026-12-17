@@ -1,0 +1,87 @@
+{
+  "schema_version": "category-v1",
+  "id": "sbi_new_car_vehicle",
+  "category": "vehicle",
+  "lender": "State Bank of India",
+  "product_name": "SBI New Car Loan",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://sbi.bank.in/web/personal-banking/loans/auto-loans/sbi-new-car-loan-scheme",
+      "final_url": "https://sbi.bank.in/web/personal-banking/loans/auto-loans/sbi-new-car-loan-scheme",
+      "retrieved_at_utc": "2026-11-17T06:42:49.220457+00:00",
+      "source_file": "data/raw/multi_category/monthly_855da3ebeb01d9f8_20261117T064249Z.html",
+      "sha256": "cad438a0d8e5542abd6fd4ea4ca0d6ba9191b59649751f677c7274312634aa50",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 84
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 21.0,
+      "source_index": 0,
+      "evidence": "individual aged 21 to 70 years",
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "age",
+      "operator": "max",
+      "value": 70.0,
+      "source_index": 0,
+      "evidence": "individual aged 21 to 70 years",
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 84.0,
+      "source_index": 0,
+      "evidence": "Repayment Tenure (7 years)",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "vehicle_type",
+      "operator": "equals",
+      "value": "new_car",
+      "source_index": 0,
+      "evidence": "SBI New Car Loan",
+      "label": "Vehicle type",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Published income and borrowing limits vary by employment/income category and co-applicant; a single salary threshold is not applied.",
+    "Vehicle quotation, hypothecation, income evidence and financing percentage require lender assessment.",
+    "Flexi-pay schedules require a separate calculation and are not assumed by the standard EMI calculator."
+  ],
+  "documents": {}
+}

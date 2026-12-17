@@ -1,0 +1,86 @@
+{
+  "schema_version": "category-v1",
+  "id": "pnb_swaagat_personal",
+  "category": "personal",
+  "lender": "Punjab National Bank",
+  "product_name": "PNB Swaagat - New to Bank Personal Loan",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": 25000,
+      "max": 1000000
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "processing_fee": {
+      "percentage": null,
+      "minimum_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_amount",
+      "operator": "min",
+      "value": 25000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Minimum Loan upto Rs. 25,000",
+      "source_index": 0
+    },
+    {
+      "field": "loan_amount",
+      "operator": "max",
+      "value": 1000000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Maximum Loan upto Rs. Rs. 10 Lakhs",
+      "source_index": 0
+    },
+    {
+      "field": "age",
+      "operator": "confirmation",
+      "value": null,
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Minimum Age above 21 Years and upto 60 Years",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "confirmation",
+      "value": null,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Flexible Repayment Tenure upto 72 months",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pnb.bank.in/NTBPL.html",
+      "final_url": "https://pnb.bank.in/NTBPL.html",
+      "retrieved_at_utc": "2026-11-17T06:41:46.421954+00:00",
+      "source_file": "data/raw/multi_category/monthly_85f2fea29a896efb_20261117T064146Z.html",
+      "sha256": "1cb699957c2bb646eda81c06bbe3f181d7c6f6f04f797d78d644e2952fb98d55",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "The source also says \"72 years\" in its repayment paragraph, conflicting with \"72 months\". Neither value is silently selected.",
+    "New-to-bank salaried customers with an account at another bank are the target group. Account eligibility and exact age boundary need confirmation.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

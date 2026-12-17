@@ -1,0 +1,87 @@
+{
+  "schema_version": "category-v1",
+  "id": "union_vehicle_new_car",
+  "category": "vehicle",
+  "lender": "Union Bank of India",
+  "product_name": "Union Miles (new non-electric four-wheeler)",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://www.unionbankofindia.bank.in/en/details/union-vehicle",
+      "final_url": "https://www.unionbankofindia.bank.in/en/details/union-vehicle",
+      "retrieved_at_utc": "2026-11-16T18:34:19.065223+00:00",
+      "source_file": "data/raw/multi_category/union_vehicle_20261116T183419Z.html",
+      "sha256": "41c4e5a8741e76206021db26a7a85fa3eb45bc5b2a0db4347f30fc9962d7579f",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    },
+    {
+      "url": "https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf",
+      "final_url": "https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf",
+      "retrieved_at_utc": "2026-11-16T18:43:11.617746+00:00",
+      "source_file": "data/raw/multi_category/union_rates_20261116T184311Z.pdf",
+      "sha256": "379b05874753f5f8507e59566c57b54438dc9cc9b417170b51bd157915e32187",
+      "fetch_method": "public_pdf",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "interest_rate": {
+      "starting_rate": 7.85,
+      "maximum_rate": 10.25,
+      "rate_type": "floating",
+      "quote_type": "published_range",
+      "personalized": false,
+      "status": "published",
+      "original_text": "New 4 -Wheeler 825 & above EBLR – 0.40% = 7. 85% 800 to 824 EBLR – 0.40% = 7. 85% EBLR – 0.35% = 7. 90% 776 – 799 EBLR – 0.25% = 8.00% EBLR – 0.20% = 8.05% 750 - 775 EBLR – 0.20% = 8.05% EBLR – 0.15% = 8.10% -1 & 1 to 5 EBLR – 0.25% = 8.00% 700 - 749 EBLR + 0.20% = 8.45% EBLR + 0.25% = 8. 50% 680-699 EBLR + 0.75% = 9.00% 650-679 EBLR + 1.50% = 9 .75% below 650 EBLR + 2.00% = 10. 25%",
+      "source_index": 1,
+      "conditions": "Non-electric Union Miles floating-rate grid; score and employment determine actual pricing. Rate rows do not override the separate eligibility criteria."
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    }
+  },
+  "rules": [
+    {
+      "field": "vehicle_type",
+      "operator": "equals",
+      "value": "new_car",
+      "source_index": 0,
+      "evidence": "Purchase of New 4-Wheeler",
+      "label": "Vehicle type",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "credit_score",
+      "operator": "min",
+      "value": 700.0,
+      "source_index": 0,
+      "evidence": "a minimum CIBIL score of 700 is required",
+      "label": "Credit score",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Non-electric Union Miles scope. Electric/hybrid Green Miles is a different scheme. Pre-owned cars must not be older than three years; exact vehicle evidence needs confirmation.",
+    "Numeric repayment tenure was not established from accessible product text. Income, deductions, vehicle valuation, margin and actual rate require lender assessment. A good credit score alone does not establish eligibility."
+  ],
+  "documents": {}
+}

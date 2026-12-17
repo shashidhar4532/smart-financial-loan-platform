@@ -1,0 +1,162 @@
+[
+  {
+    "application": {
+      "market": "US_historical_Boston",
+      "category": "home",
+      "currency": "USD",
+      "acknowledge_research_scope": true,
+      "loan_amount": 172972.972972973,
+      "annual_income": 100000,
+      "property_price": 216216.2162162162,
+      "term_months": 360,
+      "self_employed": false,
+      "bankruptcy_record": false,
+      "credit_history_clean": true
+    },
+    "expected_probability": 0.9511711527857503
+  },
+  {
+    "application": {
+      "market": "US_historical_Boston",
+      "category": "home",
+      "currency": "USD",
+      "acknowledge_research_scope": true,
+      "loan_amount": 152380.95238095237,
+      "annual_income": 100000,
+      "property_price": 170238.09523809524,
+      "term_months": 180,
+      "self_employed": false,
+      "bankruptcy_record": false,
+      "credit_history_clean": true
+    },
+    "expected_probability": 0.9487248004175732
+  },
+  {
+    "application": {
+      "market": "US_historical_Boston",
+      "category": "home",
+      "currency": "USD",
+      "acknowledge_research_scope": true,
+      "loan_amount": 122456.14035087719,
+      "annual_income": 100000,
+      "property_price": 135789.47368421053,
+      "term_months": 360,
+      "self_employed": false,
+      "bankruptcy_record": false,
+      "credit_history_clean": true
+    },
+    "expected_probability": 0.9341728063496069
+  },
+  {
+    "application": {
+      "market": "US_historical_Boston",
+      "category": "home",
+      "currency": "USD",
+      "acknowledge_research_scope": true,
+      "loan_amount": 15015.015015015015,
+      "annual_income": 100000,
+      "property_price": 31231.23123123123,
+      "term_months": 360,
+      "self_employed": true,
+      "bankruptcy_record": false,
+      "credit_history_clean": true
+    },
+    "expected_probability": 0.9719426680082414
+  },
+  {
+    "application": {
+      "market": "US_historical_Boston",
+      "category": "home",
+      "currency": "USD",
+      "acknowledge_research_scope": true,
+      "loan_amount": 211864.40677966102,
+      "annual_income": 100000,
+      "property_price": 305084.74576271186,
+      "term_months": 360,
+      "self_employed": true,
+      "bankruptcy_record": false,
+      "credit_history_clean": true
+    },
+    "expected_probability": 0.9399869388001959
+  },
+  {
+    "application": {
+      "market": "US_historical_Boston",
+      "category": "home",
+      "currency": "USD",
+      "acknowledge_research_scope": true,
+      "loan_amount": 54838.70967741935,
+      "annual_income": 100000,
+      "property_price": 183870.96774193548,
+      "term_months": 120,
+      "self_employed": false,
+      "bankruptcy_record": false,
+      "credit_history_clean": true
+    },
+    "expected_probability": 0.9934889964262089
+  },
+  {
+    "application": {
+      "market": "US_historical_Boston",
+      "category": "home",
+      "currency": "USD",
+      "acknowledge_research_scope": true,
+      "loan_amount": 105649.71751412429,
+      "annual_income": 100000,
+      "property_price": 132203.38983050847,
+      "term_months": 360,
+      "self_employed": true,
+      "bankruptcy_record": false,
+      "credit_history_clean": true
+    },
+    "expected_probability": 0.920463900056937
+  },
+  {
+    "application": {
+      "market": "US_historical_Boston",
+      "category": "home",
+      "currency": "USD",
+      "acknowledge_research_scope": true,
+      "loan_amount": 19969.96996996997,
+      "annual_income": 100000,
+      "property_price": 17717.71771771772,
+      "term_months": 360,
+      "self_employed": false,
+      "bankruptcy_record": false,
+      "credit_history_clean": true
+    },
+    "expected_probability": 0.8751941821733159
+  },
+  {
+    "application": {
+      "market": "US_historical_Boston",
+      "category": "home",
+      "currency": "USD",
+      "acknowledge_research_scope": true,
+      "loan_amount": 200000.0,
+      "annual_income": 100000,
+      "property_price": 294871.7948717949,
+      "term_months": 360,
+      "self_employed": false,
+      "bankruptcy_record": false,
+      "credit_history_clean": false
+    },
+    "expected_probability": 0.7968581967534777
+  },
+  {
+    "application": {
+      "market": "US_historical_Boston",
+      "category": "home",
+      "currency": "USD",
+      "acknowledge_research_scope": true,
+      "loan_amount": 166086.95652173914,
+      "annual_income": 100000,
+      "property_price": 356521.73913043475,
+      "term_months": 360,
+      "self_employed": true,
+      "bankruptcy_record": false,
+      "credit_history_clean": false
+    },
+    "expected_probability": 0.8226947803845329
+  }
+]

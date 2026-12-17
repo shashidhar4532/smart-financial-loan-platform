@@ -1,0 +1,86 @@
+{
+  "schema_version": "category-v1",
+  "id": "pnb_gold_emi",
+  "category": "gold",
+  "lender": "Punjab National Bank",
+  "product_name": "PNB Digital Gold Loan (retail emi)",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://pnb.bank.in/DigitalGoldLoan.html",
+      "final_url": "https://pnb.bank.in/DigitalGoldLoan.html",
+      "retrieved_at_utc": "2026-11-16T18:26:03.701531+00:00",
+      "source_file": "data/raw/multi_category/pnb_gold_20261116T182603Z.html",
+      "sha256": "8b8c3a16f39b7ed5bbdca2cf9455b572df720862cc6cdeaac3eb17c0eddc4792",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": 25000,
+      "max": 2500000
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 36
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "resident_indian",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "A individual person resident of India",
+      "label": "Resident Indian",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_amount",
+      "operator": "min",
+      "value": 25000.0,
+      "source_index": 0,
+      "evidence": "Minimum Rs 25,000/- and Maximum Rs 25,00,000/- per borrower",
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_amount",
+      "operator": "max",
+      "value": 2500000.0,
+      "source_index": 0,
+      "evidence": "Minimum Rs 25,000/- and Maximum Rs 25,00,000/- per borrower",
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 36.0,
+      "source_index": 0,
+      "evidence": "EMI- Maximum 36 months",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Retail/non-agricultural variant only; agriculture limits and overdraft terms are separate.",
+    "Gold ownership, appraisal, margin, existing exposure and charges require confirmation. Benchmark-linked rate is not converted to a numeric rate without a verified benchmark."
+  ],
+  "documents": {}
+}

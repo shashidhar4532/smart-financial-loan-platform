@@ -1,0 +1,76 @@
+{
+  "schema_version": "category-v1",
+  "id": "icici_education",
+  "category": "education",
+  "lender": "ICICI Bank",
+  "product_name": "ICICI Bank Education Loan",
+  "repayment_type": "deferred_emi",
+  "sources": [
+    {
+      "url": "https://www.icici.bank.in/personal-banking/loans/education-loan",
+      "final_url": "https://www.icici.bank.in/personal-banking/loans/education-loan",
+      "retrieved_at_utc": "2026-11-17T06:38:46.655824+00:00",
+      "source_file": "data/raw/multi_category/monthly_980d7f5b0c5d3df2_20261117T063846Z.html",
+      "sha256": "9ae0ac5f95c81ea08fcab0aba394436712f2285250ea3c0d6779bc81d775a1f5",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 180
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "indian_national",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "Any Indian citizen who has secured confirmed admission",
+      "label": "Indian nationality",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "admission_secured",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "secured confirmed admission to a recognised institution",
+      "label": "Admission secured",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 180.0,
+      "source_index": 0,
+      "evidence": "repayment tenure of up to 15 years",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Amount, rates, security and co-applicant requirements vary by course, institution and profile.",
+    "Moratorium interest and capitalization must be established before a total-cost estimate is possible."
+  ],
+  "documents": {}
+}

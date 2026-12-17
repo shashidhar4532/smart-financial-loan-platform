@@ -1,0 +1,66 @@
+{
+  "schema_version": "category-v1",
+  "id": "indian_home",
+  "category": "home",
+  "lender": "Indian Bank",
+  "product_name": "IB General Home Loan (purchase/construction)",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://indianbank.bank.in/en/ib-home-loan",
+      "final_url": "https://indianbank.bank.in/en/ib-home-loan",
+      "retrieved_at_utc": "2026-11-16T18:34:03.593207+00:00",
+      "source_file": "data/raw/multi_category/indian_home_20261116T183403Z.html",
+      "sha256": "8e51e862d40d89a152face7b3a39e41656b1875d582c6641daee7d182584eb49",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 360
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 18.0,
+      "source_index": 0,
+      "evidence": "Entry Age 18 years",
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 360.0,
+      "source_index": 0,
+      "evidence": "General Home Loan: Maximum 30 years",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "General home purchase/construction only; repairs/renovation, commercial real estate and balance transfer have different schedules or remaining-tenure constraints.",
+    "Income deductions, employment/business history, property title, margin and any construction holiday require assessment. Tenure includes the holiday period."
+  ],
+  "documents": {}
+}

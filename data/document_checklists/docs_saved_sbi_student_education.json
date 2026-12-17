@@ -1,0 +1,130 @@
+{
+  "id": "docs_saved_sbi_student_education",
+  "category": "education",
+  "lender": "State Bank of India",
+  "product_ids": [
+    "sbi_student_education"
+  ],
+  "scope": "education",
+  "caveat": "sbi_kyc",
+  "caveat_evidence": "No fresh KYC document is required.",
+  "items": [
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "new_kyc",
+      "evidence": "Proof of Identity (Anyone)"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "new_kyc",
+      "evidence": "Proof of Residence/ Address (Anyone)"
+    },
+    {
+      "id": "pan",
+      "labels": {
+        "en": "PAN card",
+        "hi": "पैन कार्ड",
+        "kn": "ಪ್ಯಾನ್ ಕಾರ್ಡ್"
+      },
+      "condition": "if_applicable",
+      "evidence": "PAN is mandatory if not available in system"
+    },
+    {
+      "id": "passport",
+      "labels": {
+        "en": "Passport for overseas studies",
+        "hi": "विदेश में पढ़ाई के लिए पासपोर्ट",
+        "kn": "ವಿದೇಶದ ಶಿಕ್ಷಣಕ್ಕಾಗಿ ಪಾಸ್‌ಪೋರ್ಟ್"
+      },
+      "condition": "overseas",
+      "evidence": "Passport is mandatory for students for Studies Abroad"
+    },
+    {
+      "id": "academic",
+      "labels": {
+        "en": "Academic records / qualifying marksheets",
+        "hi": "शैक्षणिक रिकॉर्ड / योग्यता अंकपत्र",
+        "kn": "ಶೈಕ್ಷಣಿಕ ದಾಖಲೆಗಳು / ಅರ್ಹತಾ ಅಂಕಪಟ್ಟಿಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Mark sheet of 10th, 12th, Graduation (if applicable), Entrance Exam Result"
+    },
+    {
+      "id": "admission",
+      "labels": {
+        "en": "Admission / offer letter",
+        "hi": "प्रवेश / ऑफ़र पत्र",
+        "kn": "ಪ್ರವೇಶ / ಆಫರ್ ಪತ್ರ"
+      },
+      "condition": "all",
+      "evidence": "Proof of admission to course [Offer Letter/ Admission Letter/ ID card if available]"
+    },
+    {
+      "id": "expenses",
+      "labels": {
+        "en": "Course fee / study-expense schedule",
+        "hi": "पाठ्यक्रम शुल्क / पढ़ाई खर्च का विवरण",
+        "kn": "ಪಠ್ಯಕ್ರಮ ಶುಲ್ಕ / ಶಿಕ್ಷಣ ವೆಚ್ಚದ ವಿವರ"
+      },
+      "condition": "all",
+      "evidence": "Schedule of expenses for course"
+    },
+    {
+      "id": "co_salary",
+      "labels": {
+        "en": "Salaried co-applicant’s latest salary slip / certificate",
+        "hi": "वेतनभोगी सह-आवेदक की नवीनतम वेतन पर्ची / प्रमाणपत्र",
+        "kn": "ವೇತನದಾರ ಸಹ ಅರ್ಜಿದಾರರ ಇತ್ತೀಚಿನ ವೇತನ ಚೀಟಿ / ಪ್ರಮಾಣಪತ್ರ"
+      },
+      "condition": "co_salaried",
+      "evidence": "Latest Salary Slip or Salary Certificate"
+    },
+    {
+      "id": "co_itr",
+      "labels": {
+        "en": "Co-applicant / guarantor income-tax returns / Form 16",
+        "hi": "सह-आवेदक / गारंटर के आयकर रिटर्न / फॉर्म 16",
+        "kn": "ಸಹ ಅರ್ಜಿದಾರ / ಖಾತರಿದಾರರ ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್ / ಫಾರ್ಮ್ 16"
+      },
+      "condition": "if_applicable",
+      "evidence": "Copy of latest Form 16 or IT Returns (ITR V)"
+    },
+    {
+      "id": "bank6",
+      "labels": {
+        "en": "Last 6 months’ bank statements",
+        "hi": "पिछले 6 महीनों का बैंक विवरण",
+        "kn": "ಕಳೆದ 6 ತಿಂಗಳ ಬ್ಯಾಂಕ್ ವಿವರ"
+      },
+      "condition": "all",
+      "evidence": "Last 6 months Bank Account Statements for all Bank Accounts held by the applicant/s"
+    },
+    {
+      "id": "property",
+      "labels": {
+        "en": "Property-related documents",
+        "hi": "संपत्ति संबंधी दस्तावेज़",
+        "kn": "ಆಸ್ತಿಗೆ ಸಂಬಂಧಿಸಿದ ದಾಖಲೆಗಳು"
+      },
+      "condition": "collateral",
+      "evidence": "Copy of Sale Deed and other documents of title to property in respect of immovable property"
+    }
+  ],
+  "source": {
+    "url": "https://sbi.bank.in/web/personal-banking/loans/education-loans/student-loan-scheme",
+    "retrieved_at_utc": "2026-11-17T06:38:52.562555+00:00",
+    "source_file": "data/raw/multi_category/monthly_431d38a92053000d_20261117T063852Z.html",
+    "sha256": "321558383f573790af63ad10bc24bd7967ee44251456e877350c029312c53292"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.410230+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "docs_saved_canara_ready_cash",
+  "category": "personal",
+  "lender": "Canara Bank",
+  "product_ids": [
+    "canara_ready_cash"
+  ],
+  "scope": "personal",
+  "caveat": "digital_only",
+  "caveat_evidence": "fully digital personal loan",
+  "items": [
+    {
+      "id": "aadhaar_otp",
+      "labels": {
+        "en": "Aadhaar-linked OTP consent / e-sign verification",
+        "hi": "आधार से जुड़े OTP द्वारा सहमति / ई-साइन सत्यापन",
+        "kn": "ಆಧಾರ್‌ಗೆ ಜೋಡಿಸಿದ OTP ಮೂಲಕ ಒಪ್ಪಿಗೆ / ಇ-ಸಹಿ ಪರಿಶೀಲನೆ"
+      },
+      "condition": "all",
+      "evidence": "Digital Documentation shall be invoked based on Aadhar number enabled OTP for consent/ acceptance for execution of E-stamping & E-Signing"
+    }
+  ],
+  "source": {
+    "url": "https://www.canarabank.bank.in/pages/canara-ready-cash",
+    "retrieved_at_utc": "2026-11-17T06:40:31.745584+00:00",
+    "source_file": "data/raw/multi_category/monthly_60c0acd3aa43c520_20261117T064031Z.html",
+    "sha256": "400c33671bc6a1438a8d632f31d0ebf8c819b591372ce2c03024aad6dcec1e3b"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.356240+00:00"
+}

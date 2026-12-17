@@ -1,0 +1,96 @@
+{
+  "schema_version": "category-v1",
+  "id": "idfc_firstmoney_personal",
+  "category": "personal",
+  "lender": "IDFC FIRST Bank",
+  "product_name": "FIRSTmoney Personal Loan",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": 50000,
+      "max": 1500000
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "processing_fee": {
+      "percentage": null,
+      "minimum_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 21,
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Your age should be between 21 to 60 years",
+      "source_index": 0
+    },
+    {
+      "field": "age",
+      "operator": "max",
+      "value": 60,
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Your age should be between 21 to 60 years",
+      "source_index": 0
+    },
+    {
+      "field": "loan_amount",
+      "operator": "min",
+      "value": 50000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "minimum loan amount offered is ₹50,000",
+      "source_index": 0
+    },
+    {
+      "field": "loan_amount",
+      "operator": "max",
+      "value": 1500000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "maximum loan amount offered is ₹15 lakhs",
+      "source_index": 0
+    },
+    {
+      "field": "credit_score",
+      "operator": "confirmation",
+      "value": null,
+      "label": "Credit Score",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "CIBIL Score: You should have a CIBIL Score of 710 or above",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan",
+      "final_url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan",
+      "retrieved_at_utc": "2026-11-17T06:41:30.015289+00:00",
+      "source_file": "data/raw/multi_category/monthly_076b803cd627d4b4_20261117T064130Z.html",
+      "sha256": "7b1c17da87041495e8e5bd11375fa956051b4daf7304b4257d43eb427c176609",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "The same page contains different credit-score statements by borrower group, including repeated salaried wording. The applicable threshold is conditional rather than an unconditional 710 minimum.",
+    "Offer availability, income assessment and the exact repayment/rate offer must be confirmed. A five-year offer validity is not treated as the loan tenure.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

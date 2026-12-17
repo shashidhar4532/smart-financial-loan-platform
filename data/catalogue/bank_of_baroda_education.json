@@ -1,0 +1,82 @@
+{
+  "schema_version": "category-v1",
+  "id": "bank_of_baroda_education",
+  "category": "education",
+  "lender": "Bank of Baroda",
+  "product_name": "Baroda Gyan (study in India)",
+  "repayment_type": "deferred_emi",
+  "sources": [
+    {
+      "url": "https://bankofbaroda.bank.in/loans/education-loan/baroda-gyan",
+      "final_url": "https://bankofbaroda.bank.in/loans/education-loan/baroda-gyan",
+      "retrieved_at_utc": "2026-11-17T06:38:44.764482+00:00",
+      "source_file": "data/raw/multi_category/monthly_3261c01a5dab8e58_20261117T063844Z.html",
+      "sha256": "ca56d4f7e8f9ada807827b23122e2ef08e08f43c052a34fd44f22bef75ee1bd8",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "interest_rate": {
+      "starting_rate": 10.05,
+      "maximum_rate": 10.15,
+      "rate_type": "floating",
+      "quote_type": "published_range",
+      "personalized": false,
+      "status": "published",
+      "original_text": "Baroda Gyan Conditions Study in India Upto Rs.7.50 Lakh Repo Rate + Spread BRLLR + 2.00% Effective Rate of Interest 10.15% Above Rs 7.50 lakh Repo Rate + Spread BRLLR + 1.90% Effective Rate of Interest 10.05%",
+      "source_index": 0,
+      "conditions": "Standard floating table: 10.15% up to ₹7.5 lakh, 10.05% above. Concessions and risk premium are conditional; Yoddha rate excluded."
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 180,
+      "status": "partially_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null,
+      "fee_type": "conditional",
+      "status": "published",
+      "original_text": "Unified Processing Charges- Up to Rs.7.50 Lakh :NIL Above Rs.7.50 Lakh: 1.00% of Loan amount maximum Rs. 10,000",
+      "source_index": 0,
+      "conditions": "Up to ₹7.5 lakh: nil; above: 1%, capped at ₹10,000. Property/legal, portal and tax charges may be additional."
+    }
+  },
+  "rules": [
+    {
+      "field": "admission_secured",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "should have secured confirmed admission for a higher education Course in India only",
+      "label": "Admission secured",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 180.0,
+      "source_index": 0,
+      "evidence": "Loans above RS. 7.50 Lakhs : Moratorium Period +Maximum -180- installments",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "India courses only. Up to ₹7.5 lakh the repayment maximum is 120 installments; above that it is 180. Amount-specific tenure remains conditional.",
+    "Medical/aviation and other courses have different amount limits. Parent co-obligation, collateral, nationality status, course recognition and margin require confirmation.",
+    "Interest during repayment holiday is added to principal; immediate EMI is not a valid total-cost estimate."
+  ],
+  "documents": {}
+}

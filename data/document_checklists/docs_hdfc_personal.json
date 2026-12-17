@@ -1,0 +1,30 @@
+{
+  "id": "docs_hdfc_personal",
+  "category": "personal",
+  "lender": "HDFC Bank",
+  "product_ids": [
+    "hdfc_bank"
+  ],
+  "scope": "digital_personal",
+  "caveat": "digital_conflict",
+  "caveat_evidence": "No documents are required for availing HDFC Bank Personal Loan",
+  "items": [
+    {
+      "id": "salary3",
+      "labels": {
+        "en": "Latest 3 salary slips",
+        "hi": "नवीनतम 3 वेतन पर्चियाँ",
+        "kn": "ಇತ್ತೀಚಿನ 3 ವೇತನ ಚೀಟಿಗಳು"
+      },
+      "condition": "salaried",
+      "evidence": "latest 3 salary slips as income proof along with your employer’s information"
+    }
+  ],
+  "source": {
+    "url": "https://www.hdfc.bank.in/personal-loan/documentation",
+    "retrieved_at_utc": "2026-11-17T06:40:42.648767+00:00",
+    "source_file": "data/raw/multi_category/monthly_481377f7f3d5a683_20261117T064042Z.html",
+    "sha256": "201612ef93d9676655932f9c444a7f62c21964d1c42dedfdfb15d7a6baea67a3"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.227157+00:00"
+}

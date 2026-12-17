@@ -1,0 +1,30 @@
+{
+  "id": "docs_saved_kvb_unsecured_personal",
+  "category": "personal",
+  "lender": "Karur Vysya Bank",
+  "product_ids": [
+    "kvb_unsecured_personal"
+  ],
+  "scope": "personal",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "salary",
+      "labels": {
+        "en": "Latest salary slip / salary certificate",
+        "hi": "नवीनतम वेतन पर्ची / वेतन प्रमाणपत्र",
+        "kn": "ಇತ್ತೀಚಿನ ವೇತನ ಚೀಟಿ / ವೇತನ ಪ್ರಮಾಣಪತ್ರ"
+      },
+      "condition": "salaried",
+      "evidence": "Salary Certificate is must to establish repayment capacity."
+    }
+  ],
+  "source": {
+    "url": "https://www.kvb.bank.in/personal/loans/personal-loans/personal-loan-unsecured/",
+    "retrieved_at_utc": "2026-11-17T06:41:35.961978+00:00",
+    "source_file": "data/raw/multi_category/monthly_ba58ec558ae298e1_20261117T064135Z.html",
+    "sha256": "04a1ed95a8b6b277e4f59d2f12bd507b594e6e7f6d72de8030882561ee204f1d"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.455751+00:00"
+}

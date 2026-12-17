@@ -1,0 +1,80 @@
+{
+  "id": "docs_saved_hdfc_home",
+  "category": "home",
+  "lender": "HDFC Bank",
+  "product_ids": [
+    "hdfc_home"
+  ],
+  "scope": "home",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "home_application",
+      "labels": {
+        "en": "Completed home-loan application forms",
+        "hi": "भरे हुए गृह ऋण आवेदन पत्र",
+        "kn": "ಪೂರ್ಣಗೊಳಿಸಿದ ಗೃಹ ಸಾಲ ಅರ್ಜಿಗಳು"
+      },
+      "condition": "all",
+      "evidence": "completed and signed Loan application form"
+    },
+    {
+      "id": "pan_form60",
+      "labels": {
+        "en": "PAN card or Form 60, as applicable",
+        "hi": "पैन कार्ड या फॉर्म 60, जहाँ लागू हो",
+        "kn": "ಪ್ಯಾನ್ ಕಾರ್ಡ್ ಅಥವಾ ಫಾರ್ಮ್ 60, ಅನ್ವಯಿಸಿದಂತೆ"
+      },
+      "condition": "all",
+      "evidence": "PAN Card or Form 60 (If the customer does not have a PAN Card)"
+    },
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Identity And Residence (KYC)"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "legal name & current address of Individuals"
+    },
+    {
+      "id": "income",
+      "labels": {
+        "en": "Income proof",
+        "hi": "आय प्रमाण",
+        "kn": "ಆದಾಯದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Income Documents Property Documents"
+    },
+    {
+      "id": "property",
+      "labels": {
+        "en": "Property-related documents",
+        "hi": "संपत्ति संबंधी दस्तावेज़",
+        "kn": "ಆಸ್ತಿಗೆ ಸಂಬಂಧಿಸಿದ ದಾಖಲೆಗಳು"
+      },
+      "condition": "property_purpose",
+      "evidence": "Property Documents Other Requirements"
+    }
+  ],
+  "source": {
+    "url": "https://homeloans.hdfc.bank.in/ps/home-loans-in-india",
+    "retrieved_at_utc": "2026-11-17T06:39:09.290097+00:00",
+    "source_file": "data/raw/multi_category/monthly_533cae5bbfc41b31_20261117T063909Z.html",
+    "sha256": "4dbb27eded1784b1d8626ea6ba4761e109a218b956b040bb6b616681167389e4"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.420238+00:00"
+}

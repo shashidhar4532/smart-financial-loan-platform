@@ -1,0 +1,57 @@
+{
+  "schema_version": "category-v1",
+  "id": "indian_education",
+  "category": "education",
+  "lender": "Indian Bank",
+  "product_name": "IB Education Loan IBA (regular higher education)",
+  "repayment_type": "deferred_emi",
+  "sources": [
+    {
+      "url": "https://indianbank.bank.in/en/ib-education-loan-iba",
+      "final_url": "https://indianbank.bank.in/en/ib-education-loan-iba",
+      "retrieved_at_utc": "2026-11-16T18:34:37.502107+00:00",
+      "source_file": "data/raw/multi_category/indian_education_20261116T183437Z.html",
+      "sha256": "d8d60101400ec1fd23ee004df48cd704617a1941874c17b09e7fe1ae5ec61ce8",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 180
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 180.0,
+      "source_index": 0,
+      "evidence": "Education Loan (Study in India, Abroad): Upto 180 EMIs",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Regular higher-education scope only; executive/part-time management has a different 120-EMI schedule with no holiday and is excluded.",
+    "Admission may include conditional overseas offers; it is not converted into a universal admission-confirmed rejection rule. Nationality/residency exceptions, recognized course, co-borrower, margin and security require assessment.",
+    "EMIs start after the course and applicable holiday. Accrued interest and capitalization remain unknown."
+  ],
+  "documents": {}
+}

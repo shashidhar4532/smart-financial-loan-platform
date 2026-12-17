@@ -1,0 +1,90 @@
+{
+  "schema_version": "category-v1",
+  "id": "central_bank_cent_personal",
+  "category": "personal",
+  "lender": "Central Bank of India",
+  "product_name": "Cent Personal Loan",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": 2000000
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 84
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "processing_fee": {
+      "percentage": 1.0,
+      "minimum_amount": null,
+      "maximum_amount": null,
+      "original_text": "Processing charges 1.00%"
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_amount",
+      "operator": "max",
+      "value": 2000000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Maximum Rs.20 Lakh",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 84,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Repayment period 84 Equated Monthly",
+      "source_index": 0
+    },
+    {
+      "field": "credit_score",
+      "operator": "min",
+      "value": 700,
+      "label": "Credit Score",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Transunion CIBIL 700",
+      "source_index": 0
+    },
+    {
+      "field": "employment_type",
+      "operator": "in",
+      "value": [
+        "corporate",
+        "government",
+        "salaried"
+      ],
+      "label": "Employment",
+      "employment_types": null,
+      "exhaustive": true,
+      "evidence": "Loan to be sanctioned to all permanent employees only",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://centralbank.bank.in/en/node/420",
+      "final_url": "https://centralbank.bank.in/en/node/420",
+      "retrieved_at_utc": "2026-11-16T17:32:34.935521+00:00",
+      "source_file": "data/raw/personal_expansion/central_bank_cent_personal_20261116T173234Z.html",
+      "sha256": "6f72a85c86be63f3d1cf5474a20eb4ede98fb3cb906a996530aa24a7ca55174b",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "Government/public employees need one year of service; corporate employees need three years. A salary account, gross annual income, take-home ratio and guarantee conditions apply.",
+    "The 84-instalment limit is additionally constrained to multiples of 12; exact schedule applicability requires confirmation. Defence fee waivers are conditional.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "docs_union_education",
+  "category": "education",
+  "lender": "Union Bank of India",
+  "product_ids": [
+    "union_education"
+  ],
+  "scope": "education",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "loan_application",
+      "labels": {
+        "en": "Completed loan application form",
+        "hi": "भरा हुआ ऋण आवेदन पत्र",
+        "kn": "ಪೂರ್ಣಗೊಳಿಸಿದ ಸಾಲದ ಅರ್ಜಿ"
+      },
+      "condition": "all",
+      "evidence": "Duly filled in the application form and credit information"
+    },
+    {
+      "id": "kyc",
+      "labels": {
+        "en": "Applicant and co-applicant KYC documents, as applicable",
+        "hi": "आवेदक और सह-आवेदक के KYC दस्तावेज़, जहाँ लागू हों",
+        "kn": "ಅರ್ಜಿದಾರ ಮತ್ತು ಸಹ ಅರ್ಜಿದಾರರ KYC ದಾಖಲೆಗಳು, ಅನ್ವಯಿಸಿದಂತೆ"
+      },
+      "condition": "all",
+      "evidence": "KYC documents of the applicant and co-applicant/guarantor"
+    },
+    {
+      "id": "photos",
+      "labels": {
+        "en": "Passport-size photographs",
+        "hi": "पासपोर्ट आकार के फ़ोटो",
+        "kn": "ಪಾಸ್‌ಪೋರ್ಟ್ ಗಾತ್ರದ ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Latest passport-size photograph"
+    },
+    {
+      "id": "co_income",
+      "labels": {
+        "en": "Co-applicant / guarantor income proof",
+        "hi": "सह-आवेदक / गारंटर का आय प्रमाण",
+        "kn": "ಸಹ ಅರ್ಜಿದಾರ / ಖಾತರಿದಾರರ ಆದಾಯ ದಾಖಲೆ"
+      },
+      "condition": "if_applicable",
+      "evidence": "ITR or Income proof of Borrower/Co-borrower/Guarantor, if any"
+    },
+    {
+      "id": "bank12",
+      "labels": {
+        "en": "Last 12 months’ bank statements",
+        "hi": "पिछले 12 महीनों का बैंक विवरण",
+        "kn": "ಕಳೆದ 12 ತಿಂಗಳ ಬ್ಯಾಂಕ್ ವಿವರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Last 12 months' bank statement of Borrower/Co-borrower/Guarantor"
+    }
+  ],
+  "source": {
+    "url": "https://www.unionbankofindia.bank.in/en/details/education-loan-documents-required",
+    "retrieved_at_utc": "2026-11-17T06:44:01.144439+00:00",
+    "source_file": "data/raw/multi_category/monthly_03511e428942756b_20261117T064401Z.html",
+    "sha256": "28b9f7d0718d982c45608f612c443c36ae00dfdf899c8971d28a9f9c5bc94087"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.467752+00:00"
+}

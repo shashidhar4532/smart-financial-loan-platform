@@ -1,0 +1,110 @@
+{
+  "id": "docs_icici_vehicle",
+  "category": "vehicle",
+  "lender": "ICICI Bank",
+  "product_ids": [
+    "icici_car_vehicle"
+  ],
+  "scope": "vehicle",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "application",
+      "labels": {
+        "en": "Completed application and photographs",
+        "hi": "भरा हुआ आवेदन और फ़ोटो",
+        "kn": "ಪೂರ್ಣ ಅರ್ಜಿ ಮತ್ತು ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Application form KYC Photographs"
+    },
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "proof of identity proof of address"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "proof of identity proof of address"
+    },
+    {
+      "id": "age",
+      "labels": {
+        "en": "One accepted age / date-of-birth proof",
+        "hi": "एक स्वीकार्य आयु / जन्मतिथि प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಯಸ್ಸು / ಜನ್ಮದಿನಾಂಕದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Age Proof Bank Statements"
+    },
+    {
+      "id": "bank",
+      "labels": {
+        "en": "Bank statements",
+        "hi": "बैंक विवरण",
+        "kn": "ಬ್ಯಾಂಕ್ ವಿವರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Bank Statements Signature Verification"
+    },
+    {
+      "id": "signature",
+      "labels": {
+        "en": "One accepted signature proof",
+        "hi": "एक स्वीकार्य हस्ताक्षर प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಸಹಿಯ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Signature Verification Income Proof"
+    },
+    {
+      "id": "salary",
+      "labels": {
+        "en": "Latest salary slip / salary certificate",
+        "hi": "नवीनतम वेतन पर्ची / वेतन प्रमाणपत्र",
+        "kn": "ಇತ್ತೀಚಿನ ವೇತನ ಚೀಟಿ / ವೇತನ ಪ್ರಮಾಣಪತ್ರ"
+      },
+      "condition": "salaried",
+      "evidence": "Latest Salary Slip or Form 16"
+    },
+    {
+      "id": "itr2",
+      "labels": {
+        "en": "Last 2 years’ income-tax returns",
+        "hi": "पिछले 2 वर्षों के आयकर रिटर्न",
+        "kn": "ಕಳೆದ 2 ವರ್ಷಗಳ ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್‌ಗಳು"
+      },
+      "condition": "self_employed",
+      "evidence": "Income Tax returns of 2 previous financial years"
+    },
+    {
+      "id": "business",
+      "labels": {
+        "en": "Business registration / business proof",
+        "hi": "व्यवसाय पंजीकरण / व्यवसाय प्रमाण",
+        "kn": "ವ್ಯಾಪಾರ ನೋಂದಣಿ / ವ್ಯಾಪಾರದ ದಾಖಲೆ"
+      },
+      "condition": "self_employed",
+      "evidence": "Business Stability proof or Ownership proof"
+    }
+  ],
+  "source": {
+    "url": "https://www.icici.bank.in/personal-banking/loans/car-loan/documentation",
+    "retrieved_at_utc": "2026-11-17T06:43:47.936670+00:00",
+    "source_file": "data/raw/multi_category/monthly_5916430a7b1f16cb_20261117T064347Z.html",
+    "sha256": "181f46a6b9179ebcd33b8bdc4dfd89b751297b075f3a14b52050126e78796aad"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.443750+00:00"
+}

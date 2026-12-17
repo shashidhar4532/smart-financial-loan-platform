@@ -1,0 +1,69 @@
+{
+  "schema_version": "category-v1",
+  "id": "sbi_student_education",
+  "category": "education",
+  "lender": "State Bank of India",
+  "product_name": "SBI Student Loan Scheme",
+  "repayment_type": "deferred_emi",
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 180
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "indian_national",
+      "operator": "equals",
+      "value": true,
+      "label": "Indian nationality",
+      "source_index": 0,
+      "evidence": "term loan granted to Indian Nationals"
+    },
+    {
+      "field": "admission_secured",
+      "operator": "equals",
+      "value": true,
+      "label": "Admission secured",
+      "source_index": 0,
+      "evidence": "where admission has been secured"
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 180,
+      "label": "Loan Tenure",
+      "source_index": 0,
+      "evidence": "Loan to be repaid in 15 years after the commencement of repayment"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://sbi.bank.in/web/personal-banking/loans/education-loans/student-loan-scheme",
+      "final_url": "https://sbi.bank.in/web/personal-banking/loans/education-loans/student-loan-scheme",
+      "retrieved_at_utc": "2026-11-16T16:55:37.002218+00:00",
+      "verification_status": "published_facts_checked",
+      "source_file": "data/raw/categories/sbi_student_education_20261116T165537.html",
+      "sha256": "febc424951db1ea9b5202b0d5479c21b1568b5ad2f7ea55c42c924e2fc59b041"
+    }
+  ],
+  "notes": [
+    "Amount limits depend on course, institution and study location; do not treat one limit as universal.",
+    "Course eligibility, co-borrower, margin and collateral requirements need lender confirmation.",
+    "Repayment starts after study and the repayment holiday. Accrued interest may be capitalized, so an immediate-EMI calculation is not a total-cost estimate."
+  ]
+}

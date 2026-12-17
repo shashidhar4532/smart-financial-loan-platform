@@ -1,0 +1,110 @@
+{
+  "id": "docs_uco_personal",
+  "category": "personal",
+  "lender": "UCO Bank",
+  "product_ids": [
+    "uco_cash_personal"
+  ],
+  "scope": "personal",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Identity Proof (Any one of the followings)"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Address Proof (Any one of the following documents)"
+    },
+    {
+      "id": "employment",
+      "labels": {
+        "en": "Employer ID / service or employment evidence",
+        "hi": "नियोक्ता पहचान / सेवा या रोजगार प्रमाण",
+        "kn": "ಉದ್ಯೋಗದಾತರ ಗುರುತು / ಸೇವೆ ಅಥವಾ ಉದ್ಯೋಗದ ದಾಖಲೆ"
+      },
+      "condition": "salaried",
+      "evidence": "Office Identity Card"
+    },
+    {
+      "id": "business",
+      "labels": {
+        "en": "Business registration / business proof",
+        "hi": "व्यवसाय पंजीकरण / व्यवसाय प्रमाण",
+        "kn": "ವ್ಯಾಪಾರ ನೋಂದಣಿ / ವ್ಯಾಪಾರದ ದಾಖಲೆ"
+      },
+      "condition": "if_applicable",
+      "evidence": "Proof of business such as GSTIN, Udyam Regn., ICAI Regn., Medical Council Regn., etc, as applicable"
+    },
+    {
+      "id": "salary3",
+      "labels": {
+        "en": "Latest 3 salary slips",
+        "hi": "नवीनतम 3 वेतन पर्चियाँ",
+        "kn": "ಇತ್ತೀಚಿನ 3 ವೇತನ ಚೀಟಿಗಳು"
+      },
+      "condition": "salaried",
+      "evidence": "Salary Slips for last three months"
+    },
+    {
+      "id": "itr_form16",
+      "labels": {
+        "en": "Latest ITR / Form 16, where applicable",
+        "hi": "नवीनतम आयकर रिटर्न / फॉर्म 16, जहाँ लागू हो",
+        "kn": "ಇತ್ತೀಚಿನ ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್ / ಫಾರ್ಮ್ 16, ಅನ್ವಯಿಸಿದರೆ"
+      },
+      "condition": "all",
+      "evidence": "Form 16 issued by the Office"
+    },
+    {
+      "id": "itr",
+      "labels": {
+        "en": "Income-tax returns, as requested for the applicant",
+        "hi": "आवेदक के लिए माँगे गए आयकर रिटर्न",
+        "kn": "ಅರ್ಜಿದಾರರಿಗೆ ಕೇಳಿರುವ ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್‌ಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Income tax Return/Assessment Order."
+    },
+    {
+      "id": "photos",
+      "labels": {
+        "en": "Passport-size photographs",
+        "hi": "पासपोर्ट आकार के फ़ोटो",
+        "kn": "ಪಾಸ್‌ಪೋರ್ಟ್ ಗಾತ್ರದ ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Two Passport size photographs of Applicant(s) & Guarantor(s)"
+    },
+    {
+      "id": "asset_statement",
+      "labels": {
+        "en": "Assets and liabilities statement / supporting evidence",
+        "hi": "संपत्ति और देनदारियों का विवरण / संबंधित प्रमाण",
+        "kn": "ಆಸ್ತಿ ಮತ್ತು ಹೊಣೆಗಾರಿಕೆಗಳ ವಿವರ / ಬೆಂಬಲ ದಾಖಲೆಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Statement of Means of Applicant(s) & Guarantor(s)"
+    }
+  ],
+  "source": {
+    "url": "https://www.uco.bank.in/documents/d/guest/uco-cash-loan",
+    "retrieved_at_utc": "2026-11-17T06:43:52.722680+00:00",
+    "source_file": "data/raw/multi_category/monthly_3242b661044a6aa2_20261117T064352Z.pdf",
+    "sha256": "5c001c9d1641e2ab92c78c33fb7b18fe8128bf2304dd6f2767899adf95e36980"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.464749+00:00"
+}

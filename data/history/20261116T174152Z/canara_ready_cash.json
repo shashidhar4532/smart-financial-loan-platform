@@ -1,0 +1,115 @@
+{
+  "schema_version": "category-v1",
+  "id": "canara_ready_cash",
+  "category": "personal",
+  "lender": "Canara Bank",
+  "product_name": "Canara Ready Cash",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": 50000,
+      "max": 1000000
+    },
+    "tenure": {
+      "min_months": 12,
+      "max_months": 60
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "processing_fee": {
+      "percentage": 0.5,
+      "minimum_amount": 500,
+      "maximum_amount": 2500,
+      "original_text": "0.50% of the loan amount with a minimum of Rs 500/- and maximum of Rs 2500"
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_amount",
+      "operator": "min",
+      "value": 50000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Minimum Rs. 50000 to Maximum upto Rs.10.00 Lakh",
+      "source_index": 0
+    },
+    {
+      "field": "loan_amount",
+      "operator": "max",
+      "value": 1000000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Minimum Rs. 50000 to Maximum upto Rs.10.00 Lakh",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "min",
+      "value": 12,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Minimum 12 Months to Maximum 60 Months",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 60,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Minimum 12 Months to Maximum 60 Months",
+      "source_index": 0
+    },
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 21,
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Minimum entry age 21 years",
+      "source_index": 0
+    },
+    {
+      "field": "age",
+      "operator": "max",
+      "value": 55,
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Maximum entry Age 55 years",
+      "source_index": 0
+    },
+    {
+      "field": "credit_score",
+      "operator": "min",
+      "value": 700,
+      "label": "Credit Score",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "CIC Score: 700 & above",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.canarabank.bank.in/pages/canara-ready-cash",
+      "final_url": "https://www.canarabank.bank.in/pages/canara-ready-cash",
+      "retrieved_at_utc": "2026-11-16T17:32:36.517103+00:00",
+      "source_file": "data/raw/personal_expansion/canara_ready_cash_20261116T173236Z.html",
+      "sha256": "400c33671bc6a1438a8d632f31d0ebf8c819b591372ce2c03024aad6dcec1e3b",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "Existing salaried Canara customers only, subject to account and offer eligibility. The source requires salary credit of INR 50,000 monthly and an additional post-EMI take-home test; general income alone cannot establish those conditions.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "bank_of_baroda_home",
+  "category": "home",
+  "lender": "Bank of Baroda",
+  "product_ids": [
+    "bank_of_baroda_home"
+  ],
+  "scope": "home_purpose",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "kyc",
+      "labels": {
+        "en": "Applicant and co-applicant KYC documents, as applicable",
+        "hi": "आवेदक और सह-आवेदक के KYC दस्तावेज़, जहाँ लागू हों",
+        "kn": "ಅರ್ಜಿದಾರ ಮತ್ತು ಸಹ ಅರ್ಜಿದಾರರ KYC ದಾಖಲೆಗಳು, ಅನ್ವಯಿಸಿದಂತೆ"
+      },
+      "condition": "all",
+      "evidence": "Various documents pertaining to KYC"
+    },
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "personal identification, property related documents"
+    },
+    {
+      "id": "property",
+      "labels": {
+        "en": "Property-related documents",
+        "hi": "संपत्ति संबंधी दस्तावेज़",
+        "kn": "ಆಸ್ತಿಗೆ ಸಂಬಂಧಿಸಿದ ದಾಖಲೆಗಳು"
+      },
+      "condition": "property_purpose",
+      "evidence": "property related documents, income proofs"
+    },
+    {
+      "id": "income",
+      "labels": {
+        "en": "Income proof",
+        "hi": "आय प्रमाण",
+        "kn": "ಆದಾಯದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "income proofs etc. are required for availing home loan"
+    }
+  ],
+  "source": {
+    "url": "https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan",
+    "retrieved_at_utc": "2026-11-17T06:39:08.199689+00:00",
+    "source_file": "data/raw/multi_category/monthly_b29b231a48424405_20261117T063908Z.html",
+    "sha256": "42580262a62751ec0cc49c3bec3ca5376164325e95a6a6d662c17702f0029f84"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.265737+00:00"
+}

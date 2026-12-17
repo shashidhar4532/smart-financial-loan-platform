@@ -1,0 +1,23 @@
+digraph G {
+      graph [bgcolor="white",pad=.35,nodesep=.4,ranksep=.65,fontname="Arial",fontsize=19,compound=true];
+      node [shape=box,style="rounded,filled",fillcolor="#EDF3FC",color="#486C96",penwidth=1.3,fontname="Arial",fontsize=17,margin=".19,.14"];
+      edge [color="#486C96",fontcolor="#34475F",fontname="Arial",fontsize=13,arrowsize=.8];
+      rankdir=TB;
+      
+  start [label="Open Smart Loans",shape=oval];
+  category [label="Choose a loan category\nPersonal | Home | Education | Vehicle | Gold"];
+  explore [label="Browse / search lender products"];
+  action [label="Choose action",shape=diamond];
+  compare [label="Select 2-6 same-category loans\nCompare published terms; no profile"];
+  profile [label="Enter category-relevant details\nChoose recommendation priority"];
+  eval [label="Shared backend evaluates criteria\nCalculates supported costs and ranks"];
+  results [label="View potential matches\nConditional labels and cost assumptions"];
+  detail [label="Open product explanation\nProfile value | Bank rule | Source"];
+  done [label="Return to exploration",shape=oval];
+  start -> category -> explore -> action;
+  action -> compare [label="compare"]; action -> profile [label="check fit"];
+  profile -> eval -> results -> detail -> done; compare -> detail;
+  {rank=same;start;category;explore;} {rank=same;action;profile;eval;}
+  {rank=same;compare;results;detail;}
+
+    }

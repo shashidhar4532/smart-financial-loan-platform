@@ -1,0 +1,56 @@
+{
+  "schema_version": "category-v1",
+  "id": "hdfc_bank_gold",
+  "category": "gold",
+  "lender": "HDFC Bank",
+  "product_name": "HDFC Bank Gold Loan (variant to be confirmed)",
+  "repayment_type": "unknown",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/gold-loan",
+      "final_url": "https://www.hdfc.bank.in/gold-loan",
+      "retrieved_at_utc": "2026-11-16T18:25:06.097275+00:00",
+      "source_file": "data/raw/multi_category/hdfc_bank_gold_20261116T182506Z.html",
+      "sha256": "b7bed05e6da275e90ff9b6b566fe678f68c7d15cfef7930d1e7ee7948e783d7c",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": null
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_tenure_months",
+      "operator": "confirmation",
+      "value": null,
+      "source_index": 0,
+      "evidence": "Tenure: Gold Loans available for tenure ranging from 6 to 42 months",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Page mixes interest-only, bullet, EMI and overdraft options. The 6–42 month headline is not assigned to every variant; repayment and tenure require confirmation.",
+    "Gold ownership, purity, valuation, margin and borrower eligibility require assessment. No EMI is estimated for an unspecified variant."
+  ],
+  "documents": {}
+}

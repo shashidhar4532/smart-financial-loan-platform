@@ -1,0 +1,74 @@
+{
+  "schema_version": "category-v1",
+  "id": "axis_bank_home",
+  "category": "home",
+  "lender": "Axis Bank",
+  "product_name": "Axis Bank Home Loan",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://www.axis.bank.in/loans/home-loan",
+      "final_url": "https://www.axis.bank.in/loans/home-loan",
+      "retrieved_at_utc": "2026-11-17T06:39:00.535227+00:00",
+      "source_file": "data/raw/multi_category/monthly_226fe21e3305007b_20261117T063900Z.html",
+      "sha256": "1a5df06fb2aed715457cb54e868cbc49f0cf9c8b16b637eccfeef89319523186",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown",
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 360,
+      "status": "partially_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 360.0,
+      "source_index": 0,
+      "evidence": "Maximum tenure up to 30 Years",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "age",
+      "operator": "confirmation",
+      "value": null,
+      "source_index": 0,
+      "evidence": "over 21 years at loan initiation and under 65 years at loan closure",
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "The source uses strict over-21 and under-65 wording; endpoints and employment-specific retirement limits require confirmation.",
+    "Property, margin, income, other liabilities and loan variant require assessment. Calculator rates are not offers."
+  ],
+  "documents": {}
+}

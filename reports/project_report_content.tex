@@ -1,0 +1,643 @@
+% Technical report content. Included in the generated standalone report.
+\clearpage
+\pagenumbering{roman}
+\chapter*{Abstract}
+\addcontentsline{toc}{chapter}{Abstract}
+Selecting a loan requires borrowers to interpret information distributed across lender websites, compare repayment costs, and understand requirements that vary by product. Published starting rates are often mistaken for personalized offers, while incomplete eligibility information makes simple yes-or-no recommendations unreliable. The Smart Financial Loan Comparison and Recommendation Platform addresses these difficulties through an Android application that brings together product information, financial estimates, criterion-level explanations, and multilingual assistance.
+
+The implemented catalogue contains 68 products across 29 unique banks and five categories: personal, home, education, vehicle, and gold loans. The platform checks a category-specific financial profile against available published criteria, distinguishes explicit failures from unknown requirements, and ranks candidate products according to user priorities. Users can also compare published terms without submitting personal information, calculate estimated equated monthly instalments, and obtain exact-product document guidance through an English, Hindi, or Kannada conversational interface.
+
+The application uses React Native, Expo, and TypeScript for the mobile interface, an Express REST API for validation and orchestration, and a Python FastAPI service for eligibility, financial calculations, ranking, and model inference. Local JSON records support demonstration without a database; MongoDB integration provides controlled product imports and historical snapshots. A separate constrained logistic model was trained on 44,993 usable rows from a public synthetic dataset. Its held-out ROC-AUC is 0.8557 and Brier score is 0.1184; these results describe synthetic-label prediction, not Indian bank approval. A thirty-day refresh pipeline preserves evidence and retains valid records on collection failure. The Android APK has been generated for a same-Wi-Fi college demonstration. Further real-lender validation, source completion, and physical-device acceptance testing remain necessary.
+
+\noindent\textbf{Keywords:} loan comparison, published eligibility, explainable recommendations, Android application, multilingual chatbot, EMI, synthetic approval modelling.
+
+\clearpage
+\tableofcontents
+\clearpage
+\listoffigures
+\clearpage
+\listoftables
+
+\clearpage
+\pagenumbering{arabic}
+\chapter{Introduction}
+Access to credit supports education, housing, transport, and personal expenditure. However, selecting a suitable product is difficult when lender pages express information using different units, rate conventions, eligibility descriptions, and fee conditions. A borrower may need to inspect several websites to find a product, estimate its repayment burden, and determine which requirements are satisfied. An apparently attractive rate may be only a starting rate and may not be applicable to that borrower.
+
+This project develops a mobile decision-support platform rather than a loan-sanctioning system. It organizes lender evidence and provides understandable comparisons, financial calculations, and published-criteria screening. The system separates information supplied by banks from estimates calculated by the application and from predictions produced by an experimental model. This separation prevents missing data from being interpreted as rejection and prevents a model output from overriding an explicit lender restriction.
+
+\section{Motivation}
+The motivation is to reduce the effort required to understand multiple loan offerings while retaining the qualifications attached to those offerings. A comparison interface should explain both available terms and unresolved information. For example, a product with a low advertised starting rate may have conditional fees, unpublished tenure details, or account-specific restrictions. A single cost or percentage cannot adequately represent these conditions.
+
+Language is another practical barrier. A borrower may understand a financial question more easily in Hindi or Kannada than in English. The project therefore provides a shared decision engine through translated forms and a customer-care-style assistant. Voice input and output provide additional interaction options where device services support them. The work also provides an opportunity to examine whether a public dataset can support a useful approval model without misrepresenting synthetic training labels as bank decisions.
+
+\section{Problem Statement}
+The problem is to design and implement an Android platform that consolidates heterogeneous lender information, checks relevant published requirements, explains uncertainty, and supports product comparison according to user needs. The platform must maintain source provenance, calculate estimates consistently, support five loan categories, and avoid inventing missing criteria or guaranteed approval outcomes.
+
+\section{Objectives of the Project}
+\begin{enumerate}[itemsep=3pt]
+\item Develop an Android interface for exploring products from multiple banks and loan categories.
+\item Normalize published rates, fees, amounts, tenure, requirements, and source information.
+\item Evaluate category-relevant profiles using a shared Python eligibility service.
+\item Provide explainable recommendations with compatibility and cost-based sorting.
+\item Compare selected products independently of personal financial data.
+\item Calculate EMI, total interest, and total repayment using server-side financial logic.
+\item Provide English, Hindi, and Kannada conversational assistance and document guidance.
+\item Integrate an experimental approval model with explicit scope and evaluation limits.
+\item Prepare a thirty-day evidence-preserving data refresh mechanism and an Android demonstration build.
+\end{enumerate}
+
+\section{Scope and Contributions}
+The current system covers 68 catalogue products, not every product offered by every bank. Its 29-bank count represents unique lenders across the catalogue, not 29 lenders in each category. Published-criteria compatibility, illustrative borrowing costs, and exact-product document excerpts form the operational scope. Private lender underwriting, live sanction decisions, loan disbursement, account aggregation, and credit-bureau retrieval are outside the implementation.
+
+The main contributions are a provenance-aware multi-category catalogue, explicit handling of missing and conflicting criteria, shared financial services for forms and chat, profile-free product comparison, and an independently evaluated research model. The project also demonstrates why dataset limitations and unsuitable learned feature effects must be reported alongside aggregate prediction metrics.
+
+\section{Organisation of the Report}
+Chapter~2 reviews relevant recommender-system and probability-modelling research. Chapter~3 describes the problem analysis and design methodology. Chapter~4 presents the system overview and principal workflows. Chapter~5 specifies the architecture and requirements. Chapter~6 explains the low-level design, algorithms, and mathematical formulation. Chapter~7 presents implementation evidence, evaluation, and screenshot placeholders. Chapter~8 summarizes the contributions and future work. The appendices provide image filenames, API contracts, and a demonstration checklist.
+
+\chapter{Literature Survey}
+This chapter reviews research relevant to recommendation, evaluation, calibration, and lending-model limitations. Numbered citations and bibliography entries follow IEEE-style conventions. The reviewed methods provide design context; their published results are not presented as results achieved by this project.
+
+\section{Recommender-System Foundations}
+Adomavicius and Tuzhilin survey content-based, collaborative, and hybrid recommendation approaches, including the limitations of available user and item information~\cite{adomavicius}. Their framework helps distinguish product-feature matching from recommendations learned from previous interactions. This project lacks reliable borrower-product interaction histories and therefore uses published requirements and explicit preferences instead of collaborative filtering. The survey motivates a modular design in which a future learned recommender could supplement an existing evidence-based decision layer. Its general recommendation concepts do not establish the suitability of any method for Indian lending.
+
+\section{Evaluation Beyond a Single Accuracy Measure}
+Herlocker \emph{et al.} discuss the evaluation of collaborative filtering systems in relation to user tasks, datasets, prediction quality, and other recommendation attributes~\cite{herlocker}. Their work motivates evaluating the loan platform through separate questions: whether explicit criteria are evaluated correctly, whether missing information is retained, and whether the interface supports comparison. The project does not claim a measured increase in user satisfaction or recommendation relevance because a controlled user study has not been completed. Software regression checks and a prediction holdout answer narrower questions than an end-user effectiveness study.
+
+\section{Learning-Based Recommendation}
+Cheng \emph{et al.} present Wide \& Deep learning, combining linear feature interactions with neural representations for recommendation~\cite{cheng}. The work illustrates how different forms of generalization can be combined when suitable interaction data are available. Its application domain and data scale differ substantially from this project. A comparable trained loan-ranking system would require reliable borrower-product outcomes or preference records. Consequently, the current product ranking remains deterministic and explainable; the project does not claim to implement the Wide \& Deep architecture.
+
+\section{Probability Calibration}
+Niculescu-Mizil and Caruana examine how classifier outputs relate to observed probabilities and evaluate calibration approaches~\cite{niculescu}. Their work supports the distinction between discrimination, classification, and probability quality. The project uses a separate sigmoid calibration partition and reports the Brier score as well as ROC-AUC. Calibration on a synthetic holdout does not demonstrate calibration for another population, country, or lender. This limitation is especially important when a percentage could otherwise be interpreted as a sanction probability.
+
+\section{Fairness and Credit-Scoring Scope}
+Kozodoi, Jacob, and Lessmann study fairness criteria and interventions in credit scoring~\cite{kozodoi}. Their discussion shows that model usefulness cannot be established through predictive performance alone. The project excludes several demographic inputs from its experimental feature set, but feature exclusion does not establish fairness because proxy relationships can remain. No subgroup fairness certification is claimed. Before real lending use, the model would require consented outcome data, appropriate subgroup evaluation, and a clear definition of the decision being predicted.
+
+\section{Comparison of Related Work}
+\begin{table}[H]
+\centering\small
+\caption{Research themes and their role in the project}
+\label{tab:literature}
+\begin{tabular}{p{0.19\textwidth}p{0.32\textwidth}p{0.38\textwidth}}
+\toprule
+Study & Theme & Project implication \\
+\midrule
+\cite{adomavicius} & Recommendation taxonomies & Match product attributes where interaction data are absent. \\
+\cite{herlocker} & Evaluation design & Evaluate financial correctness separately from user effectiveness. \\
+\cite{cheng} & Learned recommendation & Reserve learned product ranking for suitable outcome data. \\
+\cite{niculescu} & Calibrated probabilities & Assess probability quality as well as classification. \\
+\cite{kozodoi} & Fair credit scoring & Treat fairness as a separate validation requirement. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Identified Gap and Project Approach}
+The reviewed work does not remove the practical need to reconcile incomplete lender pages and display product-specific uncertainty. The project addresses that engineering gap by combining a reviewed catalogue, deterministic criterion evaluation, transparent financial calculations, and multilingual access. The experimental probability component is kept separate because the available synthetic data do not contain outcomes for the Indian lender products in the catalogue.
+
+\chapter{Problem Analysis and Design Methodology}
+\section{Existing Approach and Limitations}
+Manual loan research requires repeated navigation across lender pages and manual conversion of amount and tenure units. Generic comparison lists may omit conditional rates or fail to distinguish products with different repayment methods. A conventional binary eligibility implementation may reject users when a criterion is missing, even though no explicit lender prohibition has been published. Another risk is applying a generic public approval model to every product and presenting the resulting percentage as lender-specific.
+
+The proposed design addresses these issues through an evidence-first workflow. It retains the original source material, associates reviewed rules with exact products, and separates the absence of evidence from evidence of failure. It also distinguishes loan eligibility, product comparison, repayment estimation, and experimental prediction as different operations.
+
+\section{Development Methodology}
+Development proceeded incrementally from the existing SBI and HDFC personal-loan pipelines. Working normalizers and eligibility functionality were retained, and a service adapter was introduced rather than rewriting the financial rules in JavaScript. Additional banks and categories were integrated through reviewed catalogue records and category-specific rule modules. Mobile screens then consumed the shared API contracts.
+
+Each expansion required collection, normalization, validation, service integration, and interface handling. Later reviews addressed missing price fields, conditional-only result sets, exact-product document mapping, profile-free comparison, and misleading learned feature directions. These changes illustrate the need to validate both data semantics and visible behavior.
+
+\section{Data Collection}
+Official bank pages and PDFs provide product evidence. Collection retains source URLs, retrieval dates, raw evidence, and hashes. A failed request, CAPTCHA, or inaccessible source is reported rather than bypassed. Previously verified records remain active when refresh validation cannot support a replacement. The approach does not imply that a successful HTTP request proves every extracted term is complete or correct.
+
+\section{Normalization and Data Quality}
+Normalized fields include lender and product identifiers, category, interest information, amount limits, tenure, fees, requirements, repayment method, and provenance. The normalizer preserves distinctions between starting rates, ranges, and conditional offers. Amounts and tenure are standardized where the source supports conversion, while original wording remains available for review.
+
+Missing or conflicting criteria are retained. HDFC tenure evidence includes both 3--72 and 12--60 months in the preserved source context; the adapter must not arbitrarily select one. SBI tenure is not invented when extraction is insufficient. Preferred credit-score language is not converted into an unconditional minimum. Self-employment restrictions are applied only where explicit product evidence supports them.
+
+\section{Category-Specific Profile Design}
+The form contract requests fields relevant to the selected category. Personal loans may require income, employment, and experience. Education products can require admission, nationality, and co-borrower information. Vehicle products distinguish new cars, used cars, and two-wheelers. Secured products retain collateral-related conditions even when those conditions cannot be fully evaluated from the profile. The interface does not treat one generic form as complete underwriting for all five categories.
+
+\section{Feasibility}
+\subsection{Technical Feasibility}
+The design uses an existing Python foundation, a small Express orchestration layer, and a mobile framework with Android build support. Local JSON mode removes MongoDB as a prerequisite for demonstration. Native speech recognition requires a development or standalone native build; text input remains available when device services do not support recognition.
+\subsection{Operational Feasibility}
+The college demonstration runs the backend on a laptop and the installed Android app on the same network. The API endpoint can be changed in Settings without rebuilding the APK. The laptop must remain awake and reachable. This deployment is suitable for a supervised demonstration and does not provide an independently hosted public service.
+\subsection{Economic Feasibility}
+Core development uses open-source libraries and existing hardware. An Expo cloud build was used to generate the demonstration APK. No fabricated budget or operating-cost estimate is reported. A future hosted deployment would require a separate assessment of hosting, database, monitoring, and optional AI-provider costs.
+
+\chapter{System Overview}
+\section{System Boundary}
+The system accepts user-selected categories, search filters, comparison selections, and financial profiles. It returns catalogue information, published-criteria results, ranked candidates, estimated repayment values, and document guidance. External bank websites supply evidence. Android speech services support voice interaction. Banks retain responsibility for underwriting, verification, pricing, and sanction.
+
+\begin{figure}[H]
+\uploadimage{system-block-diagram}{0.9\textwidth}{7cm}
+\caption{Block diagram: Android interface, Express API, Python services, and data sources}
+\label{fig:block}
+\end{figure}
+Figure~\ref{fig:block} should show the Android application calling Express, Express forwarding financial operations to Python, and the collection pipeline producing reviewed catalogue records. Optional MongoDB storage should appear as a data layer, not as an alternative eligibility engine.
+
+\section{Major Modules}
+\subsection{Catalogue and Product Search}
+The catalogue provides five loan categories, lender filtering, search suggestions, and product details. Details display rate type, published limits, conditions, source links, and freshness. Bank counts are calculated from catalogue records. Information-only products remain identifiable rather than being presented as fully screenable recommendations.
+\subsection{Eligibility and Recommendations}
+The shared Python service evaluates rules and produces criterion-level explanations. The mobile interface presents potential matches and makes conditional status visible. Selecting a result opens the submitted values, relevant bank conditions, cost assumptions, and sources. Recommendation ordering uses the chosen priority while preserving eligibility groups.
+\subsection{EMI and Comparison}
+The calculator estimates amortizing repayment using principal, annual rate, and months. The published-product comparison accepts two to six distinct products in the same category. It does not require age, salary, or credit-score inputs. Bullet, deferred, or unspecified repayment structures are not silently converted into immediate standard EMI schedules.
+\subsection{Multilingual Support and Documents}
+The assistant uses message bubbles, quick replies, translated prompts, and shared category fields. Required-document lookup uses exact products. All 68 products are selectable; verified excerpts are available for 56, while 12 retain explicit verification gaps. A document list from another scheme is not substituted merely because the bank name matches.
+\subsection{Experimental Approval Research}
+The approval page invokes a separate model contract. It does not alter the published-criteria engine or populate bank-specific probabilities. Its inputs and output interpretation are constrained by the available synthetic dataset and trained artifact.
+
+\section{Principal User Workflows}
+A user can explore a category without entering a profile, compare published products, or open the EMI calculator independently. For personalized screening, the user selects a category, provides the relevant details, chooses a priority, and reviews candidate explanations. The chatbot offers another interface to the same screening workflow. Settings provide language and demo-server configuration.
+
+\begin{figure}[H]
+\uploadimage{application-workflow}{0.9\textwidth}{7cm}
+\caption{Application workflow from category selection to explained loan results}
+\label{fig:workflow}
+\end{figure}
+
+\chapter{System Architecture and High Level Design}
+\section{Layered Architecture}
+The architecture separates presentation, orchestration, financial decision logic, and evidence storage. The Android layer manages navigation, forms, localization, network state, and rendering. Express validates requests and provides a consistent API boundary. Python implements the authoritative eligibility and financial operations. The collection pipeline and database utilities manage evidence and catalogue persistence separately from user interactions.
+
+\begin{figure}[H]
+\uploadimage{system-architecture}{0.94\textwidth}{8cm}
+\caption{Layered architecture and service responsibilities}
+\label{fig:architecture}
+\end{figure}
+
+\section{Mobile Application}
+React Native, Expo SDK 55, TypeScript, and Expo Router provide the application foundation. The home dashboard places EMI, eligibility, comparison, recommendations, the loan assistant, and approval research in a compact tool grid. Category selection reveals relevant lenders and products. Loading, empty, retry, and invalid-input states prevent incomplete network operations from appearing as valid results. Safe-area spacing keeps tab actions above Android system controls.
+
+\section{Express API}
+The Express layer uses schema validation, structured error handling, CORS configuration, security headers, and rate limiting. It forwards valid financial requests to Python rather than duplicating rules. Product comparison can read the active local or MongoDB catalogue without invoking eligibility. Profiles containing unexpected fields and comparisons containing unknown or cross-category IDs are rejected.
+
+\section{Python Financial Service}
+FastAPI adapts the preserved eligibility foundation and category modules. It exposes product, field-contract, evaluation, EMI, comparison, document, and research-model operations. Shared calculations ensure that chat and forms do not use different definitions of eligibility or cost. JSON model artifacts support inference without loading arbitrary pickled objects.
+
+\section{Data Storage and Provenance}
+Local records support a self-contained development demonstration. MongoDB integration uses Mongoose schemas for catalogue and snapshot persistence. Controlled import hashes records, skips identical entries, and preserves prior snapshots. The API protects against evaluating a stale MongoDB catalogue using mismatched Python source records. Financial profiles and chat transcripts are not stored by default.
+
+\begin{table}[H]
+\centering\small
+\caption{Logical data entities and their responsibilities}
+\label{tab:entities}
+\begin{tabular}{p{0.24\textwidth}p{0.65\textwidth}}
+\toprule Entity & Stored information \\ \midrule
+Loan product & Identifier, lender, category, terms, repayment method, reviewed rules, and validation metadata. \\
+Source evidence & Official URL, retrieval timestamp, content hash, original wording, and evidence context. \\
+Product snapshot & Previous product state and change history from controlled imports. \\
+Document checklist & Exact-product mapping, document entries, conditions, translations, and evidence links. \\
+Model artifact & Feature contract, coefficients, transformations, calibration, source hash, and evaluation metadata. \\
+Refresh report & Due state, source results, retained records, validation issues, and run timestamps. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Software and Hardware Requirements}
+\begin{table}[H]
+\centering\small
+\caption{Implementation requirements}
+\begin{tabular}{p{0.27\textwidth}p{0.62\textwidth}}
+\toprule Area & Requirement \\ \midrule
+Mobile & React Native 0.83, Expo SDK 55, React 19, TypeScript, Expo Router. \\
+API & Node.js, Express, validation and security middleware. \\
+Financial service & Python, FastAPI, Uvicorn; separate training dependencies for retraining. \\
+Database & MongoDB and Mongoose for database mode; not mandatory in local mode. \\
+Speech & Expo speech output; native recognition module and compatible Android services. \\
+Demonstration hardware & Laptop capable of running the services, Android phone, and shared local network. \\
+Deployment & Expo-generated Android APK; laptop API reachable over the same Wi-Fi. \\
+\bottomrule
+\end{tabular}
+\end{table}
+No minimum RAM, latency, or Android-version benchmark is invented; actual device compatibility must be verified against the generated build and available hardware.
+
+\section{Functional Requirements}
+\begin{enumerate}[label=\textbf{FR\arabic*:},leftmargin=1.7cm,itemsep=4pt]
+\item The system shall display the five supported categories and their available products.
+\item The system shall search products and display lender-specific published terms and sources.
+\item The system shall request profile fields relevant to the selected category.
+\item The system shall distinguish PASS, FAIL, UNKNOWN, and INFO criterion outcomes.
+\item The system shall explain matches and preserve unresolved lender conditions.
+\item The system shall rank results using the requested supported priority and disclose any fallback.
+\item The system shall calculate EMI, interest, and repayment, including zero-interest input.
+\item The system shall compare two to six same-category products without requiring a profile.
+\item The system shall support English, Hindi, and Kannada standard interface and chat flows.
+\item The system shall retrieve document guidance for the exact selected product.
+\item The system shall keep experimental prediction separate from lender eligibility.
+\item The system shall validate a demo API address before persisting it.
+\item The refresh program shall retain valid records when replacement evidence fails validation.
+\end{enumerate}
+
+\begin{figure}[H]
+\uploadimage{use-case-diagram}{0.88\textwidth}{7cm}
+\caption{Use cases for the borrower and data-maintenance operator}
+\label{fig:usecase}
+\end{figure}
+The borrower actor should connect to browsing, comparison, EMI, eligibility, recommendation, chat, and settings use cases. A maintenance actor should connect to source refresh, review, and controlled import. Loan sanction should remain outside the system boundary.
+
+\section{Non-functional Requirements}
+\begin{description}[style=nextline,leftmargin=0pt]
+\item[Traceability.] A displayed bank condition must remain associated with its evidence and retrieval context.
+\item[Consistency.] Forms and chat must call the same financial logic and preserve identical internal field meanings across languages.
+\item[Resilience.] Source failure must preserve valid records; network failure must produce a retry state rather than a fabricated result.
+\item[Privacy.] Financial profiles must remain transient by default; optional future persistence requires a separate consent and access-control design.
+\item[Maintainability.] Collection, normalization, eligibility, ranking, and UI logic must remain separate modules.
+\item[Deployment constraints.] Local HTTP is permitted for the college-demo variant; a future public deployment requires a reachable HTTPS backend.
+\item[Accessibility.] Forms must provide readable labels and validation; native voice functionality must report permission and service errors.
+\end{description}
+These requirements express implementation goals and constraints. They do not constitute a measured accessibility certification or security audit.
+
+\chapter{Software Architecture and Low Level Design}
+\section{Component Responsibilities and Interfaces}
+Catalogue functions assemble adapted legacy records and reviewed category records. Profile-field functions determine category-relevant questions. Rule evaluators return criterion evidence, status, and reason. Ranking consumes evaluated results without changing their rule outcomes. Document services resolve exact-product mappings. The model service validates its separate feature contract and loads the versioned artifact.
+
+\begin{figure}[H]
+\uploadimage{component-diagram}{0.92\textwidth}{7cm}
+\caption{Component interfaces between mobile, API, financial, and evidence modules}
+\end{figure}
+
+\section{Eligibility Evaluation Algorithm}
+For product $j$, let $C_j$ be the applicable criterion outcomes. Each outcome belongs to $\{\mathrm{PASS},\mathrm{FAIL},\mathrm{UNKNOWN},\mathrm{INFO}\}$. The aggregation rule is
+\begin{equation}
+E_j=\begin{cases}
+\text{Not eligible under published criteria}, & \mathrm{FAIL}\in C_j,\\
+\text{Conditional}, & \mathrm{FAIL}\notin C_j\ \land\ \mathrm{UNKNOWN}\in C_j,\\
+\text{Published criteria match}, & \text{otherwise}.
+\end{cases}
+\label{eq:eligibility}
+\end{equation}
+INFO provides context and does not cause rejection. Records with insufficient source evidence retain a separate insufficiency state instead of being treated as confirmed matches.
+
+\begin{enumerate}[label=\arabic*.,itemsep=3pt]
+\item Validate the category, profile values, priority, and optional product selection.
+\item Load candidate records and recover their reviewed criteria and provenance.
+\item Evaluate applicable criteria; retain the submitted value, lender rule, reason, and evidence.
+\item Produce UNKNOWN for missing or conflicting decision evidence rather than assuming failure.
+\item Aggregate criterion outcomes using Equation~\ref{eq:eligibility}.
+\item Calculate supported repayment estimates using the same requested amount and tenure.
+\item Rank results without modifying the underlying eligibility outcomes.
+\item Return conditional labels and unresolved conditions alongside the product explanations.
+\end{enumerate}
+
+\begin{figure}[H]
+\uploadimage{eligibility-flowchart}{0.85\textwidth}{8cm}
+\caption{Criterion evaluation and overall eligibility aggregation}
+\label{fig:eligibility-flow}
+\end{figure}
+
+\section{Recommendation Ordering}
+The compatibility order first separates published matches, conditional results, explicit failures, and insufficient-evidence records. Within compatible groups, fewer unresolved criteria and available estimated repayment values guide ordering. Cost priorities use the published starting/minimum rate, estimated EMI, or available fee scenario. Unknown values are ordered after known values within the same eligibility group. Product identifiers provide deterministic tie breaking.
+
+Processing-time and approval-probability priorities currently return an explicit compatibility fallback because comparable verified time data and applicable bank-specific outcomes are unavailable. The separate synthetic model does not remove this limitation. The response identifies the requested priority, effective priority, ranking explanation, metric availability, and fallback reason.
+
+\section{Financial Calculation}
+Let $P$ be principal, $a$ the annual nominal interest rate expressed as a percentage, $n$ the number of repayment months, and $r=a/1200$ the monthly rate. For a standard amortizing loan,
+\begin{equation}
+\mathrm{EMI}=P\frac{r(1+r)^n}{(1+r)^n-1},\qquad r>0.
+\label{eq:emi}
+\end{equation}
+For $r=0$, $\mathrm{EMI}=P/n$. Total repayment and total interest are
+\begin{equation}
+T=n\,\mathrm{EMI},\qquad I=T-P.
+\label{eq:repayment}
+\end{equation}
+When published evidence supports a fee scenario $F$, a repayment-plus-fee scenario can be displayed as $T+F$. It does not establish the total all-in borrowing cost if GST, additional charges, waivers, or personalized pricing remain unresolved. The calculator does not treat bullet or deferred repayment products as standard immediate amortizing loans without supporting evidence.
+
+\section{Profile-Free Product Comparison Algorithm}
+The comparison request contains a category and two to six distinct product identifiers. The service checks existence, uniqueness, and category consistency, preserves the selection order, and returns published terms. The endpoint rejects personal-profile fields. Information-only products can be compared because comparison does not require a favorable eligibility decision. EMI remains a separate calculation requiring principal, rate, and tenure.
+
+\section{Chat State and Language Handling}
+The assistant maintains a transient conversation, selected category, language, structured answers, and request state. It retrieves category fields and asks relevant questions using canonical internal names. Typed numeric answers can use common local digit forms and amount expressions; ambiguous input requires correction. Quick replies supply controlled categorical values. Once required information is sufficient, chat calls the shared financial workflow.
+
+\begin{figure}[H]
+\uploadimage{chat-state-diagram}{0.9\textwidth}{7cm}
+\caption{Chat states: category selection, profile collection, request, retry, and explained results}
+\end{figure}
+Language switching changes standard copy rather than creating a different financial engine. Original lender terms may remain in the source language. Text-to-speech uses device voices, while in-app speech recognition requires a native build, microphone permission, and a compatible recognition service. Expo Go provides a text-based fallback and can use keyboard dictation where available.
+
+\section{Sequence, Activity, and Data Flow}
+\begin{figure}[H]
+\uploadimage{eligibility-sequence-diagram}{0.94\textwidth}{7cm}
+\caption{Sequence for a mobile eligibility request through Express and Python}
+\end{figure}
+The sequence should show form validation, an Express request, Python evaluation, ranked response, and mobile detail rendering. Failed validation should return before evaluation. A service timeout should produce a retry state, not an empty successful recommendation.
+
+\begin{figure}[H]
+\uploadimage{loan-selection-activity-diagram}{0.9\textwidth}{7cm}
+\caption{Activity diagram for exploring, comparing, and screening loan products}
+\end{figure}
+\begin{figure}[H]
+\uploadimage{context-data-flow-diagram}{0.9\textwidth}{6cm}
+\caption{Context data flow between the borrower, platform, lender sources, and operator}
+\end{figure}
+\begin{figure}[H]
+\uploadimage{level-one-data-flow-diagram}{0.94\textwidth}{7cm}
+\caption{Level-one data flow for catalogue retrieval, evaluation, documents, and refresh}
+\end{figure}
+The data-flow diagrams should distinguish transient profile data from persisted catalogue evidence. Refresh receives lender documents, not borrower profiles. Published product terms and experimental-model features should appear as separate stores and flows.
+
+\section{Experimental Approval Model}
+\subsection{Dataset and Partitioning}
+The active research model uses the public Taweilo loan-approval classification dataset~\cite{taweilo}. Of 45,000 original rows, seven invalid rows were excluded and 44,993 were retained. The audit records 34,993 negative and 10,000 positive synthetic labels. Grouped random partitions contain 26,995 fitting rows, 8,999 calibration rows, and 8,999 test rows. Identical modeled feature profiles do not cross these partitions. Similar synthetic neighbours may still occur across partitions, and the random split is not a temporal or external lender validation.
+
+\subsection{Feature Representation}
+The model uses credit score, work experience, credit-history length, previous defaults, loan purpose, and a loan-to-annual-income ratio. Monthly INR income $M$ is converted to annual income $12M$, and the dimensionless monetary feature is
+\begin{equation}
+q=\frac{L}{12M},
+\label{eq:ratio}
+\end{equation}
+where $L$ is the requested amount. Scaling both monetary inputs by the same positive factor leaves $q$ unchanged. This supports consistent INR entry without inventing a dataset exchange rate; it does not make the training data representative of Indian borrowers.
+
+Age, gender, education, identifiers, offered interest, and supplied derived ratios are excluded from the active model. Housing ownership was removed after an unsupported synthetic association produced undesirable effects. A model loan-purpose label is not equivalent to a bank's home, gold, education, or vehicle product category.
+
+\subsection{Constrained Logistic Fit and Calibration}
+With transformed feature vector $x$, coefficients $w$, and intercept $b$, the raw score is $s=b+w^{\mathsf T}x$. A separately fitted sigmoid calibrator produces
+\begin{equation}
+\widehat p=\frac{1}{1+\exp[-(\alpha s+\beta)]},\qquad \alpha\geq 0.
+\label{eq:model}
+\end{equation}
+The fit constrains credit score and both experience coefficients to be nonnegative, and loan-to-income ratio and previous-default coefficients to be nonpositive. These are project modelling assumptions, not bank rules. Nonnegative calibration slope preserves their direction.
+
+The current constrained fit sets the credit-score, monetary-ratio, employment-experience, and credit-history coefficients to zero. Consequently, changing those inputs can leave the output unchanged. The implementation reports these limited effects rather than adding arbitrary bonuses. Credit input accepts 300--900, but any mapping outside the learned support is explicitly disclosed. Other unsupported inputs may lead to abstention rather than a fabricated percentage.
+
+\section{Thirty-Day Refresh Algorithm}
+The refresh manifest covers catalogue, pricing, and document dependencies and deduplicates them to 100 configured official URLs. A local due-state check prevents unnecessary collection before the thirty-day interval. When due, the worker acquires a lock, fetches evidence into staging, runs the reviewed builders, validates replacements, and activates acceptable records atomically. Previous versions are retained in history. Lost known numeric values or unresolved source errors preserve the active record and appear in the report.
+
+The Windows wrapper is designed for daily and login checks that collect only when due. Task registration did not persist consistently in the agent environment, so automatic scheduling is not confirmed active. The prepared installer must be run and its registration verified in the user's normal terminal. This is a documented deployment limitation, not a completed automatic cloud refresh service.
+
+\section{Deployment Design}
+\begin{figure}[H]
+\uploadimage{deployment-diagram}{0.9\textwidth}{7cm}
+\caption{Same-Wi-Fi deployment with Android APK and laptop-hosted financial services}
+\end{figure}
+Python listens on laptop loopback at port 8000, and Express provides the LAN-facing API on port 3000. The app uses the laptop's local address rather than phone-local \texttt{localhost}. Demo Settings validate and persist the server address. Metro is needed for development with Expo Go, but the installed standalone APK requires only the backend. The demo build permits local HTTP; public deployment requires a hosted HTTPS endpoint and further operational review.
+
+\chapter{Results}
+\section{Evaluation Basis}
+The following results are drawn from the implemented source, saved dataset/model audits, recorded checks, and the completed APK artifact. The report does not claim a new comprehensive test execution, controlled user study, latency benchmark, or physical-device certification. Different historical test counts refer to different targeted suites and should not be added together as one experiment.
+
+\section{Catalogue and Document Coverage}
+\begin{table}[H]
+\centering
+\caption{Current catalogue and exact-product document coverage}
+\label{tab:coverage}
+\begin{tabular}{lrrr}
+\toprule Category & Products & Document excerpts & Not verified \\ \midrule
+Personal & 30 & 21 & 9 \\
+Home & 9 & 8 & 1 \\
+Education & 9 & 9 & 0 \\
+Vehicle & 12 & 11 & 1 \\
+Gold & 8 & 7 & 1 \\
+\midrule Total & 68 & 56 & 12 \\ \bottomrule
+\end{tabular}
+\end{table}
+Table~\ref{tab:coverage} separates the availability of a catalogue entry from evidence-backed document excerpts. All products are selectable, but 12 do not have a verified exact-product checklist. The reviewed document layer contains 50 checklists and 277 entries; shared evidence can support multiple exact-product mappings. These excerpts do not replace a bank's full sanction or disbursement checklist. Coverage also does not imply complete numeric pricing for every product.
+
+\section{Eligibility and Comparison Results}
+The implementation preserves conditional candidates when unresolved criteria are present but no explicit criterion fails. This corrected a presentation issue in which confirmed-only filtering caused zero visible matches for otherwise plausible profiles. The underlying lender criteria were not relaxed to obtain more matches. Explicit failures and insufficient-evidence products remain distinguishable from potential matches.
+
+Comparison now accepts selected products directly, without a financial-profile form. Tests cover duplicate identifiers, unknown products, mixed categories, selection bounds, and rejection of personal-profile fields. The response declares published-term comparison rather than implying eligibility approval.
+
+\section{Illustrative EMI Calculation}
+For a principal of INR~500,000, an assumed annual rate of 12\%, and a tenure of 36 months, Equation~\ref{eq:emi} gives an EMI of approximately INR~16,607.15. Total repayment is approximately INR~597,857.58 and total interest is approximately INR~97,857.58 before fees and other charges. These are mathematical illustrations, not an observed offer from a catalogue bank. Calculations should retain internal precision before display rounding.
+
+For a zero-interest illustration using the same principal and tenure, the EMI is INR~13,888.89 and total interest is zero. These examples exercise the positive-rate and zero-rate branches without inventing lender pricing.
+
+\section{Experimental Model Evaluation}
+The held-out set contains 8,999 rows. ROC-AUC measures ordering of positive versus negative synthetic labels. The Brier score measures squared probability error, with lower values preferred. Balanced accuracy averages positive- and negative-class recall, reducing the misleading effect of the majority class. Log loss penalizes confident incorrect probabilities.
+
+\begin{table}[H]
+\centering
+\caption{Synthetic holdout results for the current constrained model}
+\label{tab:model}
+\begin{tabular}{lrr}
+\toprule Metric & Monotone-v4 & Saved baseline \\ \midrule
+ROC-AUC & 0.8557 & 0.5000 \\
+Brier score & 0.1184 & 0.1715 \\
+Log loss & 0.3311 & 0.5267 \\
+Balanced accuracy & 0.7122 & 0.5000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+The saved baseline uses a constant prior for probabilistic metrics and predicts the negative class for the confusion matrix. The model improves these synthetic-holdout metrics, but this does not establish Indian-bank accuracy or calibrated sanction percentages.
+
+\begin{table}[H]
+\centering
+\caption{Current model confusion matrix at the recorded decision threshold}
+\label{tab:confusion}
+\begin{tabular}{lrr}
+\toprule & Predicted negative & Predicted positive \\ \midrule
+Actual negative & 5997 & 1024 \\
+Actual positive & 850 & 1128 \\
+\bottomrule
+\end{tabular}
+\end{table}
+There are 7,021 actual negative and 1,978 actual positive test labels. Negative recall is about 85.42\% and positive recall about 57.03\%, giving balanced accuracy of 71.22\%. Ordinary accuracy is approximately 79.18\%, compared with a negative-only majority baseline of approximately 78.02\%. Reporting ordinary accuracy alone would therefore overstate the practical improvement.
+
+\section{Feature-Direction Analysis}
+Earlier unconstrained models learned counterintuitive income, score, housing, and experience associations. These were investigated instead of being accepted solely because the holdout metric was high. Removing housing and constraining feature directions reduced synthetic discrimination. The current audit's unconstrained comparator has ROC-AUC 0.9199, compared with 0.8557 for the constrained model. This is a trade-off in the current experiment, not evidence that constraints generally improve accuracy.
+
+Zero fitted effects are an important outcome: more experience, greater income, or higher credit score may not increase the estimate. The model is therefore not a reliable tool for advising a real borrower how to improve their chance of approval. Monotonic regression tests prevent directional reversals but do not establish usefulness, fairness, or causality. Real lender outcomes are required to address those questions.
+
+\section{Software Verification}
+\begin{table}[H]
+\centering\small
+\caption{Recorded validation areas and practical limits}
+\label{tab:tests}
+\begin{tabular}{p{0.23\textwidth}p{0.39\textwidth}p{0.27\textwidth}}
+\toprule Area & Recorded checks & Limit \\ \midrule
+Eligibility & Boundary values, missing criteria, multiple failures, employment restrictions, tenure conflicts. & Not private bank underwriting. \\
+Financial API & Input validation, zero-rate EMI, catalogue retrieval, same-category comparison. & Not personalized bank pricing. \\
+Research model & Saved holdout audit, inference parity, feature-direction sweeps, invalid artifact rejection. & Synthetic data only. \\
+Mobile & Request handling, chat parsing, API persistence, TypeScript, Android bundle export. & Device acceptance still required. \\
+Refresh & Cadence, locks, source preservation, validation and history. & Scheduled-task activation unresolved. \\
+\bottomrule
+\end{tabular}
+\end{table}
+The latest documented targeted model/comparison milestone records 44 Python tests. Demo packaging records 25 mobile tests plus TypeScript, Android export, and configuration checks. Backend comparison documentation records 20 backend tests at its milestone. These statements describe recorded checks with different scopes; they are not a claim that all suites were rerun together for this report.
+
+\section{Refresh and Android Build Results}
+The first recorded monthly refresh contacted 100 unique sources: 95 succeeded and five failed. It activated 63 product updates while preserving five products, and updated 48 document records while preserving two. All 68 catalogue products remained available. A partial refresh is explicitly reported rather than assigning a fresh timestamp to unchanged stale evidence.
+
+The cloud APK build completed successfully and the local artifact is 82,748,972 bytes. The Android package identifier is \texttt{com.smartfinancial.loans}. Successful packaging establishes that the native application artifact exists; it does not establish that every feature, microphone service, language voice, or screen has passed physical-device acceptance testing.
+
+\section{Application Snapshots}
+Replace the placeholders below with screenshots captured from the current application. The captions describe what each screenshot should demonstrate and do not substitute for the screenshots themselves.
+
+\begin{figure}[H]
+\uploadimage{home-dashboard}{0.65\textwidth}{10cm}
+\caption{Home dashboard with the tool grid and API-derived application highlights}
+\end{figure}
+\begin{figure}[H]
+\uploadimage{loan-category-products}{0.65\textwidth}{10cm}
+\caption{Selected loan category with lender names, search, and products}
+\end{figure}
+\begin{figure}[H]
+\uploadimage{loan-product-details}{0.65\textwidth}{10cm}
+\caption{Product details showing published terms, source links, and conditions}
+\end{figure}
+\begin{figure}[H]
+\uploadimage{eligibility-form}{0.65\textwidth}{10cm}
+\caption{Category-specific eligibility form and preference selection}
+\end{figure}
+\begin{figure}[H]
+\uploadimage{eligibility-results}{0.65\textwidth}{10cm}
+\caption{Potential matches with conditional labels and available cost estimates}
+\end{figure}
+\begin{figure}[H]
+\uploadimage{eligibility-match-details}{0.65\textwidth}{10cm}
+\caption{Expanded explanation comparing submitted values with lender requirements}
+\end{figure}
+\begin{figure}[H]
+\uploadimage{emi-calculator}{0.65\textwidth}{10cm}
+\caption{EMI, estimated interest, and total repayment for a stated assumption}
+\end{figure}
+\begin{figure}[H]
+\uploadimage{loan-comparison}{0.85\textwidth}{9cm}
+\caption{Same-category published product comparison without a personal profile}
+\end{figure}
+\begin{figure}[H]
+\uploadimage{loan-recommendations}{0.65\textwidth}{10cm}
+\caption{Loan recommendation order and its backend-generated explanation}
+\end{figure}
+\begin{figure}[H]
+\uploadimage{chatbot-english}{0.65\textwidth}{10cm}
+\caption{Customer-care-style English loan assistant}
+\end{figure}
+\begin{figure}[H]
+\uploadimage{chatbot-kannada}{0.65\textwidth}{10cm}
+\caption{Kannada assistant prompts and quick replies}
+\end{figure}
+\begin{figure}[H]
+\uploadimage{chatbot-hindi}{0.65\textwidth}{10cm}
+\caption{Hindi assistant prompts and quick replies}
+\end{figure}
+\begin{figure}[H]
+\uploadimage{required-documents}{0.65\textwidth}{10cm}
+\caption{Exact-product required-document guidance and source information}
+\end{figure}
+\begin{figure}[H]
+\uploadimage{voice-assistant}{0.65\textwidth}{10cm}
+\caption{Native-build voice controls and language selection}
+\end{figure}
+\begin{figure}[H]
+\uploadimage{approval-probability}{0.65\textwidth}{10cm}
+\caption{Experimental approval estimate with input adjustments and limited effects}
+\end{figure}
+\begin{figure}[H]
+\uploadimage{demo-server-settings}{0.65\textwidth}{10cm}
+\caption{Demo server configuration with test-before-save connection handling}
+\end{figure}
+
+\section{Limitations and Threats to Validity}
+Published lender criteria are incomplete proxies for actual underwriting. Sources may change, remain inaccessible, or require interpretation. A source retrieval timestamp is not independent verification of the bank's current offer. Numeric pricing and exact-document coverage remain uneven. Rankings using starting rates or fee scenarios are conditional estimates.
+
+The probability model's synthetic generation process, random split, flat numeric effects, and limited purpose support restrict external validity. Excluding demographic inputs does not establish fairness. Translation review, speech recognition, screen readability, and local-network setup require device testing. No reduction in application time, improvement in financial outcomes, or user-satisfaction gain is claimed without a suitable study.
+
+\chapter{Conclusion}
+The project integrates mobile interaction, lender evidence, and financial decision support into a working Android application. It extends an existing personal-loan foundation to 68 products across five categories and 29 unique banks. Users can inspect published terms, compare selected products without revealing a profile, calculate repayment estimates, and evaluate relevant requirements through a shared service.
+
+The design contributes explicit treatment of unknown criteria, traceable explanations, multilingual support, and evidence-preserving refresh. The generated APK supports a supervised demonstration with a laptop-hosted backend. The experimental model contributes a reproducible modelling study and demonstrates the need to investigate learned relationships rather than relying on headline accuracy. Its synthetic results are kept separate from real lender decisions.
+
+The implementation and recorded tests support the correctness of specific software behaviors, while remaining source gaps and validation limits define the boundaries of the contribution. The platform assists understanding and comparison; final eligibility verification, personalized pricing, and sanction remain bank responsibilities.
+
+\section{Scope for Future Work}
+\begin{enumerate}[itemsep=4pt]
+\item Expand and review exact-product pricing, fee conditions, tenure, and document evidence for incomplete records.
+\item Obtain lawful, consented Indian application outcomes with clear product, lender, time, and decision labels.
+\item Compare interpretable models and constrained alternatives using temporal and external tests, calibration, and subgroup analysis.
+\item Measure recommendation usefulness with defined user tasks and a controlled usability study.
+\item Verify native speech and translations on multiple physical Android devices.
+\item Activate and monitor the operating-system refresh schedule and add source-change review alerts.
+\item Deploy a hosted HTTPS API with monitored availability and appropriate operational security.
+\item Evaluate verified processing-time data before enabling genuine time-based ranking.
+\end{enumerate}
+
+\begin{thebibliography}{99}
+\addcontentsline{toc}{chapter}{Bibliography}
+\bibitem{adomavicius}
+G. Adomavicius and A. Tuzhilin, ``Toward the next generation of recommender systems: A survey of the state-of-the-art and possible extensions,'' \textit{IEEE Transactions on Knowledge and Data Engineering}, vol. 17, no. 6, pp. 734--749, Jun. 2005, doi: \href{https://doi.org/10.1109/TKDE.2005.99}{10.1109/TKDE.2005.99}.
+\bibitem{herlocker}
+J. L. Herlocker, J. A. Konstan, L. G. Terveen, and J. T. Riedl, ``Evaluating collaborative filtering recommender systems,'' \textit{ACM Transactions on Information Systems}, vol. 22, no. 1, pp. 5--53, Jan. 2004, doi: \href{https://doi.org/10.1145/963770.963772}{10.1145/963770.963772}.
+\bibitem{cheng}
+H.-T. Cheng \emph{et al.}, ``Wide \& deep learning for recommender systems,'' arXiv:1606.07792, 2016. [Online]. Available: \url{https://arxiv.org/abs/1606.07792}.
+\bibitem{niculescu}
+A. Niculescu-Mizil and R. Caruana, ``Predicting good probabilities with supervised learning,'' in \textit{Proc. 22nd International Conference on Machine Learning (ICML)}, 2005, pp. 625--632, doi: \href{https://doi.org/10.1145/1102351.1102430}{10.1145/1102351.1102430}.
+\bibitem{kozodoi}
+N. Kozodoi, J. Jacob, and S. Lessmann, ``Fairness in credit scoring: Assessment, implementation and profit implications,'' arXiv:2103.01907, version 4, 2022. [Online]. Available: \url{https://arxiv.org/abs/2103.01907}.
+\bibitem{taweilo}
+Taweilo, ``Loan approval classification data,'' Kaggle, dataset. [Online]. Available: \url{https://www.kaggle.com/datasets/taweilo/loan-approval-classification-data}. [Accessed: Nov. 20, 2026; downloaded project copy and source metadata retained].
+\end{thebibliography}
+
+\appendix
+\chapter{Project Image Filenames}
+Place the PNG files in the same directory as this \LaTeX{} source. Missing files produce labelled placeholders so that the report can be prepared before screenshots are available. Use current screenshots and draw project-specific diagrams; do not substitute unrelated examples.
+\begin{longtable}{p{0.47\textwidth}p{0.43\textwidth}}
+\caption{Image files to supply}\label{tab:images}\\
+\toprule Filename & Required content \\ \midrule\endfirsthead
+\toprule Filename & Required content \\ \midrule\endhead
+\path{sit-logo.png} & Official institute logo. \\
+\path{system-block-diagram.png} & Principal application and service blocks. \\
+\path{application-workflow.png} & Main user journeys. \\
+\path{system-architecture.png} & Presentation, API, Python, and storage layers. \\
+\path{use-case-diagram.png} & Borrower and maintenance use cases. \\
+\path{component-diagram.png} & Actual software module relationships. \\
+\path{eligibility-flowchart.png} & PASS/FAIL/UNKNOWN/INFO aggregation. \\
+\path{chat-state-diagram.png} & Chat collection, request, retry, and results. \\
+\path{eligibility-sequence-diagram.png} & Mobile--Express--Python sequence. \\
+\path{loan-selection-activity-diagram.png} & Exploration, comparison, screening activity. \\
+\path{context-data-flow-diagram.png} & External entities and platform data flows. \\
+\path{level-one-data-flow-diagram.png} & Internal processing and evidence stores. \\
+\path{deployment-diagram.png} & Phone and laptop network deployment. \\
+\path{home-dashboard.png} & Tool grid and application highlights. \\
+\path{loan-category-products.png} & Category-specific bank and product list. \\
+\path{loan-product-details.png} & Published terms and source conditions. \\
+\path{eligibility-form.png} & Category selection and profile fields. \\
+\path{eligibility-results.png} & Potential matches with conditional labels. \\
+\path{eligibility-match-details.png} & Profile-to-rule explanation. \\
+\path{emi-calculator.png} & Calculator inputs and estimates. \\
+\path{loan-comparison.png} & Profile-free same-category comparison. \\
+\path{loan-recommendations.png} & Ranked results and explanation. \\
+\path{chatbot-english.png} & English support conversation. \\
+\path{chatbot-kannada.png} & Kannada support conversation. \\
+\path{chatbot-hindi.png} & Hindi support conversation. \\
+\path{required-documents.png} & Exact-product document guidance. \\
+\path{voice-assistant.png} & Native speech controls. \\
+\path{approval-probability.png} & Experimental prediction and limitations. \\
+\path{demo-server-settings.png} & Test and save API connection. \\
+\bottomrule
+\end{longtable}
+
+\chapter{API and Model Evidence}
+\section{Representative API Contracts}
+\begin{longtable}{p{0.41\textwidth}p{0.49\textwidth}}
+\caption{Representative Express API operations}\\
+\toprule Operation & Responsibility \\ \midrule\endfirsthead
+\toprule Operation & Responsibility \\ \midrule\endhead
+\texttt{GET /api/health} & Confirm API and Python dependency health. \\
+\texttt{POST /api/compare-products} & Category and 2--6 distinct product IDs; no personal profile. \\
+\texttt{GET /api/documents} & Category and optional exact-product document lookup. \\
+\texttt{GET /api/approval-probability/model} & Active experimental feature and scope contract. \\
+\texttt{POST /api/approval-probability/predict} & Validated experimental prediction, adjustments, and limited effects. \\
+\bottomrule
+\end{longtable}
+The deployed source remains authoritative for complete request schemas and route details. The Python service provides interactive API documentation at its local \texttt{/docs} route. No API path in this appendix implies public hosting.
+
+\section{Reproducibility Evidence}
+The active model identifier is \texttt{taweilo-ratio-inr-monotone-v4}. The source dataset is retained under \path{data/raw/user_datasets/loan_data.csv}. The saved artifact is \path{data/models/approval_synthetic_taweilo_inr.json}, and the audit is \path{data/approval_research/taweilo_inr/audit.json}. The audit records partitions, class counts, metrics, confusion matrices, and group-overlap checks. These files support reproducibility without storing user financial profiles.
+
+\chapter{College Demonstration Checklist}
+\begin{enumerate}[itemsep=4pt]
+\item Connect the laptop and Android phone to the same Wi-Fi network.
+\item Start the Python service and Express API using the existing project startup configuration.
+\item Confirm that the health response is successful and that catalogue products are available.
+\item Open the installed APK and use Settings to test and save the laptop LAN API URL.
+\item Demonstrate category browsing, published-product comparison, and the EMI calculator.
+\item Submit a category-relevant profile and inspect conditional matches and rule explanations.
+\item Demonstrate document lookup and English, Hindi, and Kannada standard chat flows.
+\item Test native speech only with the required permissions and available device language services.
+\item Present the experimental prediction as a synthetic-data study rather than a bank sanction percentage.
+\item Verify the refresh task separately before claiming automatic monthly operation.
+\end{enumerate}
+
+\end{document}

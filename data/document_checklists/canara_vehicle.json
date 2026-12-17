@@ -1,0 +1,91 @@
+{
+  "id": "canara_vehicle",
+  "category": "vehicle",
+  "lender": "Canara Bank",
+  "product_ids": [
+    "canara_vehicle_new_car",
+    "canara_vehicle_used_car"
+  ],
+  "scope": "vehicle",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "application",
+      "labels": {
+        "en": "Completed application and photographs",
+        "hi": "भरा हुआ आवेदन और फ़ोटो",
+        "kn": "ಪೂರ್ಣ ಅರ್ಜಿ ಮತ್ತು ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Stipulated Loan Application with 2 passport size photos of applicant / Co-applicant or guarantor."
+    },
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "KYC documents of applicant/Co-applicant or guarantor."
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of Residence (Driver’s License/Voter Id/Passport / Aadhar Card / Electricity Bill/Telephone Bill etc., /Business Proof related GST and others."
+    },
+    {
+      "id": "salary6",
+      "labels": {
+        "en": "Last 6 months’ salary slips",
+        "hi": "पिछले 6 महीनों की वेतन पर्चियाँ",
+        "kn": "ಕಳೆದ 6 ತಿಂಗಳ ವೇತನ ಚೀಟಿಗಳು"
+      },
+      "condition": "salaried",
+      "evidence": "Latest 6 months’ salary slips (including Co-applicants)"
+    },
+    {
+      "id": "itr3",
+      "labels": {
+        "en": "Three years’ income-tax returns",
+        "hi": "3 वर्षों के आयकर रिटर्न",
+        "kn": "3 ವರ್ಷಗಳ ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್‌ಗಳು"
+      },
+      "condition": "self_employed",
+      "evidence": "IT Returns filed for the past three assessment years"
+    },
+    {
+      "id": "vehicle_quote",
+      "labels": {
+        "en": "Quotation from an authorised vehicle dealer",
+        "hi": "अधिकृत वाहन डीलर का कोटेशन",
+        "kn": "ಅಧಿಕೃತ ವಾಹನ ಮಾರಾಟಗಾರರ ಕೊಟೇಶನ್"
+      },
+      "condition": "all",
+      "evidence": "Quotation of Vehicle from Authorized Dealer."
+    },
+    {
+      "id": "valuation",
+      "labels": {
+        "en": "Vehicle valuation report",
+        "hi": "वाहन मूल्यांकन रिपोर्ट",
+        "kn": "ವಾಹನ ಮೌಲ್ಯಮಾಪನ ವರದಿ"
+      },
+      "condition": "used_vehicle",
+      "evidence": "Valuation Report of Automobile engineer in respect of use vehicles (if applicable)."
+    }
+  ],
+  "source": {
+    "url": "https://www.canarabank.bank.in/canara-vehicle",
+    "retrieved_at_utc": "2026-11-17T06:42:46.590864+00:00",
+    "source_file": "data/raw/multi_category/monthly_7d7f0ae12de986d5_20261117T064246Z.html",
+    "sha256": "8c8de716bbf62670fafd39c0092c302cb150cc872ff998f3546bbfd27cd2f783"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.248707+00:00"
+}

@@ -1,0 +1,111 @@
+{
+  "schema_version": "category-v1",
+  "id": "bank_of_baroda_vehicle",
+  "category": "vehicle",
+  "lender": "Bank of Baroda",
+  "product_name": "Baroda Car Loan (new car, fixed rate)",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://bankofbaroda.bank.in/loans/vehicle-loan/baroda-car-loan",
+      "final_url": "https://bankofbaroda.bank.in/loans/vehicle-loan/baroda-car-loan",
+      "retrieved_at_utc": "2026-11-16T18:26:01.570630+00:00",
+      "source_file": "data/raw/multi_category/bank_of_baroda_vehicle_20261116T182601Z.html",
+      "sha256": "ee5380919c32a938e7943cebc08ada351c530968726e92c48bbb8993e879deb5",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "interest_rate": {
+      "starting_rate": 8.5,
+      "maximum_rate": 11.2,
+      "rate_type": "fixed",
+      "quote_type": "published_range",
+      "personalized": false,
+      "status": "published",
+      "original_text": "Fixed Rate: Product Conditions Effective Rate of Interest Car Loan Conditions New Car Effective Rate of Interest From 8.50% to 11.20%",
+      "source_index": 0,
+      "conditions": "Fixed new-car table; the lower digital-loan banner is a different offer. Insurance-linked concessions are conditional."
+    },
+    "tenure": {
+      "min_months": 37,
+      "max_months": 84,
+      "status": "partially_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null,
+      "fee_type": "conditional",
+      "status": "published",
+      "original_text": "Loan amount upto Rs 10 lacs – Rs. 1500/- + GST Loan amount above Rs 10 lacs – Rs. 2000/- + GST",
+      "source_index": 0,
+      "conditions": "Standard fee: ₹1,500 up to ₹10 lakh; ₹2,000 above. Direct-channel, government and Yoddha concessions differ. GST extra."
+    }
+  },
+  "rules": [
+    {
+      "field": "vehicle_type",
+      "operator": "equals",
+      "value": "new_car",
+      "source_index": 0,
+      "evidence": "For purchase of new passenger cars",
+      "label": "Vehicle type",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 21.0,
+      "source_index": 0,
+      "evidence": "Minimum: Borrower-21 years",
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "age",
+      "operator": "max_at_maturity",
+      "value": 70.0,
+      "source_index": 0,
+      "evidence": "Age of the applicant/co-applicant/guarantor + repayment period should not exceed 70 years",
+      "label": "Age at maturity",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 84.0,
+      "source_index": 0,
+      "evidence": "Repayment Period Maximum 84 Months",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "min",
+      "value": 37.0,
+      "source_index": 0,
+      "evidence": "Minimum period 37 months (In case of Fixed ROI Car Loan)",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Fixed-rate new-car scope; floating-rate minimum tenure is not inferred.",
+    "Debt deductions vary by income and employment. Margin, credit-score cutoff (not numerically published here), vehicle valuation, insurance and security require confirmation."
+  ],
+  "documents": {}
+}

@@ -1,0 +1,219 @@
+[
+  {
+    "id": "bank_of_india_star",
+    "lender": "Bank of India",
+    "success": false,
+    "error": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\shash\\\\Downloads\\\\sbi_loan_scraper_phase1\\\\sbi_loan_scraper\\\\data\\\\raw\\\\personal_expansion\\\\bank_of_india_star.json'",
+    "previous_record_preserved": true
+  },
+  {
+    "id": "bank_of_maharashtra_personal",
+    "lender": "Bank of Maharashtra",
+    "success": true,
+    "characters": 7929,
+    "activated": true,
+    "rules": 2,
+    "changed": false
+  },
+  {
+    "id": "central_bank_cent_personal",
+    "lender": "Central Bank of India",
+    "success": true,
+    "characters": 2903,
+    "activated": true,
+    "rules": 4,
+    "changed": false
+  },
+  {
+    "id": "indian_bank_salary",
+    "lender": "Indian Bank",
+    "success": true,
+    "characters": 6763,
+    "activated": true,
+    "rules": 3,
+    "changed": false
+  },
+  {
+    "id": "indian_overseas_clean",
+    "lender": "Indian Overseas Bank",
+    "success": true,
+    "characters": 6015,
+    "activated": true,
+    "rules": 4
+  },
+  {
+    "id": "uco_cash_personal",
+    "lender": "UCO Bank",
+    "success": true,
+    "characters": 37489,
+    "activated": true,
+    "rules": 3,
+    "changed": false
+  },
+  {
+    "id": "union_personal_private",
+    "lender": "Union Bank of India",
+    "success": true,
+    "characters": 3242,
+    "activated": true,
+    "rules": 3,
+    "changed": false
+  },
+  {
+    "id": "pnb_swaagat_personal",
+    "lender": "Punjab National Bank",
+    "success": true,
+    "characters": 2121,
+    "activated": true,
+    "rules": 4,
+    "changed": false
+  },
+  {
+    "id": "punjab_sind_personal",
+    "lender": "Punjab & Sind Bank",
+    "success": true,
+    "characters": 8200,
+    "activated": true,
+    "rules": 3,
+    "changed": false
+  },
+  {
+    "id": "canara_ready_cash",
+    "lender": "Canara Bank",
+    "success": true,
+    "characters": 7517,
+    "activated": true,
+    "rules": 7,
+    "changed": false
+  },
+  {
+    "id": "federal_digital_personal",
+    "lender": "Federal Bank",
+    "success": true,
+    "characters": 3618,
+    "activated": true,
+    "rules": 7
+  },
+  {
+    "id": "indusind_personal",
+    "lender": "IndusInd Bank",
+    "success": true,
+    "characters": 25403,
+    "activated": true,
+    "rules": 6,
+    "changed": false
+  },
+  {
+    "id": "yes_bank_personal",
+    "lender": "YES Bank",
+    "success": false,
+    "error": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\shash\\\\Downloads\\\\sbi_loan_scraper_phase1\\\\sbi_loan_scraper\\\\data\\\\raw\\\\personal_expansion\\\\yes_bank_personal.json'",
+    "previous_record_preserved": true
+  },
+  {
+    "id": "idfc_firstmoney_personal",
+    "lender": "IDFC FIRST Bank",
+    "success": true,
+    "characters": 55184,
+    "activated": true,
+    "rules": 5,
+    "changed": false
+  },
+  {
+    "id": "rbl_personal",
+    "lender": "RBL Bank",
+    "success": true,
+    "characters": 15447,
+    "activated": true,
+    "rules": 7
+  },
+  {
+    "id": "bandhan_personal",
+    "lender": "Bandhan Bank",
+    "success": true,
+    "characters": 6820,
+    "activated": true,
+    "rules": 7,
+    "changed": false
+  },
+  {
+    "id": "csb_personal",
+    "lender": "CSB Bank",
+    "success": true,
+    "characters": 5724,
+    "activated": true,
+    "rules": 6,
+    "changed": false
+  },
+  {
+    "id": "south_indian_onescore_personal",
+    "lender": "South Indian Bank",
+    "success": true,
+    "characters": 503,
+    "activated": true,
+    "rules": 6,
+    "changed": false
+  },
+  {
+    "id": "nainital_sahyog_personal",
+    "lender": "Nainital Bank",
+    "success": true,
+    "characters": 1755,
+    "activated": true,
+    "rules": 5,
+    "changed": false
+  },
+  {
+    "id": "kvb_unsecured_personal",
+    "lender": "Karur Vysya Bank",
+    "success": true,
+    "characters": 17232,
+    "activated": true,
+    "rules": 3,
+    "changed": false
+  },
+  {
+    "id": "tmb_personal",
+    "lender": "Tamilnad Mercantile Bank",
+    "success": true,
+    "characters": 15039,
+    "activated": true,
+    "rules": 3,
+    "changed": false
+  },
+  {
+    "id": "idbi_personal",
+    "lender": "IDBI Bank",
+    "success": true,
+    "characters": 3166,
+    "activated": true,
+    "rules": 4
+  },
+  {
+    "id": "city_union_pqpl_personal",
+    "lender": "City Union Bank",
+    "success": true,
+    "characters": 22037,
+    "activated": true,
+    "rules": 7,
+    "changed": false
+  },
+  {
+    "id": "dhanlaxmi_dhanam_personal",
+    "lender": "Dhanlaxmi Bank",
+    "success": true,
+    "characters": 13525,
+    "activated": true,
+    "rules": 1,
+    "changed": false
+  },
+  {
+    "id": "jk_personal_consumption",
+    "lender": "Jammu & Kashmir Bank",
+    "success": true,
+    "characters": 5129,
+    "activated": true,
+    "rules": 3,
+    "changed": false
+  }
+]

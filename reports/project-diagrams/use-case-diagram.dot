@@ -1,0 +1,30 @@
+digraph G {
+      graph [bgcolor="white",pad=.35,nodesep=.4,ranksep=.65,fontname="Arial",fontsize=19,compound=true];
+      node [shape=box,style="rounded,filled",fillcolor="#EDF3FC",color="#486C96",penwidth=1.3,fontname="Arial",fontsize=17,margin=".19,.14"];
+      edge [color="#486C96",fontcolor="#34475F",fontname="Arial",fontsize=13,arrowsize=.8];
+      rankdir=LR;
+      
+  user [label="Borrower",shape=plaintext,fontsize=22];
+  operator [label="Data-maintenance\noperator",shape=plaintext,fontsize=22];
+  subgraph cluster_system {label="SMART LOANS PLATFORM";
+    node [shape=ellipse];
+    browse [label="Browse categories and products"];
+    compare [label="Compare published loan terms"];
+    emi [label="Calculate estimated EMI"];
+    check [label="Check published eligibility"];
+    explain [label="Review matches and explanations"];
+    chat [label="Use multilingual assistant"];
+    documents [label="View exact-product documents"];
+    predict [label="Explore experimental probability"];
+    settings [label="Set language / demo API URL"];
+    refresh [label="Run evidence refresh"];
+    review [label="Review failures and source changes"];
+    importdata [label="Controlled catalogue import"];
+  }
+  user -> browse;user -> compare;user -> emi;user -> check;user -> chat;user -> predict;user -> settings;
+  check -> explain [label="includes",style=dashed]; chat -> documents [label="supports",style=dashed];
+  operator -> refresh;operator -> review;operator -> importdata;
+  boundary [label="Bank underwriting and sanction remain outside the platform",shape=note,fillcolor="#FFF5E6"];
+  explain -> boundary [style=invis];
+
+    }

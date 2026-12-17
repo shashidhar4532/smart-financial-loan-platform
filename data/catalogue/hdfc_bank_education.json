@@ -1,0 +1,104 @@
+{
+  "schema_version": "category-v1",
+  "id": "hdfc_bank_education",
+  "category": "education",
+  "lender": "HDFC Bank",
+  "product_name": "HDFC Bank Education Loan (Indian education)",
+  "repayment_type": "deferred_emi",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/education-loan",
+      "final_url": "https://www.hdfc.bank.in/education-loan",
+      "retrieved_at_utc": "2026-11-17T06:38:46.137558+00:00",
+      "source_file": "data/raw/multi_category/monthly_f49aac6882a00ae1_20261117T063846Z.html",
+      "sha256": "9717ad825fc0106ae72d8c4ea8d080acf4f6e0265a185754a512cdc2098fa4ce",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown",
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 180,
+      "status": "partially_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 16.0,
+      "source_index": 0,
+      "evidence": "Age: Between 16 and 35 years",
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "age",
+      "operator": "max",
+      "value": 35.0,
+      "source_index": 0,
+      "evidence": "Age: Between 16 and 35 years",
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "admission_secured",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "Admission secured via Entrance Test or Merit",
+      "label": "Admission secured",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "co_borrower_available",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "Co-applicant required for all full-time courses",
+      "label": "Co-applicant available",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 180.0,
+      "source_index": 0,
+      "evidence": "Loan repayment tenor up-to 15 years",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Indian-education product only; eligible course, nationality/residency and co-applicant income require confirmation. Overseas offerings are not inferred.",
+    "Moratorium is course period plus one year or six months after employment, whichever earlier, or bank-stipulated terms. Capitalized interest is not estimated."
+  ],
+  "documents": {}
+}

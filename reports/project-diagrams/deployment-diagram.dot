@@ -1,0 +1,26 @@
+digraph G {
+      graph [bgcolor="white",pad=.35,nodesep=.4,ranksep=.65,fontname="Arial",fontsize=19,compound=true];
+      node [shape=box,style="rounded,filled",fillcolor="#EDF3FC",color="#486C96",penwidth=1.3,fontname="Arial",fontsize=17,margin=".19,.14"];
+      edge [color="#486C96",fontcolor="#34475F",fontname="Arial",fontsize=13,arrowsize=.8];
+      rankdir=LR;
+      
+  subgraph cluster_phone {label="ANDROID PHONE";
+    apk [label="Installed Smart Loans APK\ncom.smartfinancial.loans"];
+    settings [label="Settings > Demo server\nTest and save laptop API URL"];
+    speech [label="Android speech / TTS services\nPermission and language availability"];
+    settings -> apk [label="persisted endpoint"];apk -> speech [label="native voice",dir=both];
+  }
+  subgraph cluster_laptop {label="LAPTOP (AWAKE AND RUNNING)";
+    express [label="Express API\nLAN interface :3000"];
+    python [label="Python / FastAPI\n127.0.0.1:8000"];
+    catalogue [label="Reviewed local catalogue\nOptional MongoDB",shape=cylinder];
+    express -> python [label="loopback financial requests",dir=both];
+    catalogue -> express [label="published terms"];
+    catalogue -> python [label="reviewed rules"];
+    metro [label="Optional Metro :8081\nExpo Go development only",style="rounded,dashed,filled",fillcolor="#FFFFFF"];
+  }
+  apk -> express [label="same Wi-Fi: HTTP REST\nhttp://<laptop-LAN-IP>:3000/api",dir=both,penwidth=2];
+  note [label="Installed APK does not require Metro.\nDemo HTTP is local; public deployment requires HTTPS.",shape=note,fillcolor="#FFF5E6"];
+  metro -> note [style=invis];
+
+    }

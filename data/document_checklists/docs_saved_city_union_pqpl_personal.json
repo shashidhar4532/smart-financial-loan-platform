@@ -1,0 +1,30 @@
+{
+  "id": "docs_saved_city_union_pqpl_personal",
+  "category": "personal",
+  "lender": "City Union Bank",
+  "product_ids": [
+    "city_union_pqpl_personal"
+  ],
+  "scope": "personal",
+  "caveat": "digital_only",
+  "caveat_evidence": "No, no additional documents are required.",
+  "items": [
+    {
+      "id": "pan_aadhaar",
+      "labels": {
+        "en": "PAN and Aadhaar details",
+        "hi": "पैन और आधार विवरण",
+        "kn": "ಪ್ಯಾನ್ ಮತ್ತು ಆಧಾರ್ ವಿವರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "PAN c) Aadhaar Number"
+    }
+  ],
+  "source": {
+    "url": "https://www.cityunionbank.bank.in/pre-qualified-unsecured-personal-loan",
+    "retrieved_at_utc": "2026-11-17T06:40:37.019660+00:00",
+    "source_file": "data/raw/multi_category/monthly_3b103a7a3539a1c7_20261117T064037Z.html",
+    "sha256": "e4a24ca2201456deb6254a84f7dd8dce4a56b88d37888950846fe6c13fb6468c"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.365227+00:00"
+}

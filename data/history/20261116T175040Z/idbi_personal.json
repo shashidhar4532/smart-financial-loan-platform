@@ -1,0 +1,89 @@
+{
+  "schema_version": "category-v1",
+  "id": "idbi_personal",
+  "category": "personal",
+  "lender": "IDBI Bank",
+  "product_name": "IDBI Personal Loan",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": 25000,
+      "max": 500000
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "processing_fee": {
+      "percentage": null,
+      "minimum_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_amount",
+      "operator": "min",
+      "value": 25000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Minimum: Rs. 25,000",
+      "source_index": 0
+    },
+    {
+      "field": "loan_amount",
+      "operator": "max",
+      "value": 500000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Maximum: Rs. 5,00,000",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "confirmation",
+      "value": null,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Salary account holders: 12-36 Months",
+      "source_index": 0
+    },
+    {
+      "field": "employment_type",
+      "operator": "in",
+      "value": [
+        "corporate",
+        "government",
+        "salaried"
+      ],
+      "label": "Employment",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Salaried class individuals having Savings bank account",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.idbi.bank.in/faq-personal-loan.aspx",
+      "final_url": null,
+      "retrieved_at_utc": "2026-11-16T17:39:13.917196+00:00",
+      "source_file": "data/raw/personal_expansion/idbi_personal_20261116T173913Z.html",
+      "sha256": "7a1235f93970e54f828c359571e6620f7aa0ad085901dd828af8bc2ac98e5e73",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "This FAQ describes an existing-customer product with banking-history, net-adjusted-income and fixed-obligation tests.",
+    "Repayment ranges differ for salary-credit and other savings accounts. Neither one is silently selected. The FAQ refers applicants to the branch for the rate and includes old site-maintenance notices; current applicability requires confirmation.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

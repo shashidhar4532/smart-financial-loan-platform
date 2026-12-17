@@ -1,0 +1,100 @@
+{
+  "id": "docs_canara_personal",
+  "category": "personal",
+  "lender": "Canara Bank",
+  "product_ids": [
+    "canara_bank"
+  ],
+  "scope": "personal",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Customer identification proof"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Address Proof (Passport"
+    },
+    {
+      "id": "employment",
+      "labels": {
+        "en": "Employer ID / service or employment evidence",
+        "hi": "नियोक्ता पहचान / सेवा या रोजगार प्रमाण",
+        "kn": "ಉದ್ಯೋಗದಾತರ ಗುರುತು / ಸೇವೆ ಅಥವಾ ಉದ್ಯೋಗದ ದಾಖಲೆ"
+      },
+      "condition": "salaried",
+      "evidence": "Appointment letter/Confirmation letter Copy of workplace ID card"
+    },
+    {
+      "id": "salary6",
+      "labels": {
+        "en": "Last 6 months’ salary slips",
+        "hi": "पिछले 6 महीनों की वेतन पर्चियाँ",
+        "kn": "ಕಳೆದ 6 ತಿಂಗಳ ವೇತನ ಚೀಟಿಗಳು"
+      },
+      "condition": "salaried",
+      "evidence": "Salary Slip for last six months"
+    },
+    {
+      "id": "itr_form16",
+      "labels": {
+        "en": "Latest ITR / Form 16, where applicable",
+        "hi": "नवीनतम आयकर रिटर्न / फॉर्म 16, जहाँ लागू हो",
+        "kn": "ಇತ್ತೀಚಿನ ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್ / ಫಾರ್ಮ್ 16, ಅನ್ವಯಿಸಿದರೆ"
+      },
+      "condition": "salaried",
+      "evidence": "Salary Certificate, Form 16/ITR"
+    },
+    {
+      "id": "bank12",
+      "labels": {
+        "en": "Last 12 months’ bank statements",
+        "hi": "पिछले 12 महीनों का बैंक विवरण",
+        "kn": "ಕಳೆದ 12 ತಿಂಗಳ ಬ್ಯಾಂಕ್ ವಿವರಗಳು"
+      },
+      "condition": "salaried",
+      "evidence": "Bank a/c statement for one year of Salary A/C"
+    },
+    {
+      "id": "guarantor",
+      "labels": {
+        "en": "Guarantor information / supporting papers, if applicable",
+        "hi": "गारंटर की जानकारी / संबंधित प्रमाण, जहाँ लागू हों",
+        "kn": "ಖಾತರಿದಾರರ ಮಾಹಿತಿ / ಬೆಂಬಲ ದಾಖಲೆಗಳು, ಅನ್ವಯಿಸಿದರೆ"
+      },
+      "condition": "if_applicable",
+      "evidence": "Details of Guarantor"
+    },
+    {
+      "id": "asset_statement",
+      "labels": {
+        "en": "Assets and liabilities statement / supporting evidence",
+        "hi": "संपत्ति और देनदारियों का विवरण / संबंधित प्रमाण",
+        "kn": "ಆಸ್ತಿ ಮತ್ತು ಹೊಣೆಗಾರಿಕೆಗಳ ವಿವರ / ಬೆಂಬಲ ದಾಖಲೆಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Proof of assets and liabilities of borrower"
+    }
+  ],
+  "source": {
+    "url": "https://csis.canarabank.bank.in/retail/Documents/PL%20Documents%20Required.pdf",
+    "retrieved_at_utc": "2026-11-17T06:43:12.337854+00:00",
+    "source_file": "data/raw/multi_category/monthly_cf245922590323f3_20261117T064312Z.pdf",
+    "sha256": "3678a95942b68b6c08491334068f6ac823d0f83468054f0f47489de76fe93a74"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.322710+00:00"
+}

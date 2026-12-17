@@ -1,0 +1,112 @@
+{
+  "id": "indian_vehicle",
+  "category": "vehicle",
+  "lender": "Indian Bank",
+  "product_ids": [
+    "indian_vehicle_new_car",
+    "indian_vehicle_used_car",
+    "indian_vehicle_two_wheeler"
+  ],
+  "scope": "vehicle",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "application",
+      "labels": {
+        "en": "Completed application and photographs",
+        "hi": "भरा हुआ आवेदन और फ़ोटो",
+        "kn": "ಪೂರ್ಣ ಅರ್ಜಿ ಮತ್ತು ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Completed Application Form with passport size photograph"
+    },
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of Identity such as PAN Card / Voter’s ID/Passport/Driving License"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of residence such as Recent Telephone Bill / Electricity Bill / Property Tax Receipt / Passport / Voter’s ID."
+    },
+    {
+      "id": "employment",
+      "labels": {
+        "en": "Employer ID / service or employment evidence",
+        "hi": "नियोक्ता पहचान / सेवा या रोजगार प्रमाण",
+        "kn": "ಉದ್ಯೋಗದಾತರ ಗುರುತು / ಸೇವೆ ಅಥವಾ ಉದ್ಯೋಗದ ದಾಖಲೆ"
+      },
+      "condition": "salaried",
+      "evidence": "Proof of Employment."
+    },
+    {
+      "id": "income",
+      "labels": {
+        "en": "Income proof",
+        "hi": "आय प्रमाण",
+        "kn": "ಆದಾಯದ ದಾಖಲೆ"
+      },
+      "condition": "salaried",
+      "evidence": "Salary Certificate"
+    },
+    {
+      "id": "financials3",
+      "labels": {
+        "en": "Three years’ balance sheets and profit/loss accounts",
+        "hi": "3 वर्षों की बैलेंस शीट और लाभ/हानि खाते",
+        "kn": "3 ವರ್ಷಗಳ ಬ್ಯಾಲೆನ್ಸ್ ಶೀಟ್ ಮತ್ತು ಲಾಭ/ನಷ್ಟ ಖಾತೆಗಳು"
+      },
+      "condition": "self_employed",
+      "evidence": "Balance Sheet for the past three financial years in the case of Professionals, Businessmen & Self employed"
+    },
+    {
+      "id": "bank6",
+      "labels": {
+        "en": "Last 6 months’ bank statements",
+        "hi": "पिछले 6 महीनों का बैंक विवरण",
+        "kn": "ಕಳೆದ 6 ತಿಂಗಳ ಬ್ಯಾಂಕ್ ವಿವರ"
+      },
+      "condition": "all",
+      "evidence": "Statement of Bank Account or copy of Bank Passbook for 6 months"
+    },
+    {
+      "id": "driving",
+      "labels": {
+        "en": "Copy of driving licence",
+        "hi": "ड्राइविंग लाइसेंस की प्रति",
+        "kn": "ಚಾಲನಾ ಪರವಾನಗಿಯ ಪ್ರತಿ"
+      },
+      "condition": "all",
+      "evidence": "Copy of Driving License"
+    },
+    {
+      "id": "vehicle_quote",
+      "labels": {
+        "en": "Quotation from an authorised vehicle dealer",
+        "hi": "अधिकृत वाहन डीलर का कोटेशन",
+        "kn": "ಅಧಿಕೃತ ವಾಹನ ಮಾರಾಟಗಾರರ ಕೊಟೇಶನ್"
+      },
+      "condition": "all",
+      "evidence": "Quotation for Vehicle to be purchased from the authorized dealer"
+    }
+  ],
+  "source": {
+    "url": "https://indianbank.bank.in/en/ib-vehicle-loan",
+    "retrieved_at_utc": "2026-11-17T06:42:48.386080+00:00",
+    "source_file": "data/raw/multi_category/monthly_d2d4ea2d9641761c_20261117T064248Z.html",
+    "sha256": "160af56c970b8bce1a34f7ac3ba18a18598cde382b9ee57b1a2b398af3a018c4"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.252722+00:00"
+}

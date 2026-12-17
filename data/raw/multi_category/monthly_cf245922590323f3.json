@@ -1,0 +1,12 @@
+{
+  "id": "monthly_cf245922590323f3",
+  "lender": "Canara Bank",
+  "product_name": "Published loan documents",
+  "url": "https://csis.canarabank.bank.in/retail/Documents/PL%20Documents%20Required.pdf",
+  "final_url": "https://csis.canarabank.bank.in/retail/Documents/PL%20Documents%20Required.pdf",
+  "retrieved_at_utc": "2026-11-17T06:43:12.337854+00:00",
+  "text": "DOCUMENTS REQUIRED PERSONAL LOAN  Customer identification proof (Pan Car d/Voter ID/Driving License/ration card/Aadhar Card etc)  Address Proof (Passport /Voter ID /Ration Card/ Aadhar Card, Driving license, etc)  Appointment letter/Confirmation letter Copy of workplace ID card  Proof of Income in case of salaried class:  a. Salary Certificate, Form 16/ITR  b. Salary Slip for last six months  Details of Guarantor  Bank a/c statement for one year of Salary A/C  Proof of assets and liabilities of borrower/joint borrower /guarantors  Account opening in the name of borrower/joint borr ower /guarantors ",
+  "source_file": "data/raw/multi_category/monthly_cf245922590323f3_20261117T064312Z.pdf",
+  "sha256": "3678a95942b68b6c08491334068f6ac823d0f83468054f0f47489de76fe93a74",
+  "fetch_method": "public_pdf"
+}

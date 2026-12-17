@@ -1,0 +1,67 @@
+{
+  "schema_version": "category-v1",
+  "id": "bank_of_baroda_education",
+  "category": "education",
+  "lender": "Bank of Baroda",
+  "product_name": "Baroda Gyan (study in India)",
+  "repayment_type": "deferred_emi",
+  "sources": [
+    {
+      "url": "https://bankofbaroda.bank.in/loans/education-loan/baroda-gyan",
+      "final_url": "https://bankofbaroda.bank.in/loans/education-loan/baroda-gyan",
+      "retrieved_at_utc": "2026-11-16T18:25:06.252031+00:00",
+      "source_file": "data/raw/multi_category/bank_of_baroda_education_20261116T182506Z.html",
+      "sha256": "8a31921d516dfaff60ba692eaa15ad375c79da981c09be115ccc73820b2e6795",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 180
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "admission_secured",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "should have secured confirmed admission for a higher education Course in India only",
+      "label": "Admission secured",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 180.0,
+      "source_index": 0,
+      "evidence": "Loans above RS. 7.50 Lakhs : Moratorium Period +Maximum -180- installments",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "India courses only. Up to ₹7.5 lakh the repayment maximum is 120 installments; above that it is 180. Amount-specific tenure remains conditional.",
+    "Medical/aviation and other courses have different amount limits. Parent co-obligation, collateral, nationality status, course recognition and margin require confirmation.",
+    "Interest during repayment holiday is added to principal; immediate EMI is not a valid total-cost estimate."
+  ],
+  "documents": {}
+}

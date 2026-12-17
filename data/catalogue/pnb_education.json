@@ -1,0 +1,84 @@
+{
+  "schema_version": "category-v1",
+  "id": "pnb_education",
+  "category": "education",
+  "lender": "Punjab National Bank",
+  "product_name": "PNB Saraswati (study in India)",
+  "repayment_type": "deferred_emi",
+  "sources": [
+    {
+      "url": "https://pnb.bank.in/pnbsaraswatiloan.html",
+      "final_url": "https://pnb.bank.in/pnbsaraswatiloan.html",
+      "retrieved_at_utc": "2026-11-17T06:38:51.358395+00:00",
+      "source_file": "data/raw/multi_category/monthly_7e1112dd130c839c_20261117T063851Z.html",
+      "sha256": "23ef8a8c911d866c1739d2bf56f34936aa81f412ee46fc11db9418502fb4f224",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown",
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 180,
+      "status": "partially_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    }
+  },
+  "rules": [
+    {
+      "field": "resident_indian",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "Should be a resident Indian",
+      "label": "Resident Indian",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "admission_secured",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "Should have secured admission to a higher education course",
+      "label": "Admission secured",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 180.0,
+      "source_index": 0,
+      "evidence": "Repayment (Maximum) Maximum upto 15 years",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Study in recognized Indian institutions after HSC; entrance/merit and management-quota exceptions require confirmation.",
+    "Parent/guardian joint borrowing, margin and collateral depend on amount. Course plus one year moratorium and accrued interest are not modeled as immediate EMI."
+  ],
+  "documents": {}
+}

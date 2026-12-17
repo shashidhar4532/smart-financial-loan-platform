@@ -1,0 +1,110 @@
+{
+  "schema_version": "category-v1",
+  "id": "indian_vehicle_used_car",
+  "category": "vehicle",
+  "lender": "Indian Bank",
+  "product_name": "IB Vehicle Loan (used car)",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://indianbank.bank.in/en/ib-vehicle-loan",
+      "final_url": "https://indianbank.bank.in/en/ib-vehicle-loan",
+      "retrieved_at_utc": "2026-11-17T06:42:48.386080+00:00",
+      "source_file": "data/raw/multi_category/monthly_d2d4ea2d9641761c_20261117T064248Z.html",
+      "sha256": "160af56c970b8bce1a34f7ac3ba18a18598cde382b9ee57b1a2b398af3a018c4",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    },
+    {
+      "url": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products",
+      "final_url": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products",
+      "retrieved_at_utc": "2026-11-17T06:38:49.723991+00:00",
+      "source_file": "data/raw/multi_category/monthly_9567236a30a77ee2_20261117T063849Z.html",
+      "sha256": "9f0d2b6277ec258e38d6bf72101240a7e1f5a7fa196ca8b2d0fdeb6e3c02145e",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    },
+    {
+      "url": "https://indianbank.bank.in/en/processing-fee-on-personal-segment-loan-products",
+      "final_url": "https://indianbank.bank.in/en/processing-fee-on-personal-segment-loan-products",
+      "retrieved_at_utc": "2026-11-17T06:38:50.632612+00:00",
+      "source_file": "data/raw/multi_category/monthly_c7e4a067797d31ee_20261117T063850Z.html",
+      "sha256": "55eb1cfed87f5b79f09e7b3a003bfce23a28de5d710a25868192183bf94b848a",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": 30000000,
+      "status": "partially_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "interest_rate": {
+      "starting_rate": 9.8,
+      "maximum_rate": 11.9,
+      "rate_type": "floating",
+      "quote_type": "published_range",
+      "personalized": false,
+      "status": "published",
+      "original_text": "IB Vehicle Loan for Purchase of User Car $ 9.80% to 11.90%",
+      "source_index": 1,
+      "conditions": "Floating schedule snapshot; borrower-specific quote and applicable concessions require confirmation."
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 72,
+      "status": "partially_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "processing_fee": {
+      "percentage": 1,
+      "fixed_amount": null,
+      "maximum_amount": 10000,
+      "fee_type": "published_schedule",
+      "taxes_excluded": true,
+      "status": "published",
+      "original_text": "IB Vehicle Loan (Used Car) 1% on the loan amount (max. ₹10000)",
+      "source_index": 2,
+      "conditions": "Amount-specific slabs and applicable concessions apply; GST extra. See published evidence below."
+    }
+  },
+  "rules": [
+    {
+      "field": "vehicle_type",
+      "operator": "equals",
+      "value": "used_car",
+      "source_index": 0,
+      "evidence": "Comparison of Vehicle Loan Features – New Car, New Two Wheeler and Used Car",
+      "label": "Vehicle type",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 72.0,
+      "source_index": 0,
+      "evidence": "Maximum Repayment Period 84 months 48 months 72 months",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_amount",
+      "operator": "max",
+      "value": 30000000.0,
+      "source_index": 0,
+      "evidence": "Quantum of Loan Upto Rs. 5 crores Upto Rs.10 lakhs Upto Rs.3 crore",
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Variant selected from its own comparison-table column; other vehicle columns do not set its limits.",
+    "Gross salary, net salary, pension and annual ITR thresholds differ by vehicle and occupation; a universal monthly-income threshold is not imposed. Applicable income definition, debt deductions, margin, vehicle age/valuation and documents need confirmation."
+  ],
+  "documents": {}
+}

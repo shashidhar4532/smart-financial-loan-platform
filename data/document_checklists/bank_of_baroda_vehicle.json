@@ -1,0 +1,120 @@
+{
+  "id": "bank_of_baroda_vehicle",
+  "category": "vehicle",
+  "lender": "Bank of Baroda",
+  "product_ids": [
+    "bank_of_baroda_vehicle"
+  ],
+  "scope": "vehicle",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Photo ID with age proof (like, PAN card, passport, driving license)"
+    },
+    {
+      "id": "age",
+      "labels": {
+        "en": "One accepted age / date-of-birth proof",
+        "hi": "एक स्वीकार्य आयु / जन्मतिथि प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಯಸ್ಸು / ಜನ್ಮದಿನಾಂಕದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Photo ID with age proof (like, PAN card, passport, driving license)"
+    },
+    {
+      "id": "application",
+      "labels": {
+        "en": "Completed application and photographs",
+        "hi": "भरा हुआ आवेदन और फ़ोटो",
+        "kn": "ಪೂರ್ಣ ಅರ್ಜಿ ಮತ್ತು ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Signed application form with 3 passport sized photographs"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Residence proof like valid passport, voter ID card, driving license, postpaid utility bill (gas bill and electricity bill), updated passbook or bank account statement, notarized registered rent agreement"
+    },
+    {
+      "id": "bank6",
+      "labels": {
+        "en": "Last 6 months’ bank statements",
+        "hi": "पिछले 6 महीनों का बैंक विवरण",
+        "kn": "ಕಳೆದ 6 ತಿಂಗಳ ಬ್ಯಾಂಕ್ ವಿವರ"
+      },
+      "condition": "all",
+      "evidence": "Bank statement for the last six months"
+    },
+    {
+      "id": "salary3",
+      "labels": {
+        "en": "Latest 3 salary slips",
+        "hi": "नवीनतम 3 वेतन पर्चियाँ",
+        "kn": "ಇತ್ತೀಚಿನ 3 ವೇತನ ಚೀಟಿಗಳು"
+      },
+      "condition": "salaried",
+      "evidence": "Last 3 months' salary slips"
+    },
+    {
+      "id": "itr_form16",
+      "labels": {
+        "en": "Latest ITR / Form 16, where applicable",
+        "hi": "नवीनतम आयकर रिटर्न / फॉर्म 16, जहाँ लागू हो",
+        "kn": "ಇತ್ತೀಚಿನ ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್ / ಫಾರ್ಮ್ 16, ಅನ್ವಯಿಸಿದರೆ"
+      },
+      "condition": "salaried",
+      "evidence": "Form 16 or Income Tax Returns"
+    },
+    {
+      "id": "financials2",
+      "labels": {
+        "en": "Last 2 years’ financial statements / audited balance sheets",
+        "hi": "पिछले 2 वर्षों के वित्तीय विवरण / लेखापरीक्षित बैलेंस शीट",
+        "kn": "ಕಳೆದ 2 ವರ್ಷಗಳ ಹಣಕಾಸು ವಿವರಗಳು / ಲೆಕ್ಕಪರಿಶೋಧಿತ ಬ್ಯಾಲೆನ್ಸ್ ಶೀಟ್‌ಗಳು"
+      },
+      "condition": "self_employed",
+      "evidence": "Balance sheet and profit and loss account, computation of income for last 2 years"
+    },
+    {
+      "id": "itr2",
+      "labels": {
+        "en": "Last 2 years’ income-tax returns",
+        "hi": "पिछले 2 वर्षों के आयकर रिटर्न",
+        "kn": "ಕಳೆದ 2 ವರ್ಷಗಳ ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್‌ಗಳು"
+      },
+      "condition": "self_employed",
+      "evidence": "Income Tax Returns – last 2 years for applicants"
+    },
+    {
+      "id": "business",
+      "labels": {
+        "en": "Business registration / business proof",
+        "hi": "व्यवसाय पंजीकरण / व्यवसाय प्रमाण",
+        "kn": "ವ್ಯಾಪಾರ ನೋಂದಣಿ / ವ್ಯಾಪಾರದ ದಾಖಲೆ"
+      },
+      "condition": "self_employed",
+      "evidence": "Business proof: Gomasta License, Registration Certificate, Service Tax Registration"
+    }
+  ],
+  "source": {
+    "url": "https://bankofbaroda.bank.in/loans/vehicle-loan/baroda-car-loan",
+    "retrieved_at_utc": "2026-11-16T18:26:01.570630+00:00",
+    "source_file": "data/raw/multi_category/bank_of_baroda_vehicle_20261116T182601Z.html",
+    "sha256": "ee5380919c32a938e7943cebc08ada351c530968726e92c48bbb8993e879deb5"
+  },
+  "reviewed_at_utc": "2026-11-17T06:05:14.096104+00:00"
+}

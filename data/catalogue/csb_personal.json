@@ -1,0 +1,126 @@
+{
+  "schema_version": "category-v1",
+  "id": "csb_personal",
+  "category": "personal",
+  "lender": "CSB Bank",
+  "product_name": "CSB Personal Loan",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": 75000,
+      "max": null
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "processing_fee": {
+      "percentage": null,
+      "minimum_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_amount",
+      "operator": "min",
+      "value": 75000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Minimum Rs. 75,000",
+      "source_index": 0
+    },
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 23,
+      "label": "Age",
+      "employment_types": [
+        "corporate",
+        "government",
+        "salaried"
+      ],
+      "exhaustive": false,
+      "evidence": "Individuals between 23 and 60 years of age",
+      "source_index": 0
+    },
+    {
+      "field": "age",
+      "operator": "max",
+      "value": 60,
+      "label": "Age",
+      "employment_types": [
+        "corporate",
+        "government",
+        "salaried"
+      ],
+      "exhaustive": false,
+      "evidence": "Individuals between 23 and 60 years of age",
+      "source_index": 0
+    },
+    {
+      "field": "monthly_income",
+      "operator": "min",
+      "value": 15000,
+      "label": "Monthly Income",
+      "employment_types": [
+        "corporate",
+        "government",
+        "salaried"
+      ],
+      "exhaustive": false,
+      "evidence": "minimum of 15,000 net income per month",
+      "source_index": 0
+    },
+    {
+      "field": "total_work_experience_months",
+      "operator": "min",
+      "value": 24,
+      "label": "Total Work Experience",
+      "employment_types": [
+        "corporate",
+        "government",
+        "salaried"
+      ],
+      "exhaustive": false,
+      "evidence": "job for at least 2 years",
+      "source_index": 0
+    },
+    {
+      "field": "current_employer_experience_months",
+      "operator": "min",
+      "value": 12,
+      "label": "Current Employer Experience",
+      "employment_types": [
+        "corporate",
+        "government",
+        "salaried"
+      ],
+      "exhaustive": false,
+      "evidence": "minimum of 1 year with the current employer",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://csb.bank.in/personal-loans",
+      "final_url": "https://csb.bank.in/personal-loans",
+      "retrieved_at_utc": "2026-11-17T06:40:37.711798+00:00",
+      "source_file": "data/raw/multi_category/monthly_080c4b5edd104725_20261117T064037Z.html",
+      "sha256": "4816614c78f9a54c23084ab6a0e57500a0f320ca781f553f01a13b8b16732c0d",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "Published amount caps vary by company/customer category. The stated product tenure and calculator options are not identical; no calculator range is treated as a contractual tenure or interest range.",
+    "Employer approval and scheme-specific eligibility require confirmation.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

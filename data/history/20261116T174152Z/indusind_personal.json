@@ -1,0 +1,126 @@
+{
+  "schema_version": "category-v1",
+  "id": "indusind_personal",
+  "category": "personal",
+  "lender": "IndusInd Bank",
+  "product_name": "IndusInd Bank Personal Loan",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": null
+    },
+    "interest_rate": {
+      "starting_rate": 10.49,
+      "maximum_rate": null,
+      "rate_type": "starting_rate",
+      "original_text": "Interest Rates: Starting from 10.49%"
+    },
+    "processing_fee": {
+      "percentage": null,
+      "minimum_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 21,
+      "label": "Age",
+      "employment_types": [
+        "corporate",
+        "government",
+        "salaried"
+      ],
+      "exhaustive": false,
+      "evidence": "Minimum age of 21 years",
+      "source_index": 0
+    },
+    {
+      "field": "age",
+      "operator": "max_at_maturity",
+      "value": 60,
+      "label": "Age",
+      "employment_types": [
+        "corporate",
+        "government",
+        "salaried"
+      ],
+      "exhaustive": false,
+      "evidence": "Maximum age at loan maturity of 60 years",
+      "source_index": 0
+    },
+    {
+      "field": "monthly_income",
+      "operator": "min",
+      "value": 25000,
+      "label": "Monthly Income",
+      "employment_types": [
+        "corporate",
+        "government",
+        "salaried"
+      ],
+      "exhaustive": false,
+      "evidence": "Minimum net monthly income of ₹25,000",
+      "source_index": 0
+    },
+    {
+      "field": "total_work_experience_months",
+      "operator": "min",
+      "value": 24,
+      "label": "Total Work Experience",
+      "employment_types": [
+        "corporate",
+        "government",
+        "salaried"
+      ],
+      "exhaustive": false,
+      "evidence": "At least two years of total work experience",
+      "source_index": 0
+    },
+    {
+      "field": "current_employer_experience_months",
+      "operator": "min",
+      "value": 12,
+      "label": "Current Employer Experience",
+      "employment_types": [
+        "corporate",
+        "government",
+        "salaried"
+      ],
+      "exhaustive": false,
+      "evidence": "one year with the current organisation",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "confirmation",
+      "value": null,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "12 to 84 months (up to 48 months for online personal loan)",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.indusind.bank.in/in/en/personal/loans/personal-loan.html",
+      "final_url": "https://www.indusind.bank.in/in/en/personal/loans/personal-loan.html",
+      "retrieved_at_utc": "2026-11-16T17:32:39.664073+00:00",
+      "source_file": "data/raw/personal_expansion/indusind_personal_20261116T173239Z.html",
+      "sha256": "02780c16b402b3ecc3dc77b471de3494c3add880ec5688ee40b32740f9947ac6",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "Online and branch personal-loan limits differ; no universal amount/tenure range is asserted. The numeric salary rules are specifically scoped to salaried applicants in the online journey.",
+    "Self-employed professional/business criteria, residence requirements, retirement and applicable processing fees require separate confirmation.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

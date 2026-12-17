@@ -1,0 +1,81 @@
+{
+  "schema_version": "category-v1",
+  "id": "jk_personal_consumption",
+  "category": "personal",
+  "lender": "Jammu & Kashmir Bank",
+  "product_name": "J&K Bank Personal Consumption Loan (Employees)",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": 50000,
+      "max": null
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 120
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "processing_fee": {
+      "percentage": 0.0,
+      "minimum_amount": 0,
+      "maximum_amount": 0,
+      "original_text": "PROCESSING CHARGES NIL"
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_amount",
+      "operator": "min",
+      "value": 50000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Minimum: Rs. 50000.00",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 120,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "maximum repayment period shall be 120 months",
+      "source_index": 0
+    },
+    {
+      "field": "employment_type",
+      "operator": "in",
+      "value": [
+        "corporate",
+        "government",
+        "salaried"
+      ],
+      "label": "Employment",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Permanent Employees of Government",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://jkb.bank.in/jk-bank-personal-consumption-loan-scheme-employees",
+      "final_url": "https://jkb.bank.in/jk-bank-personal-consumption-loan-scheme-employees",
+      "retrieved_at_utc": "2026-11-17T06:41:35.476967+00:00",
+      "source_file": "data/raw/multi_category/monthly_db873458f3708cfd_20261117T064135Z.html",
+      "sha256": "e9885740c9248dceac69515a6ba0ac61da8ad1f65e5ad7cc5c082bd43dcfa544",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "Employee scheme only. Amount multiples/caps, salary-account requirements and employer approvals differ between government and corporate borrowers; no single maximum is asserted.",
+    "The loan must close by retirement. Third-party guarantees apply to some groups. A benchmark spread is not converted into a personalized numeric rate.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

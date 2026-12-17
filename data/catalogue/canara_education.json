@@ -1,0 +1,77 @@
+{
+  "schema_version": "category-v1",
+  "id": "canara_education",
+  "category": "education",
+  "lender": "Canara Bank",
+  "product_name": "Canara IBA Model Education Loan",
+  "repayment_type": "deferred_emi",
+  "sources": [
+    {
+      "url": "https://www.canarabank.bank.in/iba-model-education-loan-scheme",
+      "final_url": "https://www.canarabank.bank.in/iba-model-education-loan-scheme",
+      "retrieved_at_utc": "2026-11-17T06:38:45.704283+00:00",
+      "source_file": "data/raw/multi_category/monthly_017758726bdeb611_20261117T063845Z.html",
+      "sha256": "3c42b7b62a31444cd76eaf0c22b83dc6aed28c8bbeff858a7ef7948725d063f9",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null,
+      "limit_type": "need_based",
+      "status": "published",
+      "original_text": "Loan Quantum Need-based finance",
+      "source_index": 0,
+      "conditions": "Eligible course expenses and applicable margin/security determine the amount; this is not unlimited guaranteed funding."
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown",
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 180,
+      "status": "partially_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    }
+  },
+  "rules": [
+    {
+      "field": "indian_national",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "Student should be an Indian National",
+      "label": "Indian nationality",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 180.0,
+      "source_index": 0,
+      "evidence": "maximum of 15 years excluding the moratorium period",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "NRI students holding a valid Indian passport are included. Approved institution, course, admission, security, co-applicant and margin require confirmation.",
+    "Repayment tenure excludes course period plus one year moratorium. Accrued moratorium interest is not represented by immediate EMI."
+  ],
+  "documents": {}
+}

@@ -1,0 +1,29 @@
+{
+  "id": "docs_hdfc_personal",
+  "category": "personal",
+  "lender": "HDFC Bank",
+  "product_ids": [
+    "hdfc_bank"
+  ],
+  "scope": "digital_personal",
+  "caveat": "digital_conflict",
+  "items": [
+    {
+      "id": "salary3",
+      "labels": {
+        "en": "Latest 3 salary slips",
+        "hi": "नवीनतम 3 वेतन पर्चियाँ",
+        "kn": "ಇತ್ತೀಚಿನ 3 ವೇತನ ಚೀಟಿಗಳು"
+      },
+      "condition": "salaried",
+      "evidence": "latest 3 salary slips as income proof along with your employer’s information"
+    }
+  ],
+  "source": {
+    "url": "https://www.hdfc.bank.in/personal-loan/documentation",
+    "retrieved_at_utc": "2026-11-17T05:46:06.472219+00:00",
+    "source_file": "data/raw/multi_category/docs_hdfc_personal_20261117T054606Z.html",
+    "sha256": "201612ef93d9676655932f9c444a7f62c21964d1c42dedfdfb15d7a6baea67a3"
+  },
+  "reviewed_at_utc": "2026-11-17T05:48:34.542035+00:00"
+}

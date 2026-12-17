@@ -1,0 +1,13 @@
+node_modules/
+.expo/
+dist/
+.demo-introspect.json
+test/
+*.log
+.*.log
+.env
+.env.*
+!.env.example
+.git/
+android/
+ios/

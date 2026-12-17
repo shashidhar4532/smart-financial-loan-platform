@@ -1,0 +1,14 @@
+Figure 4.1 | system-block-diagram.png | System block diagram
+Figure 4.2 | application-workflow.png | Application workflow
+Figure 5.1 | system-architecture.png | Layered architecture
+Figure 5.2 | use-case-diagram.png | Borrower and maintenance use cases
+Figure 6.1 | component-diagram.png | Software component interfaces
+Figure 6.2 | eligibility-flowchart.png | Published-criteria evaluation
+Figure 6.3 | chat-state-diagram.png | Conversation state model
+Figure 6.4 | eligibility-sequence-diagram.png | Eligibility request sequence
+Figure 6.5 | loan-selection-activity-diagram.png | Loan selection activity
+Figure 6.6 | context-data-flow-diagram.png | Context data-flow diagram
+Figure 6.7 | level-one-data-flow-diagram.png | Level-one data-flow diagram
+Figure 6.8 | deployment-diagram.png | Same-Wi-Fi college deployment
+
+Figures 7.1-7.16: capture actual app screenshots. Not generated.

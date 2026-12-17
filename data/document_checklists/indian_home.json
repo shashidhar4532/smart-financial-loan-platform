@@ -1,0 +1,80 @@
+{
+  "id": "indian_home",
+  "category": "home",
+  "lender": "Indian Bank",
+  "product_ids": [
+    "indian_home"
+  ],
+  "scope": "home_purpose",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Applicants generally need identity proof"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "address proof, income proof"
+    },
+    {
+      "id": "income",
+      "labels": {
+        "en": "Income proof",
+        "hi": "आय प्रमाण",
+        "kn": "ಆದಾಯದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "income proof, bank statements"
+    },
+    {
+      "id": "bank",
+      "labels": {
+        "en": "Bank statements",
+        "hi": "बैंक विवरण",
+        "kn": "ಬ್ಯಾಂಕ್ ವಿವರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "bank statements, property documents"
+    },
+    {
+      "id": "property",
+      "labels": {
+        "en": "Property-related documents",
+        "hi": "संपत्ति संबंधी दस्तावेज़",
+        "kn": "ಆಸ್ತಿಗೆ ಸಂಬಂಧಿಸಿದ ದಾಖಲೆಗಳು"
+      },
+      "condition": "property_purpose",
+      "evidence": "property documents, passport-size photographs"
+    },
+    {
+      "id": "photos",
+      "labels": {
+        "en": "Passport-size photographs",
+        "hi": "पासपोर्ट आकार के फ़ोटो",
+        "kn": "ಪಾಸ್‌ಪೋರ್ಟ್ ಗಾತ್ರದ ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "passport-size photographs"
+    }
+  ],
+  "source": {
+    "url": "https://indianbank.bank.in/en/ib-home-loan",
+    "retrieved_at_utc": "2026-11-17T06:39:10.675166+00:00",
+    "source_file": "data/raw/multi_category/monthly_38b43a2261a57131_20261117T063910Z.html",
+    "sha256": "5b501b35833a9967984b2912532ab91a9b73495db2e14a4e38794b578be6df8f"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.236708+00:00"
+}

@@ -1,0 +1,24 @@
+digraph G {
+      graph [bgcolor="white",pad=.35,nodesep=.4,ranksep=.65,fontname="Arial",fontsize=19,compound=true];
+      node [shape=box,style="rounded,filled",fillcolor="#EDF3FC",color="#486C96",penwidth=1.3,fontname="Arial",fontsize=17,margin=".19,.14"];
+      edge [color="#486C96",fontcolor="#34475F",fontname="Arial",fontsize=13,arrowsize=.8];
+      rankdir=TB;
+      
+  start [label="Start",shape=oval];browse [label="Choose category and browse products"];
+  action [label="Select task",shape=diamond];
+  select [label="Select 2-6 products in this category"];
+  terms [label="Compare published terms\nNo personal profile"];
+  inputs [label="Enter principal, assumed rate and months"];
+  emi [label="Calculate EMI, interest and repayment"];
+  profile [label="Enter relevant financial details\nChoose ranking priority"];
+  eval [label="Evaluate published requirements\nRank within eligibility groups"];
+  results [label="Inspect potential matches\nRetain conditional / unknown labels"];
+  detail [label="Read terms, assumptions and source evidence"];
+  end [label="End / return to browsing",shape=oval];
+  start -> browse -> action;
+  action -> select [label="compare"];select -> terms -> detail;
+  action -> inputs [label="EMI"];inputs -> emi -> detail;
+  action -> profile [label="eligibility / recommend"];profile -> eval -> results -> detail;
+  detail -> end;
+
+    }

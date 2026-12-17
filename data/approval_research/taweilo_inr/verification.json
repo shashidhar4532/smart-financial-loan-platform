@@ -1,0 +1,172 @@
+[
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "INR",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 114860.0,
+        "loan_amount": 35000.0,
+        "credit_score": 573,
+        "employment_years": 3,
+        "credit_history_years": 2.0,
+        "loan_purpose": "VENTURE",
+        "previous_defaults": false
+      }
+    },
+    "expected_probability": 0.32129817513070946
+  },
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "INR",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 600891.0,
+        "loan_amount": 30000.0,
+        "credit_score": 670,
+        "employment_years": 5,
+        "credit_history_years": 3.0,
+        "loan_purpose": "DEBTCONSOLIDATION",
+        "previous_defaults": true
+      }
+    },
+    "expected_probability": 0.00011560616334728056
+  },
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "INR",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 136628.0,
+        "loan_amount": 35000.0,
+        "credit_score": 709,
+        "employment_years": 0,
+        "credit_history_years": 4.0,
+        "loan_purpose": "DEBTCONSOLIDATION",
+        "previous_defaults": false
+      }
+    },
+    "expected_probability": 0.566834087453821
+  },
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "INR",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 195718.0,
+        "loan_amount": 35000.0,
+        "credit_score": 684,
+        "employment_years": 0,
+        "credit_history_years": 4.0,
+        "loan_purpose": "VENTURE",
+        "previous_defaults": true
+      }
+    },
+    "expected_probability": 4.182544681397908e-05
+  },
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "INR",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 79255.0,
+        "loan_amount": 34000.0,
+        "credit_score": 691,
+        "employment_years": 0,
+        "credit_history_years": 4.0,
+        "loan_purpose": "EDUCATION",
+        "previous_defaults": false
+      }
+    },
+    "expected_probability": 0.36771143959581154
+  },
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "INR",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 13866.0,
+        "loan_amount": 1500.0,
+        "credit_score": 600,
+        "employment_years": 0,
+        "credit_history_years": 3.0,
+        "loan_purpose": "PERSONAL",
+        "previous_defaults": true
+      }
+    },
+    "expected_probability": 6.146157725792717e-05
+  },
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "INR",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 97420.0,
+        "loan_amount": 33950.0,
+        "credit_score": 691,
+        "employment_years": 1,
+        "credit_history_years": 4.0,
+        "loan_purpose": "PERSONAL",
+        "previous_defaults": false
+      }
+    },
+    "expected_probability": 0.41026127691341774
+  },
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "INR",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 14288.0,
+        "loan_amount": 4575.0,
+        "credit_score": 626,
+        "employment_years": 0,
+        "credit_history_years": 3.0,
+        "loan_purpose": "VENTURE",
+        "previous_defaults": false
+      }
+    },
+    "expected_probability": 0.32129817513070946
+  },
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "INR",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 368115.0,
+        "loan_amount": 24250.0,
+        "credit_score": 567,
+        "employment_years": 3,
+        "credit_history_years": 3.0,
+        "loan_purpose": "DEBTCONSOLIDATION",
+        "previous_defaults": true
+      }
+    },
+    "expected_probability": 0.00011560616334728056
+  },
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "INR",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 90785.0,
+        "loan_amount": 30000.0,
+        "credit_score": 649,
+        "employment_years": 4,
+        "credit_history_years": 4.0,
+        "loan_purpose": "HOMEIMPROVEMENT",
+        "previous_defaults": false
+      }
+    },
+    "expected_probability": 0.5059621984216269
+  }
+]

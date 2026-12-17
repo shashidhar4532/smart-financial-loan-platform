@@ -1,0 +1,70 @@
+{
+  "id": "docs_icici_gold",
+  "category": "gold",
+  "lender": "ICICI Bank",
+  "product_ids": [
+    "icici_gold"
+  ],
+  "scope": "gold",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "photos",
+      "labels": {
+        "en": "Passport-size photographs",
+        "hi": "पासपोर्ट आकार के फ़ोटो",
+        "kn": "ಪಾಸ್‌ಪೋರ್ಟ್ ಗಾತ್ರದ ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Two passport-size photographs"
+    },
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Valid identity proof: Aadhaar Card / Voter ID / Passport / Driving Licence"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Address proof (any of the above documents)"
+    },
+    {
+      "id": "pan",
+      "labels": {
+        "en": "PAN card",
+        "hi": "पैन कार्ड",
+        "kn": "ಪ್ಯಾನ್ ಕಾರ್ಡ್"
+      },
+      "condition": "all",
+      "evidence": "Is a PAN card mandatory? Yes, PAN is mandatory."
+    },
+    {
+      "id": "landholding",
+      "labels": {
+        "en": "Landholding proof for agricultural-purpose gold loans above ₹1 lakh",
+        "hi": "₹1 लाख से अधिक के कृषि-उद्देश्य वाले स्वर्ण ऋण के लिए भूमि स्वामित्व प्रमाण",
+        "kn": "₹1 ಲಕ್ಷಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಕೃಷಿ ಉದ್ದೇಶದ ಚಿನ್ನದ ಸಾಲಗಳಿಗೆ ಭೂಹಿಡುವಳಿ ದಾಖಲೆ"
+      },
+      "condition": "if_applicable",
+      "evidence": "If the loan amount is above ₹1 lakh for agricultural purposes, proof of landholding is required."
+    }
+  ],
+  "source": {
+    "url": "https://www.icici.bank.in/personal-banking/loans/gold-loan/faqs",
+    "retrieved_at_utc": "2026-11-17T06:43:06.103684+00:00",
+    "source_file": "data/raw/multi_category/monthly_17d39263b076460b_20261117T064306Z.html",
+    "sha256": "bb0c6faf65b534daecd2790e9901cfda36bcfb42853fe3d8546ae5c6e4cefe2e"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.288722+00:00"
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": "category-v1",
+  "id": "indian_overseas_clean",
+  "category": "personal",
+  "lender": "Indian Overseas Bank",
+  "product_name": "IOB Clean Personal Loan",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 84
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "processing_fee": {
+      "percentage": null,
+      "minimum_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 21,
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Minimum age is 21 years",
+      "source_index": 0
+    },
+    {
+      "field": "age",
+      "operator": "max_at_maturity",
+      "value": 60,
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Age of the borrower plus repayment period should not exceed retirement age or 60 years",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 84,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "maximum Repayment allowed under personal loan is 84 months",
+      "source_index": 0
+    },
+    {
+      "field": "credit_score",
+      "operator": "min",
+      "value": 600,
+      "label": "Credit Score",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "minimum CIBIL score of 600 and above",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.iob.bank.in/en/FAQs-on-Personal-Loan",
+      "final_url": "https://www.iob.bank.in/en/FAQs-on-Personal-Loan",
+      "retrieved_at_utc": "2026-11-16T17:32:35.358552+00:00",
+      "source_file": "data/raw/personal_expansion/indian_overseas_clean_20261116T173235Z.html",
+      "sha256": "f234ee97b4d646c1191520bdf58a9919c953eedae3080ee1b48794a2df40994c",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "Borrowing limits differ by employer and account group (A/B/C), salary multiples and guarantee requirements. Retirement earlier than 60 can further restrict tenure.",
+    "The current FAQ differs from older Clean Loan material; terms here are scoped to the retrieved FAQ and require lender confirmation.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": "category-v1",
+  "id": "indian_gold_emi",
+  "category": "gold",
+  "lender": "Indian Bank",
+  "product_name": "Indian Bank Retail Jewel Loan (emi)",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://indianbank.bank.in/en/jewel-loan1",
+      "final_url": "https://indianbank.bank.in/en/jewel-loan1",
+      "retrieved_at_utc": "2026-11-16T18:34:04.376654+00:00",
+      "source_file": "data/raw/multi_category/indian_gold_20261116T183404Z.html",
+      "sha256": "f1af3c168b8746409cc61fd0e71ac0741d1e104f5f105714dccd06ac62bbfa78",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 35
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 21.0,
+      "source_index": 0,
+      "evidence": "Entry Age – Minimum 21 years",
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "age",
+      "operator": "max_at_maturity",
+      "value": 70.0,
+      "source_index": 0,
+      "evidence": "Exit Age – Maximum 70 years",
+      "label": "Age at maturity",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 35.0,
+      "source_index": 0,
+      "evidence": "EMI Repayment Maximum Tenor upto 35 months",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Retail jewel-loan variant only. Aggregate exposure across agriculture, retail and MSME and multiple accounts requires confirmation; the cross-column exposure table is not converted into a universal new-loan limit.",
+    "Gold ownership, purity, appraisal, margin and repayment capacity require assessment. Income declaration/proof rules vary by amount and repayment type. Bullet schedules do not use monthly EMI."
+  ],
+  "documents": {}
+}

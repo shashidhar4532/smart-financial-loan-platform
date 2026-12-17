@@ -1,0 +1,76 @@
+{
+  "schema_version": "category-v1",
+  "id": "axis_bank_vehicle",
+  "category": "vehicle",
+  "lender": "Axis Bank",
+  "product_name": "Axis Bank New Car Loan",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://www.axis.bank.in/loans/car-loan",
+      "final_url": "https://www.axis.bank.in/loans/car-loan",
+      "retrieved_at_utc": "2026-11-16T18:25:09.395482+00:00",
+      "source_file": "data/raw/multi_category/axis_bank_vehicle_20261116T182509Z.html",
+      "sha256": "bce8084b253e43bd22e818bce8b1741ae4d5680dabc2312c41ecbc052098c3d3",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": 100000,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 84
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "vehicle_type",
+      "operator": "equals",
+      "value": "new_car",
+      "source_index": 0,
+      "evidence": "Axis Bank's New Car Loan facility",
+      "label": "Vehicle type",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_amount",
+      "operator": "min",
+      "value": 100000.0,
+      "source_index": 0,
+      "evidence": "Loan Amount ₹1 lakh onward",
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 84.0,
+      "source_index": 0,
+      "evidence": "Maximum Tenure Up to 7 years",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "New-car variant only; used cars and refinance have different terms. The calculator slider extends to eight years but the product maximum is seven.",
+    "Age limits depend on employment and age at maturity; annual-income thresholds depend on approved model. These are not replaced with a universal salary threshold. Dealer, valuation and credit assessment remain unresolved."
+  ],
+  "documents": {}
+}

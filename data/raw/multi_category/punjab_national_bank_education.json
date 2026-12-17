@@ -1,0 +1,12 @@
+{
+  "id": "punjab_national_bank_education",
+  "lender": "Punjab National Bank",
+  "product_name": "education",
+  "url": "https://pnb.bank.in/education.html",
+  "final_url": "https://pnb.bank.in/Page-Not-Found.html",
+  "retrieved_at_utc": "2026-11-16T18:25:06.410740+00:00",
+  "text": "Page Not Found | Punjab National Bank App Store Google Play Facebook X Linkedin Instagram YouTube WhatsApp Threads The page you’ve requested either does not exist or has moved. We suggest you to check if the URL is correct. Go Back Home Previous Button Pause Button Next Button × RBI Retail Direct One-stop solution for investment in Government Securities by Individual Investors Safe... Simple... Direct!!! A great avenue to diversify your investments absolutely free!! RBI Retail Direct Scheme allows individual investors to invest directly in Government Securities such as Central Government Securities and State Government Securities through a digital mode. The scheme provides the following facilities to retail investors: Opening a securities account (Retail Direct Gilt Account) with RBI free of cost. Buying Government Securities (G-Secs) in the primary auctions conducted by RBI. Buying and selling G-Secs in the secondary market through NDS-OMli> For more information, please visit: https://rbiretaildirect.org.in/#/FaqRbiRetailDirect You may also view the videos at: https://rbiretaildirect.org.in/#/Tour By clicking the Proceed/Continue button, you will be redirected to RBI Retail Direct, a platform operated by the Reserve Bank of India (RBI). The Bank is providing this access solely for customer convenience. Investments undertaken on the RBI Retail Direct platform are governed by RBI's terms, conditions, rules, and regulations. Customers may refer to RBI Retail Direct for all transaction-related services, information, and support. Cancel Proceed / Continue ×",
+  "source_file": "data/raw/multi_category/punjab_national_bank_education_20261116T182506Z.html",
+  "sha256": "b3e1c8d8d77749a90407ad6500927afe419f706d484efda406ad96ecc51dd979",
+  "fetch_method": "public_html"
+}

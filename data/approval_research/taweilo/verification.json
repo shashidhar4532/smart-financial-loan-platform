@@ -1,0 +1,182 @@
+[
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "dataset_units",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 12282.0,
+        "loan_amount": 1000.0,
+        "credit_score": 504,
+        "employment_years": 0,
+        "credit_history_years": 2.0,
+        "loan_purpose": "EDUCATION",
+        "home_ownership": "OWN",
+        "previous_defaults": true
+      }
+    },
+    "expected_probability": 0.00011768455942228095
+  },
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "dataset_units",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 12951.0,
+        "loan_amount": 2500.0,
+        "credit_score": 532,
+        "employment_years": 0,
+        "credit_history_years": 2.0,
+        "loan_purpose": "VENTURE",
+        "home_ownership": "OWN",
+        "previous_defaults": false
+      }
+    },
+    "expected_probability": 0.4572280613216192
+  },
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "dataset_units",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 13113.0,
+        "loan_amount": 4500.0,
+        "credit_score": 651,
+        "employment_years": 0,
+        "credit_history_years": 2.0,
+        "loan_purpose": "HOMEIMPROVEMENT",
+        "home_ownership": "OWN",
+        "previous_defaults": false
+      }
+    },
+    "expected_probability": 0.8561784903746558
+  },
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "dataset_units",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 114860.0,
+        "loan_amount": 35000.0,
+        "credit_score": 573,
+        "employment_years": 3,
+        "credit_history_years": 2.0,
+        "loan_purpose": "VENTURE",
+        "home_ownership": "RENT",
+        "previous_defaults": false
+      }
+    },
+    "expected_probability": 0.7340846147713593
+  },
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "dataset_units",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 136628.0,
+        "loan_amount": 35000.0,
+        "credit_score": 709,
+        "employment_years": 0,
+        "credit_history_years": 4.0,
+        "loan_purpose": "DEBTCONSOLIDATION",
+        "home_ownership": "RENT",
+        "previous_defaults": false
+      }
+    },
+    "expected_probability": 0.5891818077951264
+  },
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "dataset_units",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 14283.0,
+        "loan_amount": 1750.0,
+        "credit_score": 679,
+        "employment_years": 1,
+        "credit_history_years": 2.0,
+        "loan_purpose": "EDUCATION",
+        "home_ownership": "MORTGAGE",
+        "previous_defaults": false
+      }
+    },
+    "expected_probability": 0.364343718232417
+  },
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "dataset_units",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 195718.0,
+        "loan_amount": 35000.0,
+        "credit_score": 684,
+        "employment_years": 0,
+        "credit_history_years": 4.0,
+        "loan_purpose": "VENTURE",
+        "home_ownership": "RENT",
+        "previous_defaults": true
+      }
+    },
+    "expected_probability": 3.561191168275303e-05
+  },
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "dataset_units",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 79054.0,
+        "loan_amount": 32500.0,
+        "credit_score": 700,
+        "employment_years": 1,
+        "credit_history_years": 3.0,
+        "loan_purpose": "HOMEIMPROVEMENT",
+        "home_ownership": "RENT",
+        "previous_defaults": false
+      }
+    },
+    "expected_probability": 0.9441565648869743
+  },
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "dataset_units",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 144855.0,
+        "loan_amount": 32000.0,
+        "credit_score": 586,
+        "employment_years": 1,
+        "credit_history_years": 2.0,
+        "loan_purpose": "VENTURE",
+        "home_ownership": "RENT",
+        "previous_defaults": true
+      }
+    },
+    "expected_probability": 0.00016175412264306314
+  },
+  {
+    "application": {
+      "dataset_id": "taweilo",
+      "currency": "dataset_units",
+      "acknowledge_synthetic": true,
+      "values": {
+        "annual_income": 15150.0,
+        "loan_amount": 2500.0,
+        "credit_score": 600,
+        "employment_years": 0,
+        "credit_history_years": 4.0,
+        "loan_purpose": "EDUCATION",
+        "home_ownership": "OWN",
+        "previous_defaults": false
+      }
+    },
+    "expected_probability": 0.2821541299746377
+  }
+]

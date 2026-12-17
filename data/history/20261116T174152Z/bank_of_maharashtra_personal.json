@@ -1,0 +1,66 @@
+{
+  "schema_version": "category-v1",
+  "id": "bank_of_maharashtra_personal",
+  "category": "personal",
+  "lender": "Bank of Maharashtra",
+  "product_name": "Maha Bank Personal Loan",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": 2000000
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": null
+    },
+    "interest_rate": {
+      "starting_rate": 10.0,
+      "maximum_rate": null,
+      "rate_type": "starting_rate",
+      "original_text": "Interest Rate Starting From 10.00"
+    },
+    "processing_fee": {
+      "percentage": 1.0,
+      "minimum_amount": null,
+      "maximum_amount": null,
+      "original_text": "Processing Fee 1.00 %"
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_amount",
+      "operator": "max",
+      "value": 2000000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "maximum Rs 20.00 Lakhs",
+      "source_index": 0
+    },
+    {
+      "field": "monthly_income",
+      "operator": "confirmation",
+      "value": null,
+      "label": "Monthly Income",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Minimum annual Income – 3.00 Lakhs",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bankofmaharashtra.bank.in/personal-banking/loans/personal-loan",
+      "final_url": "https://bankofmaharashtra.bank.in/personal-banking/loans/personal-loan",
+      "retrieved_at_utc": "2026-11-16T17:32:56.469353+00:00",
+      "source_file": "data/raw/personal_expansion/bank_of_maharashtra_personal_20261116T173256Z.html",
+      "sha256": "dbae5fa79a655e535ee546c2183b4e3a2a03aba74027357b0561893b31559965",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "Amount is also capped at 20 times gross monthly income. Annual gross-income and scheme-specific conditions need confirmation; net monthly income is not substituted for gross annual income.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

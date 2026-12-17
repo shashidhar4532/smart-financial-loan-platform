@@ -1,0 +1,106 @@
+{
+  "schema_version": "category-v1",
+  "id": "union_education",
+  "category": "education",
+  "lender": "Union Bank of India",
+  "product_name": "Union Special Education Loan (premier abroad, Category A)",
+  "repayment_type": "deferred_emi",
+  "sources": [
+    {
+      "url": "https://www.unionbankofindia.bank.in/en/details/special-union-education-loan-schemes-for-premier-institute-abroad-studies",
+      "final_url": "https://www.unionbankofindia.bank.in/en/details/special-union-education-loan-schemes-for-premier-institute-abroad-studies",
+      "retrieved_at_utc": "2026-11-16T18:34:52.211262+00:00",
+      "source_file": "data/raw/multi_category/union_education_20261116T183452Z.html",
+      "sha256": "5cab84c35371c734bb484e78eb82e316992fe9566b9f704475aa1e1e04c3daa0",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": 750000,
+      "max": 15000000
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 180
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "indian_national",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "The student should be an Indian National",
+      "label": "Indian nationality",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "admission_secured",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "Secured admission in full time Post Graduate Courses",
+      "label": "Admission secured",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "co_borrower_available",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "Either of the parents or spouse to be made co-applicant / guarantor",
+      "label": "Co-applicant available",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_amount",
+      "operator": "min",
+      "value": 750000.0,
+      "source_index": 0,
+      "evidence": "Minimum : Rs.7.50 Lakhs",
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_amount",
+      "operator": "max",
+      "value": 15000000.0,
+      "source_index": 0,
+      "evidence": "Maximum : Rs.150.00 Lakhs",
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 180.0,
+      "source_index": 0,
+      "evidence": "180 months /15 years (After moratorium period)",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Category A premier overseas full-time postgraduate program only; the named university/course must appear on the lender list. Category B/C terms are not used.",
+    "Co-borrower/guarantor credit history, margin, collateral and accrued course-plus-one-year interest require lender assessment. Student credit score is not substituted for the co-borrower score."
+  ],
+  "documents": {}
+}

@@ -1,0 +1,117 @@
+{
+  "schema_version": "category-v1",
+  "id": "city_union_pqpl_personal",
+  "category": "personal",
+  "lender": "City Union Bank",
+  "product_name": "CUB Pre-Qualified Unsecured Personal Loan",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": 100000,
+      "max": 1000000
+    },
+    "tenure": {
+      "min_months": 12,
+      "max_months": 48
+    },
+    "interest_rate": {
+      "starting_rate": 11.0,
+      "maximum_rate": 16.0,
+      "rate_type": "published_range",
+      "original_text": "ROI is determined based on Bureau Score and may vary from 11% to 16%"
+    },
+    "processing_fee": {
+      "percentage": 1.0,
+      "minimum_amount": null,
+      "maximum_amount": null,
+      "original_text": "processing fee of 1% plus GST"
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 23,
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "minimum age is 23 and the maximum age is 60 years",
+      "source_index": 0
+    },
+    {
+      "field": "age",
+      "operator": "max",
+      "value": 60,
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "minimum age is 23 and the maximum age is 60 years",
+      "source_index": 0
+    },
+    {
+      "field": "credit_score",
+      "operator": "min",
+      "value": 731,
+      "label": "Credit Score",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "minimum CIBIL score required should be 731",
+      "source_index": 0
+    },
+    {
+      "field": "loan_amount",
+      "operator": "min",
+      "value": 100000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "minimum of Rs. 1,00,000 to a maximum of Rs. 10,00,000",
+      "source_index": 0
+    },
+    {
+      "field": "loan_amount",
+      "operator": "max",
+      "value": 1000000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "minimum of Rs. 1,00,000 to a maximum of Rs. 10,00,000",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "min",
+      "value": 12,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "minimum of 12 months to a maximum of 48 months",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 48,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "minimum of 12 months to a maximum of 48 months",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.cityunionbank.bank.in/pre-qualified-unsecured-personal-loan",
+      "final_url": "https://www.cityunionbank.bank.in/pre-qualified-unsecured-personal-loan",
+      "retrieved_at_utc": "2026-11-16T17:32:44.949055+00:00",
+      "source_file": "data/raw/personal_expansion/city_union_pqpl_personal_20261116T173244Z.html",
+      "sha256": "3db9aa5f1c2fb5841e4025aaf56721ef4a8f3907c47aee670b01cb350a61f3b0",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "This is a pre-qualified offer for eligible existing salaried customers. Account/offer status must be confirmed; satisfying numeric fields does not establish an invitation.",
+    "Bureau, NeSL and stamp-duty charges are additional, so repayment plus a processing-fee scenario is not the all-in borrowing cost.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

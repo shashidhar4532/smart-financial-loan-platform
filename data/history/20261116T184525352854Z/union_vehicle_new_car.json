@@ -1,0 +1,66 @@
+{
+  "schema_version": "category-v1",
+  "id": "union_vehicle_new_car",
+  "category": "vehicle",
+  "lender": "Union Bank of India",
+  "product_name": "Union Miles (new non-electric four-wheeler)",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://www.unionbankofindia.bank.in/en/details/union-vehicle",
+      "final_url": "https://www.unionbankofindia.bank.in/en/details/union-vehicle",
+      "retrieved_at_utc": "2026-11-16T18:34:19.065223+00:00",
+      "source_file": "data/raw/multi_category/union_vehicle_20261116T183419Z.html",
+      "sha256": "41c4e5a8741e76206021db26a7a85fa3eb45bc5b2a0db4347f30fc9962d7579f",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": null
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "vehicle_type",
+      "operator": "equals",
+      "value": "new_car",
+      "source_index": 0,
+      "evidence": "Purchase of New 4-Wheeler",
+      "label": "Vehicle type",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "credit_score",
+      "operator": "min",
+      "value": 700.0,
+      "source_index": 0,
+      "evidence": "a minimum CIBIL score of 700 is required",
+      "label": "Credit score",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Non-electric Union Miles scope. Electric/hybrid Green Miles is a different scheme. Pre-owned cars must not be older than three years; exact vehicle evidence needs confirmation.",
+    "Numeric repayment tenure was not established from accessible product text. Income, deductions, vehicle valuation, margin and actual rate require lender assessment. A good credit score alone does not establish eligibility."
+  ],
+  "documents": {}
+}

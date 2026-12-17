@@ -1,0 +1,305 @@
+{
+  "schema_version": "synthetic-approval-v1",
+  "dataset_id": "taweilo",
+  "title": "Loan Approval Classification \u2014 45k",
+  "currency": "dataset_units",
+  "synthetic": true,
+  "model_id": "synthetic-taweilo-logistic-sigmoid-v1",
+  "fields": [
+    {
+      "name": "annual_income",
+      "type": "number",
+      "min": 8000.0,
+      "max": 2139143.0
+    },
+    {
+      "name": "loan_amount",
+      "type": "number",
+      "min": 500.0,
+      "max": 35000.0
+    },
+    {
+      "name": "credit_score",
+      "type": "number",
+      "min": 390.0,
+      "max": 784.0
+    },
+    {
+      "name": "employment_years",
+      "type": "number",
+      "min": 0.0,
+      "max": 76.0
+    },
+    {
+      "name": "credit_history_years",
+      "type": "number",
+      "min": 2.0,
+      "max": 30.0
+    },
+    {
+      "name": "previous_defaults",
+      "type": "boolean"
+    },
+    {
+      "name": "loan_purpose",
+      "type": "choice",
+      "options": [
+        "DEBTCONSOLIDATION",
+        "EDUCATION",
+        "HOMEIMPROVEMENT",
+        "MEDICAL",
+        "PERSONAL",
+        "VENTURE"
+      ]
+    },
+    {
+      "name": "home_ownership",
+      "type": "choice",
+      "options": [
+        "MORTGAGE",
+        "OTHER",
+        "OWN",
+        "RENT"
+      ]
+    }
+  ],
+  "features": [
+    "annual_income",
+    "loan_amount",
+    "credit_score",
+    "employment_years",
+    "credit_history_years",
+    "previous_defaults",
+    "loan_purpose=DEBTCONSOLIDATION",
+    "loan_purpose=EDUCATION",
+    "loan_purpose=HOMEIMPROVEMENT",
+    "loan_purpose=MEDICAL",
+    "loan_purpose=PERSONAL",
+    "loan_purpose=VENTURE",
+    "home_ownership=MORTGAGE",
+    "home_ownership=OTHER",
+    "home_ownership=OWN",
+    "home_ownership=RENT",
+    "loan_to_income"
+  ],
+  "log_features": [
+    "annual_income",
+    "loan_amount"
+  ],
+  "derived_ranges": {
+    "loan_to_income": [
+      0.0010673725557168473,
+      0.6641859720721802
+    ]
+  },
+  "status": "experimental",
+  "trained_at_utc": "2026-11-16T20:19:27.994464+00:00",
+  "mean": [
+    11.121414803477792,
+    8.942373663220142,
+    632.4813854417484,
+    5.39944434154473,
+    5.869346175217633,
+    0.5070568623819226,
+    0.15817744026671607,
+    0.19970364882385627,
+    0.10594554547138359,
+    0.1909983330246342,
+    0.1730690868679385,
+    0.17210594554547137,
+    0.4108168179292462,
+    0.0026301166882756067,
+    0.06449342470827932,
+    0.522059640674199,
+    0.1402264487920538
+  ],
+  "scale": [
+    0.5555250857791412,
+    0.7133091539683338,
+    50.32053265344652,
+    5.927011110377634,
+    3.874977950860097,
+    0.4999501982130177,
+    0.3649073000877581,
+    0.399777564991237,
+    0.30776791071550674,
+    0.39308773805156444,
+    0.3783069891485369,
+    0.3774725010558109,
+    0.49198207288046014,
+    0.05121717655712682,
+    0.24562984932138748,
+    0.49951313521601826,
+    0.08779812898923252
+  ],
+  "coefficients": [
+    0.04024033537166713,
+    -0.6952911327093262,
+    -0.43901558910928884,
+    -0.011212671714661311,
+    0.031444762657591566,
+    -4.4183747533497835,
+    0.22447097888021578,
+    -0.16648114943934791,
+    0.1802266207862626,
+    0.11983167787473384,
+    -0.0713547392437478,
+    -0.2409023365403054,
+    -0.09182988337866538,
+    0.004392498000748361,
+    -0.4014587420095368,
+    0.28740772808275633,
+    1.422996244494412
+  ],
+  "intercept": -4.976539371769601,
+  "calibration_coefficient": 0.9552295958989401,
+  "calibration_intercept": 0.01672227031456773,
+  "evaluation": {
+    "original_rows": 45000,
+    "used_rows": 44993,
+    "excluded_rows": 7,
+    "original_missing": 0,
+    "original_duplicates": 0,
+    "labels": {
+      "0": 34993,
+      "1": 10000
+    },
+    "split": {
+      "training": 26995,
+      "calibration": 8999,
+      "test": 8999,
+      "method": "Grouped 60/20/20 random split; identical feature profiles stay in one partition; seeds 42/43"
+    },
+    "heldout": {
+      "roc_auc": 0.9335574162418262,
+      "brier_score": 0.08507067761113814,
+      "log_loss": 0.2541955066223791,
+      "balanced_accuracy": 0.7944185234108053,
+      "confusion_matrix": [
+        [
+          6564,
+          486
+        ],
+        [
+          667,
+          1282
+        ]
+      ]
+    },
+    "baseline": {
+      "roc_auc": 0.5,
+      "brier_score": 0.16972007362999597,
+      "log_loss": 0.5226816611070071,
+      "balanced_accuracy": 0.5,
+      "confusion_matrix": [
+        [
+          7050,
+          0
+        ],
+        [
+          1949,
+          0
+        ]
+      ]
+    },
+    "group_overlap": false,
+    "default_flag_outcomes": {
+      "0": {
+        "false": 12137,
+        "true": 22856
+      },
+      "1": {
+        "false": 10000,
+        "true": 0
+      }
+    },
+    "raw_credit_score_means": {
+      "0": 632.8149142857143,
+      "1": 631.8872
+    },
+    "excluded_inputs": [
+      "age",
+      "gender",
+      "education",
+      "customer_id",
+      "interest_rate",
+      "provided debt/payment/loan ratios"
+    ],
+    "source_license": "Apache 2.0",
+    "calibration_bins": [
+      {
+        "lower": 0.0,
+        "count": 5007,
+        "mean_probability": 0.005185774169464725,
+        "observed_approval": 0.006990213700818854
+      },
+      {
+        "lower": 0.1,
+        "count": 628,
+        "mean_probability": 0.15060460224510033,
+        "observed_approval": 0.18789808917197454
+      },
+      {
+        "lower": 0.2,
+        "count": 599,
+        "mean_probability": 0.2469201996099425,
+        "observed_approval": 0.24874791318864775
+      },
+      {
+        "lower": 0.3,
+        "count": 532,
+        "mean_probability": 0.34996668384372426,
+        "observed_approval": 0.33646616541353386
+      },
+      {
+        "lower": 0.4,
+        "count": 465,
+        "mean_probability": 0.44846548377014306,
+        "observed_approval": 0.4
+      },
+      {
+        "lower": 0.5,
+        "count": 397,
+        "mean_probability": 0.5505668532406318,
+        "observed_approval": 0.4634760705289673
+      },
+      {
+        "lower": 0.6,
+        "count": 361,
+        "mean_probability": 0.6492061740498228,
+        "observed_approval": 0.628808864265928
+      },
+      {
+        "lower": 0.7,
+        "count": 348,
+        "mean_probability": 0.7481435163946222,
+        "observed_approval": 0.735632183908046
+      },
+      {
+        "lower": 0.8,
+        "count": 330,
+        "mean_probability": 0.8526425262518798,
+        "observed_approval": 0.8818181818181818
+      },
+      {
+        "lower": 0.9,
+        "count": 332,
+        "mean_probability": 0.9437980975974345,
+        "observed_approval": 0.9759036144578314
+      }
+    ]
+  },
+  "source": {
+    "url": "https://www.kaggle.com/datasets/taweilo/loan-approval-classification-data",
+    "file": "data/raw/user_datasets/loan_data.csv",
+    "sha256": "67cca604cd71cbd605014f721d078d20d44d726d625945591450733535f9868a",
+    "metadata_sha256": "94b871c510ba4751171e93516407f57d5eaa5db08e14f3741d03d00aa1e93430"
+  },
+  "limitations": [
+    "Synthetic generator labels, not real bank outcomes.",
+    "No applicability to Indian lenders, secured home loans, vehicle loans or gold loans.",
+    "Loan purpose is not a distinct bank product type.",
+    "Random synthetic holdouts do not establish external calibration, fairness or real-world approval accuracy.",
+    "Pre-generated synthetic neighbours may cross partitions even though identical feature profiles do not."
+  ]
+}

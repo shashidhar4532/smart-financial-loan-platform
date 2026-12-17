@@ -1,0 +1,1384 @@
+{
+  "run_id": "20261117T063834_bfe0a64d",
+  "started_at_utc": "2026-11-17T06:38:34.632587+00:00",
+  "interval_days": 30,
+  "status": "PARTIAL",
+  "sources": [
+    {
+      "id": "monthly_d05d12dd7e9d886f",
+      "lender": "Axis Bank",
+      "success": true,
+      "characters": 31141,
+      "url": "https://www.axis.bank.in/loans/education-loan"
+    },
+    {
+      "id": "monthly_3261c01a5dab8e58",
+      "lender": "Bank of Baroda",
+      "success": true,
+      "characters": 15003,
+      "url": "https://bankofbaroda.bank.in/loans/education-loan/baroda-gyan"
+    },
+    {
+      "id": "monthly_017758726bdeb611",
+      "lender": "Canara Bank",
+      "success": true,
+      "characters": 6911,
+      "url": "https://www.canarabank.bank.in/iba-model-education-loan-scheme"
+    },
+    {
+      "id": "monthly_f49aac6882a00ae1",
+      "lender": "HDFC Bank",
+      "success": true,
+      "characters": 5686,
+      "url": "https://www.hdfc.bank.in/education-loan"
+    },
+    {
+      "id": "monthly_980d7f5b0c5d3df2",
+      "lender": "ICICI Bank",
+      "success": true,
+      "characters": 19794,
+      "url": "https://www.icici.bank.in/personal-banking/loans/education-loan"
+    },
+    {
+      "id": "monthly_142fcc829bea7dd9",
+      "lender": "Indian Bank",
+      "success": true,
+      "characters": 19161,
+      "url": "https://indianbank.bank.in/en/ib-education-loan-iba"
+    },
+    {
+      "id": "monthly_9567236a30a77ee2",
+      "lender": "Indian Bank",
+      "success": true,
+      "characters": 4520,
+      "url": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products"
+    },
+    {
+      "id": "monthly_c7e4a067797d31ee",
+      "lender": "Indian Bank",
+      "success": true,
+      "characters": 3829,
+      "url": "https://indianbank.bank.in/en/processing-fee-on-personal-segment-loan-products"
+    },
+    {
+      "id": "monthly_7e1112dd130c839c",
+      "lender": "Punjab National Bank",
+      "success": true,
+      "characters": 4142,
+      "url": "https://pnb.bank.in/pnbsaraswatiloan.html"
+    },
+    {
+      "id": "monthly_431d38a92053000d",
+      "lender": "State Bank of India",
+      "success": true,
+      "characters": 12236,
+      "url": "https://sbi.bank.in/web/personal-banking/loans/education-loans/student-loan-scheme"
+    },
+    {
+      "id": "monthly_dee0ca24ac4336af",
+      "lender": "Union Bank of India",
+      "success": true,
+      "characters": 34690,
+      "url": "https://www.unionbankofindia.bank.in/en/details/special-union-education-loan-schemes-for-premier-institute-abroad-studies"
+    },
+    {
+      "id": "monthly_f93017b0c3bae064",
+      "lender": "Union Bank of India",
+      "success": true,
+      "characters": 17078,
+      "url": "https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf"
+    },
+    {
+      "id": "monthly_9fd358471bdafaea",
+      "lender": "Canara Bank",
+      "success": true,
+      "characters": 6304,
+      "url": "https://www.canarabank.bank.in/web/guest/swarna-loan"
+    },
+    {
+      "id": "monthly_e4d87cce0499613c",
+      "lender": "HDFC Bank",
+      "success": true,
+      "characters": 16158,
+      "url": "https://www.hdfc.bank.in/gold-loan"
+    },
+    {
+      "id": "monthly_6279c94cd1e25367",
+      "lender": "ICICI Bank",
+      "success": true,
+      "characters": 9763,
+      "url": "https://www.icici.bank.in/personal-banking/loans/gold-loan"
+    },
+    {
+      "id": "monthly_6bf07ffa45fc1c16",
+      "lender": "Indian Bank",
+      "success": true,
+      "characters": 6981,
+      "url": "https://indianbank.bank.in/en/jewel-loan1"
+    },
+    {
+      "id": "monthly_ea79811e223ae0e5",
+      "lender": "Punjab National Bank",
+      "success": true,
+      "characters": 5051,
+      "url": "https://pnb.bank.in/DigitalGoldLoan.html"
+    },
+    {
+      "id": "monthly_59ab970d4dda2578",
+      "lender": "State Bank of India",
+      "success": true,
+      "characters": 13043,
+      "url": "https://sbi.bank.in/web/personal-banking/loans/gold-loan/personal-gold-loans"
+    },
+    {
+      "id": "monthly_226fe21e3305007b",
+      "lender": "Axis Bank",
+      "success": true,
+      "characters": 22213,
+      "url": "https://www.axis.bank.in/loans/home-loan"
+    },
+    {
+      "id": "monthly_b29b231a48424405",
+      "lender": "Bank of Baroda",
+      "success": true,
+      "characters": 18386,
+      "url": "https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan"
+    },
+    {
+      "id": "monthly_92ef31e6c4e3cd98",
+      "lender": "Canara Bank",
+      "success": true,
+      "characters": 16703,
+      "url": "https://www.canarabank.bank.in/pages/housing-loan"
+    },
+    {
+      "id": "monthly_533cae5bbfc41b31",
+      "lender": "HDFC Bank",
+      "success": true,
+      "characters": 28961,
+      "url": "https://homeloans.hdfc.bank.in/ps/home-loans-in-india"
+    },
+    {
+      "id": "monthly_67c98f87554f3b79",
+      "lender": "ICICI Bank",
+      "success": true,
+      "characters": 9146,
+      "url": "https://www.icici.bank.in/personal-banking/loans/home-loan/eligibility-calculator"
+    },
+    {
+      "id": "monthly_38b43a2261a57131",
+      "lender": "Indian Bank",
+      "success": true,
+      "characters": 8199,
+      "url": "https://indianbank.bank.in/en/ib-home-loan"
+    },
+    {
+      "id": "monthly_0a33d4d1b210a477",
+      "lender": "Punjab National Bank",
+      "success": true,
+      "characters": 8185,
+      "url": "https://www.pnb.bank.in/housingloanforpublic.html"
+    },
+    {
+      "id": "monthly_986533a46a25eb4d",
+      "lender": "State Bank of India",
+      "success": true,
+      "characters": 4182,
+      "url": "https://sbi.bank.in/web/yono/home-loan"
+    },
+    {
+      "id": "monthly_045f4c5cb7230e1a",
+      "lender": "Union Bank of India",
+      "success": true,
+      "characters": 4943,
+      "url": "https://www.unionbankofindia.bank.in/en/details/union-home"
+    },
+    {
+      "id": "monthly_a6878f0b427aa263",
+      "lender": "Axis Bank",
+      "success": true,
+      "characters": 19559,
+      "url": "https://www.axisbank.com/retail/loans/personal-loan"
+    },
+    {
+      "id": "monthly_11078b34f4a98947",
+      "lender": "Axis Bank",
+      "success": true,
+      "characters": 4465,
+      "url": "https://www.axisbank.com/retail/loans/personal-loan/types-of-personal-loans"
+    },
+    {
+      "id": "monthly_32e43269c3ea7e68",
+      "lender": "Axis Bank",
+      "success": true,
+      "characters": 54538,
+      "url": "https://www.axisbank.com/retail/loans/personal-loan/personal-loan-lsp"
+    },
+    {
+      "id": "monthly_db77f57165f46ee6",
+      "lender": "Axis Bank",
+      "success": true,
+      "characters": 4250,
+      "url": "https://www.axisbank.com/docs/default-source/downloadforms-productguide/pl-login-document-checklist.pdf"
+    },
+    {
+      "id": "monthly_32c3843ad8a78f7c",
+      "lender": "Axis Bank",
+      "success": true,
+      "characters": 37226,
+      "url": "https://www.axisbank.com/docs/default-source/default-document-library/personal-loans-tc.pdf"
+    },
+    {
+      "id": "monthly_981a6dd7614c4423",
+      "lender": "Bandhan Bank",
+      "success": true,
+      "characters": 6820,
+      "url": "https://www.bandhan.bank.in/bandhan-personal-loan"
+    },
+    {
+      "id": "monthly_613c2477cf73102a",
+      "lender": "Bank of Baroda",
+      "success": true,
+      "characters": 11702,
+      "url": "https://bankofbaroda.bank.in/loans/personal-loan/baroda-personal-loan"
+    },
+    {
+      "id": "monthly_afd90751eb338102",
+      "lender": "Bank of Baroda",
+      "success": false,
+      "error": "HTTPSConnectionPool(host='bankofbaroda.bank.in', port=443): Max retries exceeded with url: /loans/personal-loan (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001E7A708AE70>, 'Connection to bankofbaroda.bank.in timed out. (connect timeout=30)'))",
+      "previous_record_preserved": true,
+      "url": "https://bankofbaroda.bank.in/loans/personal-loan"
+    },
+    {
+      "id": "monthly_4487a279fef8ceca",
+      "lender": "Bank of Baroda",
+      "success": true,
+      "characters": 11217,
+      "url": "https://bankofbaroda.bank.in/loans/digital-loans/retail/baroda-digital-personal-loan"
+    },
+    {
+      "id": "monthly_8eaadc74662553a3",
+      "lender": "Bank of Baroda",
+      "success": true,
+      "characters": 32777,
+      "url": "https://bankofbaroda.bank.in/interest-rate-and-service-charges/retail-loans-interest-rates"
+    },
+    {
+      "id": "monthly_e8565b806f74e23c",
+      "lender": "Bank of Baroda",
+      "success": true,
+      "characters": 127314,
+      "url": "https://bankofbaroda.bank.in/interest-rate-and-service-charges/service-charges"
+    },
+    {
+      "id": "monthly_80c9c81747816139",
+      "lender": "Bank of Maharashtra",
+      "success": true,
+      "characters": 7929,
+      "url": "https://bankofmaharashtra.bank.in/personal-banking/loans/personal-loan"
+    },
+    {
+      "id": "monthly_60c0acd3aa43c520",
+      "lender": "Canara Bank",
+      "success": true,
+      "characters": 7517,
+      "url": "https://www.canarabank.bank.in/pages/canara-ready-cash"
+    },
+    {
+      "id": "monthly_b4fce8f5aa4ca1bc",
+      "lender": "Canara Bank",
+      "success": true,
+      "characters": 3193,
+      "url": "https://canarabank.com/personal-loans"
+    },
+    {
+      "id": "monthly_00dbe0b39dfbc52a",
+      "lender": "Central Bank of India",
+      "success": true,
+      "characters": 2903,
+      "url": "https://centralbank.bank.in/en/node/420"
+    },
+    {
+      "id": "monthly_3b103a7a3539a1c7",
+      "lender": "City Union Bank",
+      "success": true,
+      "characters": 22163,
+      "url": "https://www.cityunionbank.bank.in/pre-qualified-unsecured-personal-loan"
+    },
+    {
+      "id": "monthly_080c4b5edd104725",
+      "lender": "CSB Bank",
+      "success": true,
+      "characters": 5724,
+      "url": "https://csb.bank.in/personal-loans"
+    },
+    {
+      "id": "monthly_3e62750aa0509211",
+      "lender": "Dhanlaxmi Bank",
+      "success": true,
+      "characters": 13525,
+      "url": "https://www.dhan.bank.in/pdf/Pricing-of-Loan-products-effective-from-01-Jul-2026.pdf"
+    },
+    {
+      "id": "monthly_7935b36a7aab1cd1",
+      "lender": "Federal Bank",
+      "success": true,
+      "characters": 3618,
+      "url": "https://www.federal.bank.in/digital-personal-loans"
+    },
+    {
+      "id": "monthly_b95af539a0bf7d58",
+      "lender": "HDFC Bank",
+      "success": true,
+      "characters": 22159,
+      "url": "https://www.hdfc.bank.in/personal-loan"
+    },
+    {
+      "id": "monthly_4fa22d34f173e63d",
+      "lender": "HDFC Bank",
+      "success": true,
+      "characters": 4842,
+      "url": "https://www.hdfc.bank.in/personal-loan/eligibility-criteria"
+    },
+    {
+      "id": "monthly_c72704e7c5b6f57f",
+      "lender": "HDFC Bank",
+      "success": true,
+      "characters": 11988,
+      "url": "https://www.hdfc.bank.in/personal-loan/interest-rates-and-charges"
+    },
+    {
+      "id": "monthly_481377f7f3d5a683",
+      "lender": "HDFC Bank",
+      "success": true,
+      "characters": 2512,
+      "url": "https://www.hdfc.bank.in/personal-loan/documentation"
+    },
+    {
+      "id": "monthly_113eff5c43d23483",
+      "lender": "HDFC Bank",
+      "success": true,
+      "characters": 8576,
+      "url": "https://www.hdfc.bank.in/personal-loan/loan-for-salaried"
+    },
+    {
+      "id": "monthly_05bcc1d32ba9f1b1",
+      "lender": "ICICI Bank",
+      "success": true,
+      "characters": 18573,
+      "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan"
+    },
+    {
+      "id": "monthly_40aa62a59856fcd0",
+      "lender": "ICICI Bank",
+      "success": true,
+      "characters": 13268,
+      "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/eligibility"
+    },
+    {
+      "id": "monthly_de102b6116fa66f4",
+      "lender": "ICICI Bank",
+      "success": true,
+      "characters": 13653,
+      "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-interest-rates"
+    },
+    {
+      "id": "monthly_3907a5c259e69f49",
+      "lender": "ICICI Bank",
+      "success": true,
+      "characters": 8119,
+      "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/eligibility/eligibility-faqs"
+    },
+    {
+      "id": "monthly_123c41ad0da9d576",
+      "lender": "ICICI Bank",
+      "success": true,
+      "characters": 18477,
+      "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loans-faqs"
+    },
+    {
+      "id": "monthly_ab74a370645592f0",
+      "lender": "IDBI Bank",
+      "success": false,
+      "error": "HTTPSConnectionPool(host='www.idbi.bank.in', port=443): Max retries exceeded with url: /faq-personal-loan.aspx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))",
+      "previous_record_preserved": true,
+      "url": "https://www.idbi.bank.in/faq-personal-loan.aspx"
+    },
+    {
+      "id": "monthly_076b803cd627d4b4",
+      "lender": "IDFC FIRST Bank",
+      "success": true,
+      "characters": 55184,
+      "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan"
+    },
+    {
+      "id": "monthly_140dffa7f49a10a0",
+      "lender": "Indian Bank",
+      "success": true,
+      "characters": 6763,
+      "url": "https://indianbank.bank.in/en/salary-loan-ib-clean-loan-to-salaried-class"
+    },
+    {
+      "id": "monthly_30b170a787ba297f",
+      "lender": "Indian Overseas Bank",
+      "success": true,
+      "characters": 6015,
+      "url": "https://www.iob.bank.in/en/FAQs-on-Personal-Loan"
+    },
+    {
+      "id": "monthly_fac886238cd746c5",
+      "lender": "IndusInd Bank",
+      "success": true,
+      "characters": 25403,
+      "url": "https://www.indusind.bank.in/in/en/personal/loans/personal-loan.html"
+    },
+    {
+      "id": "monthly_db873458f3708cfd",
+      "lender": "Jammu & Kashmir Bank",
+      "success": true,
+      "characters": 5129,
+      "url": "https://jkb.bank.in/jk-bank-personal-consumption-loan-scheme-employees"
+    },
+    {
+      "id": "monthly_ba58ec558ae298e1",
+      "lender": "Karur Vysya Bank",
+      "success": true,
+      "characters": 17232,
+      "url": "https://www.kvb.bank.in/personal/loans/personal-loans/personal-loan-unsecured/"
+    },
+    {
+      "id": "monthly_3d7c5c5e4f551475",
+      "lender": "Kotak Mahindra Bank",
+      "success": true,
+      "characters": 10239,
+      "url": "https://www.kotak.bank.in/en/personal-banking/loans/personal-loan.html"
+    },
+    {
+      "id": "monthly_2bfab087e94e13cc",
+      "lender": "Kotak Mahindra Bank",
+      "success": true,
+      "characters": 14366,
+      "url": "https://www.kotak.bank.in/en/personal-banking/loans/personal-loan/eligibility.html"
+    },
+    {
+      "id": "monthly_21dec31cd5abb1b3",
+      "lender": "Kotak Mahindra Bank",
+      "success": true,
+      "characters": 9260,
+      "url": "https://www.kotak.bank.in/en/personal-banking/loans/personal-loan/interest-rates.html"
+    },
+    {
+      "id": "monthly_3d5f20b79c840118",
+      "lender": "Kotak Mahindra Bank",
+      "success": true,
+      "characters": 12116,
+      "url": "https://www.kotak.bank.in/en/personal-banking/loans/personal-loan/fees-and-charges.html"
+    },
+    {
+      "id": "monthly_d17543104649e64a",
+      "lender": "Kotak Mahindra Bank",
+      "success": true,
+      "characters": 6793,
+      "url": "https://www.kotak.bank.in/en/personal-banking/loans/personal-loan/required-documents.html"
+    },
+    {
+      "id": "monthly_4a51981c34bd7cbf",
+      "lender": "Kotak Mahindra Bank",
+      "success": true,
+      "characters": 17686,
+      "url": "https://www.kotak.bank.in/en/personal-banking/loans/personal-loan/faqs.html"
+    },
+    {
+      "id": "monthly_9707839c728ffb4a",
+      "lender": "Nainital Bank",
+      "success": true,
+      "characters": 1755,
+      "url": "https://www.nainitalbank.bank.in/en/naini-sahyog"
+    },
+    {
+      "id": "monthly_eb9e20d581833cd9",
+      "lender": "Punjab & Sind Bank",
+      "success": true,
+      "characters": 8200,
+      "url": "https://www.punjabandsind.bank.in/content/psbpersonal-loan"
+    },
+    {
+      "id": "monthly_85f2fea29a896efb",
+      "lender": "Punjab National Bank",
+      "success": true,
+      "characters": 2121,
+      "url": "https://pnb.bank.in/NTBPL.html"
+    },
+    {
+      "id": "monthly_74d449fde3f51465",
+      "lender": "RBL Bank",
+      "success": true,
+      "characters": 15648,
+      "url": "https://www.rbl.bank.in/personal-banking/loans/personal-loan"
+    },
+    {
+      "id": "monthly_e6537b1c460b9cd7",
+      "lender": "South Indian Bank",
+      "success": true,
+      "characters": 503,
+      "url": "https://online.southindianbank.bank.in/OneScore/docs/"
+    },
+    {
+      "id": "monthly_cf56088c7e86a888",
+      "lender": "State Bank of India",
+      "success": true,
+      "characters": 8555,
+      "url": "https://sbi.co.in/web/personal-banking/loans/personal-loans/sbi-personal-loan"
+    },
+    {
+      "id": "monthly_8816e4482b7c4f7f",
+      "lender": "Tamilnad Mercantile Bank",
+      "success": true,
+      "characters": 15039,
+      "url": "https://www.tmb.bank.in/personal/loans/tmb-personal_loan"
+    },
+    {
+      "id": "monthly_48a79173b3305036",
+      "lender": "UCO Bank",
+      "success": true,
+      "characters": 37489,
+      "url": "https://www.uco.bank.in/en/web/guest/personal-loans-advances"
+    },
+    {
+      "id": "monthly_3d7fd23910e9a6e6",
+      "lender": "Union Bank of India",
+      "success": true,
+      "characters": 3242,
+      "url": "https://www.unionbankofindia.bank.in/en/details/union-personal-scheme-for-salaried-individual-other-than-government-employees"
+    },
+    {
+      "id": "monthly_f081b2134492569c",
+      "lender": "Axis Bank",
+      "success": true,
+      "characters": 25630,
+      "url": "https://www.axis.bank.in/loans/car-loan"
+    },
+    {
+      "id": "monthly_304557eea8300795",
+      "lender": "Bank of Baroda",
+      "success": false,
+      "error": "HTTPSConnectionPool(host='bankofbaroda.bank.in', port=443): Max retries exceeded with url: /loans/vehicle-loan/baroda-car-loan (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001E7A6D26F90>, 'Connection to bankofbaroda.bank.in timed out. (connect timeout=30)'))",
+      "previous_record_preserved": true,
+      "url": "https://bankofbaroda.bank.in/loans/vehicle-loan/baroda-car-loan"
+    },
+    {
+      "id": "monthly_7d7f0ae12de986d5",
+      "lender": "Canara Bank",
+      "success": true,
+      "characters": 10164,
+      "url": "https://www.canarabank.bank.in/canara-vehicle"
+    },
+    {
+      "id": "monthly_26ffb46ec91399e8",
+      "lender": "ICICI Bank",
+      "success": true,
+      "characters": 9614,
+      "url": "https://www.icici.bank.in/personal-banking/loans/car-loan/faqs"
+    },
+    {
+      "id": "monthly_d2d4ea2d9641761c",
+      "lender": "Indian Bank",
+      "success": true,
+      "characters": 7454,
+      "url": "https://indianbank.bank.in/en/ib-vehicle-loan"
+    },
+    {
+      "id": "monthly_855da3ebeb01d9f8",
+      "lender": "State Bank of India",
+      "success": true,
+      "characters": 10594,
+      "url": "https://sbi.bank.in/web/personal-banking/loans/auto-loans/sbi-new-car-loan-scheme"
+    },
+    {
+      "id": "monthly_c978714a33adc2c5",
+      "lender": "Union Bank of India",
+      "success": true,
+      "characters": 4036,
+      "url": "https://www.unionbankofindia.bank.in/en/details/union-vehicle"
+    },
+    {
+      "id": "monthly_482402375a97c7c1",
+      "lender": "Bank of India",
+      "success": false,
+      "error": "403 Client Error: Forbidden for url: https://bankofindia.bank.in/personal-loan/star-personal-loan",
+      "previous_record_preserved": true,
+      "url": "https://bankofindia.bank.in/personal-loan/star-personal-loan"
+    },
+    {
+      "id": "monthly_3d2b46db0c316e12",
+      "lender": "YES Bank",
+      "success": false,
+      "error": "No usable public product text",
+      "previous_record_preserved": true,
+      "url": "https://www.yes.bank.in/sites/yesbank/personal-banking/loans/personal-loan"
+    },
+    {
+      "id": "monthly_17d39263b076460b",
+      "lender": "ICICI Bank",
+      "success": true,
+      "characters": 8873,
+      "url": "https://www.icici.bank.in/personal-banking/loans/gold-loan/faqs"
+    },
+    {
+      "id": "monthly_2fd06bdc2892e2ac",
+      "lender": "ICICI Bank",
+      "success": true,
+      "characters": 7764,
+      "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/documentation"
+    },
+    {
+      "id": "monthly_ddb8ad590e9aeb55",
+      "lender": "Axis Bank",
+      "success": true,
+      "characters": 8690,
+      "url": "https://www.axis.bank.in/loans/personal-loan/eligibility-documentations"
+    },
+    {
+      "id": "monthly_685ecc150b9934cf",
+      "lender": "Kotak Mahindra Bank",
+      "success": true,
+      "characters": 6826,
+      "url": "https://www.kotak.bank.in/en/get-help/personal-loan-docs.html"
+    },
+    {
+      "id": "monthly_cf245922590323f3",
+      "lender": "Canara Bank",
+      "success": true,
+      "characters": 615,
+      "url": "https://csis.canarabank.bank.in/retail/Documents/PL%20Documents%20Required.pdf"
+    },
+    {
+      "id": "monthly_da0e32eceaa1bf2f",
+      "lender": "ICICI Bank",
+      "success": true,
+      "characters": 10027,
+      "url": "https://www.icici.bank.in/personal-banking/loans/home-loan/documents-required"
+    },
+    {
+      "id": "monthly_7f1b1629b45bd0ae",
+      "lender": "Union Bank of India",
+      "success": true,
+      "characters": 2785,
+      "url": "https://www.unionbankofindia.bank.in/en/details/home-loan-documents-required"
+    },
+    {
+      "id": "monthly_cc2a0489e4998aa0",
+      "lender": "Union Bank of India",
+      "success": true,
+      "characters": 3172,
+      "url": "https://www.unionbankofindia.bank.in/en/details/vehicle-loan-documents-required"
+    },
+    {
+      "id": "monthly_5916430a7b1f16cb",
+      "lender": "ICICI Bank",
+      "success": true,
+      "characters": 3693,
+      "url": "https://www.icici.bank.in/personal-banking/loans/car-loan/documentation"
+    },
+    {
+      "id": "monthly_509426e3011c7d02",
+      "lender": "Punjab National Bank",
+      "success": true,
+      "characters": 12666,
+      "url": "https://pnb.bank.in/checklist.html"
+    },
+    {
+      "id": "monthly_5581e9c6cd39e9f2",
+      "lender": "Indian Overseas Bank",
+      "success": true,
+      "characters": 7191,
+      "url": "https://www.iob.bank.in/en/Personal-Loans"
+    },
+    {
+      "id": "monthly_3242b661044a6aa2",
+      "lender": "UCO Bank",
+      "success": true,
+      "characters": 947,
+      "url": "https://www.uco.bank.in/documents/d/guest/uco-cash-loan"
+    },
+    {
+      "id": "monthly_03511e428942756b",
+      "lender": "Union Bank of India",
+      "success": true,
+      "characters": 2319,
+      "url": "https://www.unionbankofindia.bank.in/en/details/education-loan-documents-required"
+    }
+  ],
+  "products": [
+    {
+      "id": "axis_bank_education",
+      "category": "education",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "bank_of_baroda_education",
+      "category": "education",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "canara_education",
+      "category": "education",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "hdfc_bank_education",
+      "category": "education",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "icici_education",
+      "category": "education",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "indian_education",
+      "category": "education",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "pnb_education",
+      "category": "education",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "sbi_student_education",
+      "category": "education",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "union_education",
+      "category": "education",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "canara_gold",
+      "category": "gold",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "hdfc_bank_gold",
+      "category": "gold",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "icici_gold",
+      "category": "gold",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "indian_gold_bullet",
+      "category": "gold",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "indian_gold_emi",
+      "category": "gold",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "pnb_gold_bullet",
+      "category": "gold",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "pnb_gold_emi",
+      "category": "gold",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "sbi_gold_emi",
+      "category": "gold",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "axis_bank_home",
+      "category": "home",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "bank_of_baroda_home",
+      "category": "home",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "canara_home",
+      "category": "home",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "hdfc_home",
+      "category": "home",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "icici_home",
+      "category": "home",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "indian_home",
+      "category": "home",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "pnb_home",
+      "category": "home",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "sbi_yono_home",
+      "category": "home",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "union_home",
+      "category": "home",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "axis_bank",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "bandhan_personal",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "bank_of_baroda",
+      "category": "personal",
+      "status": "REVIEW_REQUIRED",
+      "previous_record_preserved": true,
+      "reason": "A legacy product source is unavailable; prior record retained"
+    },
+    {
+      "id": "bank_of_maharashtra_personal",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "canara_ready_cash",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "canara_bank",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "central_bank_cent_personal",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "city_union_pqpl_personal",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "csb_personal",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "dhanlaxmi_dhanam_personal",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "federal_digital_personal",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "hdfc_bank",
+      "category": "personal",
+      "status": "REVIEW_REQUIRED",
+      "previous_record_preserved": true,
+      "reason": "Known value lost: /product/loan_amount/min"
+    },
+    {
+      "id": "icici_bank",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "idbi_personal",
+      "category": "personal",
+      "status": "REVIEW_REQUIRED",
+      "previous_record_preserved": true,
+      "reason": "Primary official source could not be retrieved"
+    },
+    {
+      "id": "idfc_firstmoney_personal",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "indian_bank_salary",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "indian_overseas_clean",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "indusind_personal",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "jk_personal_consumption",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "kvb_unsecured_personal",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "kotak_mahindra_bank",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "nainital_sahyog_personal",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "punjab_sind_personal",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "pnb_swaagat_personal",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "rbl_personal",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "south_indian_onescore_personal",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "state_bank_of_india",
+      "category": "personal",
+      "status": "REVIEW_REQUIRED",
+      "previous_record_preserved": true,
+      "reason": "Known value lost: /product/loan_amount/min"
+    },
+    {
+      "id": "tmb_personal",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "uco_cash_personal",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "union_personal_private",
+      "category": "personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "axis_bank_vehicle",
+      "category": "vehicle",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "bank_of_baroda_vehicle",
+      "category": "vehicle",
+      "status": "REVIEW_REQUIRED",
+      "previous_record_preserved": true,
+      "reason": "Primary official source could not be retrieved"
+    },
+    {
+      "id": "canara_vehicle_new_car",
+      "category": "vehicle",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "canara_vehicle_used_car",
+      "category": "vehicle",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "icici_car_vehicle",
+      "category": "vehicle",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "indian_vehicle_new_car",
+      "category": "vehicle",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "indian_vehicle_two_wheeler",
+      "category": "vehicle",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "indian_vehicle_used_car",
+      "category": "vehicle",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "sbi_new_car_vehicle",
+      "category": "vehicle",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "union_vehicle_new_car",
+      "category": "vehicle",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "union_vehicle_two_wheeler",
+      "category": "vehicle",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "union_vehicle_used_car",
+      "category": "vehicle",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    }
+  ],
+  "documents": [
+    {
+      "id": "docs_sbi_personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_hdfc_personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "canara_home",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "indian_home",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "canara_education",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "indian_education",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "canara_vehicle",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "indian_vehicle",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "hdfc_bank_gold",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "axis_bank_home",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "bank_of_baroda_home",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "bank_of_baroda_education",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "axis_bank_education",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "hdfc_bank_education",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "axis_bank_vehicle",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "bank_of_baroda_vehicle",
+      "status": "REVIEW_REQUIRED",
+      "previous_record_preserved": true,
+      "reason": "Document source unavailable this run"
+    },
+    {
+      "id": "docs_icici_gold",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_sbi_gold",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_icici_personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_axis_personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_bob_personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_kotak_personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_canara_personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_saved_bandhan_personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_saved_bank_of_maharashtra_personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_saved_canara_ready_cash",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_saved_city_union_pqpl_personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_saved_federal_digital_personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_saved_idbi_personal",
+      "status": "REVIEW_REQUIRED",
+      "previous_record_preserved": true,
+      "reason": "Document source unavailable this run"
+    },
+    {
+      "id": "docs_saved_idfc_firstmoney_personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_saved_indian_bank_salary",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_saved_indusind_personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_saved_rbl_personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_saved_union_personal_private",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_saved_icici_education",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_saved_sbi_student_education",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_saved_sbi_new_car_vehicle",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_saved_hdfc_home",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_saved_indian_gold_bullet",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_icici_home",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_union_home",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_union_vehicle",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_icici_vehicle",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_pnb_home",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_pnb_education",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_saved_kvb_unsecured_personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_iob_personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_uco_personal",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_union_education",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    },
+    {
+      "id": "docs_pnb_gold",
+      "status": "UPDATED",
+      "previous_record_preserved": false
+    }
+  ],
+  "finished_at_utc": "2026-11-17T06:44:06.475749+00:00",
+  "next_due_utc": "2026-12-17T06:38:34.632587+00:00"
+}

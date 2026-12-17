@@ -1,0 +1,56 @@
+{
+  "schema_version": "category-v1",
+  "id": "pnb_home",
+  "category": "home",
+  "lender": "Punjab National Bank",
+  "product_name": "PNB Housing Loan for Public (purchase/construction)",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://www.pnb.bank.in/housingloanforpublic.html",
+      "final_url": "https://www.pnb.bank.in/housingloanforpublic.html",
+      "retrieved_at_utc": "2026-11-16T18:26:02.167173+00:00",
+      "source_file": "data/raw/multi_category/pnb_home_20261116T182602Z.html",
+      "sha256": "e7c5183bfc4b486c5d51cc4bc2e2f8c28a9f0b4bed1c7adc33e1f1bca97800cd",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 360
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 360.0,
+      "source_index": 0,
+      "evidence": "Loan for Others: Max. 30 years inclusive of moratorium period",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Purchase/construction scope only. Repairs/renovation have a separate 15-year maximum and are not included.",
+    "Property purpose, age, income, margin, security and any moratorium require lender assessment; 30 years includes moratorium."
+  ],
+  "documents": {}
+}

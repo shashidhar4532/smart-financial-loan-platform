@@ -1,0 +1,66 @@
+{
+  "schema_version": "category-v1",
+  "id": "icici_home",
+  "category": "home",
+  "lender": "ICICI Bank",
+  "product_name": "ICICI Bank Home Loan",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://www.icici.bank.in/personal-banking/loans/home-loan/eligibility-calculator",
+      "final_url": "https://www.icici.bank.in/personal-banking/loans/home-loan/eligibility-calculator",
+      "retrieved_at_utc": "2026-11-17T06:39:09.742748+00:00",
+      "source_file": "data/raw/multi_category/monthly_67c98f87554f3b79_20261117T063909Z.html",
+      "sha256": "bc7a67d813d36c09d331903047b4ce48f0e08cae189db361c728c46286ec95da",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 360
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 360.0,
+      "source_index": 0,
+      "evidence": "Up to 30 years (subject to eligibility conditions)",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "employment_type",
+      "operator": "confirmation",
+      "value": null,
+      "source_index": 0,
+      "evidence": "Salaried and self-employed individuals",
+      "label": "Employment-specific criteria",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Published age and income thresholds differ for salaried and self-employed applicants; full applicability requires lender confirmation.",
+    "The published credit score is ideal guidance, not a hard minimum. Property valuation, margin and security require assessment."
+  ],
+  "documents": {}
+}

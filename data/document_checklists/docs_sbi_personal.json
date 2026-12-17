@@ -1,0 +1,70 @@
+{
+  "id": "docs_sbi_personal",
+  "category": "personal",
+  "lender": "State Bank of India",
+  "product_ids": [
+    "state_bank_of_india"
+  ],
+  "scope": "salaried_personal",
+  "caveat": "sbi_kyc",
+  "caveat_evidence": "Existing to Bank (ETB) customers who are fully KYC compliant and where there is no change in address or other details. No need to submit fresh set of KYC documents.",
+  "items": [
+    {
+      "id": "pan",
+      "labels": {
+        "en": "PAN card",
+        "hi": "पैन कार्ड",
+        "kn": "ಪ್ಯಾನ್ ಕಾರ್ಡ್"
+      },
+      "condition": "all",
+      "evidence": "Permanent Account Number (PAN)"
+    },
+    {
+      "id": "salary6",
+      "labels": {
+        "en": "Last 6 months’ salary slips",
+        "hi": "पिछले 6 महीनों की वेतन पर्चियाँ",
+        "kn": "ಕಳೆದ 6 ತಿಂಗಳ ವೇತನ ಚೀಟಿಗಳು"
+      },
+      "condition": "salaried",
+      "evidence": "6 months’ Salary Slips"
+    },
+    {
+      "id": "employment",
+      "labels": {
+        "en": "Employer ID / service or employment evidence",
+        "hi": "नियोक्ता पहचान / सेवा या रोजगार प्रमाण",
+        "kn": "ಉದ್ಯೋಗದಾತರ ಗುರುತು / ಸೇವೆ ಅಥವಾ ಉದ್ಯೋಗದ ದಾಖಲೆ"
+      },
+      "condition": "salaried",
+      "evidence": "Documentary evidence for ascertaining the employment details viz. Identity Card issued by Employer/ Service Certificate/ Contract Letter/ Canteen ID"
+    },
+    {
+      "id": "itr_form16",
+      "labels": {
+        "en": "Latest ITR / Form 16, where applicable",
+        "hi": "नवीनतम आयकर रिटर्न / फॉर्म 16, जहाँ लागू हो",
+        "kn": "ಇತ್ತೀಚಿನ ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್ / ಫಾರ್ಮ್ 16, ಅನ್ವಯಿಸಿದರೆ"
+      },
+      "condition": "if_applicable",
+      "evidence": "Latest ITR/ Form 16, if applicable."
+    },
+    {
+      "id": "salary_bank6",
+      "labels": {
+        "en": "Salary-account statement for 6 months",
+        "hi": "6 महीनों का वेतन खाते का विवरण",
+        "kn": "6 ತಿಂಗಳ ವೇತನ ಖಾತೆಯ ವಿವರ"
+      },
+      "condition": "salaried",
+      "evidence": "6 months’ Salary Account Statement"
+    }
+  ],
+  "source": {
+    "url": "https://sbi.co.in/web/personal-banking/loans/personal-loans/sbi-personal-loan",
+    "retrieved_at_utc": "2026-11-17T06:41:49.330461+00:00",
+    "source_file": "data/raw/multi_category/monthly_cf56088c7e86a888_20261117T064149Z.html",
+    "sha256": "25d7b14dc002e9457bf98bb68d1db3bc73739a86b12ba86e98a56c1ac4f23660"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.223153+00:00"
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": "category-v1",
+  "id": "rbl_personal",
+  "category": "personal",
+  "lender": "RBL Bank",
+  "product_name": "RBL Bank Personal Loan",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": 30000,
+      "max": 700000
+    },
+    "tenure": {
+      "min_months": 12,
+      "max_months": 36
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "processing_fee": {
+      "percentage": null,
+      "minimum_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_amount",
+      "operator": "min",
+      "value": 30000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Loan amount from INR 30,000 to INR 7,00,000",
+      "source_index": 0
+    },
+    {
+      "field": "loan_amount",
+      "operator": "max",
+      "value": 700000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Loan amount from INR 30,000 to INR 7,00,000",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "min",
+      "value": 12,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "repayment tenure from 12 to 36 months",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 36,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "repayment tenure from 12 to 36 months",
+      "source_index": 0
+    },
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 25,
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "between 25 years to 55 years",
+      "source_index": 0
+    },
+    {
+      "field": "age",
+      "operator": "max",
+      "value": 55,
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "between 25 years to 55 years",
+      "source_index": 0
+    },
+    {
+      "field": "resident_indian",
+      "operator": "equals",
+      "value": true,
+      "label": "Resident Indian",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Only for indian resident customers",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.rbl.bank.in/personal-banking/loans/personal-loan",
+      "final_url": "https://www.rbl.bank.in/personal-banking/loans/personal-loan",
+      "retrieved_at_utc": "2026-11-16T17:32:40.459250+00:00",
+      "source_file": "data/raw/personal_expansion/rbl_personal_20261116T173240Z.html",
+      "sha256": "f15b7183c997784f64a4a3af3f7c9b1bb4a887a9c73a79422a5299c40b341943",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "Existing RBL savings/corporate-salary customers with a pre-qualified offer only; account ownership alone does not establish an offer.",
+    "The page mentions an 18% rate, but it is not labelled as a minimum or personalized offer. No minimum-rate cost ranking is derived from that statement.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

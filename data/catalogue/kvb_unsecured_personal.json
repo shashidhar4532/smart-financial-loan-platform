@@ -1,0 +1,76 @@
+{
+  "schema_version": "category-v1",
+  "id": "kvb_unsecured_personal",
+  "category": "personal",
+  "lender": "Karur Vysya Bank",
+  "product_name": "KVB Personal Loan (Unsecured)",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": 50000,
+      "max": 1000000
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 60
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "processing_fee": {
+      "percentage": 3.0,
+      "minimum_amount": null,
+      "maximum_amount": null,
+      "original_text": "Processing Charges 3.00% of the loan requested amount"
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_amount",
+      "operator": "min",
+      "value": 50000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Minimum Rs. 0.50 Lakhs",
+      "source_index": 0
+    },
+    {
+      "field": "loan_amount",
+      "operator": "max",
+      "value": 1000000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Maximum Rs. 10 Lakhs",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 60,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Repayment under EMI up to 60 months",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.kvb.bank.in/personal/loans/personal-loans/personal-loan-unsecured/",
+      "final_url": "https://www.kvb.bank.in/personal/loans/personal-loans/personal-loan-unsecured/",
+      "retrieved_at_utc": "2026-11-17T06:41:35.961978+00:00",
+      "source_file": "data/raw/multi_category/monthly_ba58ec558ae298e1_20261117T064135Z.html",
+      "sha256": "04a1ed95a8b6b277e4f59d2f12bd507b594e6e7f6d72de8030882561ee204f1d",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "This is the unsecured variant, not KVB corporate or secured personal loans. Salary proof, credit-life policy and post-instalment take-home requirements need confirmation.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

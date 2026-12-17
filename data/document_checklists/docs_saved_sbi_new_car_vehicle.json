@@ -1,0 +1,110 @@
+{
+  "id": "docs_saved_sbi_new_car_vehicle",
+  "category": "vehicle",
+  "lender": "State Bank of India",
+  "product_ids": [
+    "sbi_new_car_vehicle"
+  ],
+  "scope": "vehicle",
+  "caveat": "sbi_vehicle",
+  "caveat_evidence": "Form 16/ITR is waived for our Salary Package customers who are maintaining their salary account with the Bank for minimum 12 months. Statement of Bank Account (For six months) is waived for our Salary Package customers",
+  "items": [
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "new_kyc",
+      "evidence": "Proof of Identity: (Copy of Anyone)"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "new_kyc",
+      "evidence": "Proof of Residence/ Address: (Copy of Anyone)"
+    },
+    {
+      "id": "pan",
+      "labels": {
+        "en": "PAN card",
+        "hi": "पैन कार्ड",
+        "kn": "ಪ್ಯಾನ್ ಕಾರ್ಡ್"
+      },
+      "condition": "if_applicable",
+      "evidence": "Copy of PAN Card is mandatory, if not available in Bank’s record."
+    },
+    {
+      "id": "application",
+      "labels": {
+        "en": "Completed application and photographs",
+        "hi": "भरा हुआ आवेदन और फ़ोटो",
+        "kn": "ಪೂರ್ಣ ಅರ್ಜಿ ಮತ್ತು ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "completed application form: Salaried Statement of bank account for last 6 months. 2 passport size photographs"
+    },
+    {
+      "id": "bank6",
+      "labels": {
+        "en": "Last 6 months’ bank statements",
+        "hi": "पिछले 6 महीनों का बैंक विवरण",
+        "kn": "ಕಳೆದ 6 ತಿಂಗಳ ಬ್ಯಾಂಕ್ ವಿವರ"
+      },
+      "condition": "if_applicable",
+      "evidence": "Statement of bank account for last 6 months."
+    },
+    {
+      "id": "salary",
+      "labels": {
+        "en": "Latest salary slip / salary certificate",
+        "hi": "नवीनतम वेतन पर्ची / वेतन प्रमाणपत्र",
+        "kn": "ಇತ್ತೀಚಿನ ವೇತನ ಚೀಟಿ / ವೇತನ ಪ್ರಮಾಣಪತ್ರ"
+      },
+      "condition": "salaried",
+      "evidence": "Income Proof: Latest Salary Slip, Form 16"
+    },
+    {
+      "id": "itr_form16_2",
+      "labels": {
+        "en": "Two years’ ITR / Form 16, as applicable",
+        "hi": "2 वर्षों के ITR / फॉर्म 16, जहाँ लागू हों",
+        "kn": "2 ವರ್ಷಗಳ ITR / ಫಾರ್ಮ್ 16, ಅನ್ವಯಿಸಿದಂತೆ"
+      },
+      "condition": "salaried",
+      "evidence": "I.T. Returns or Form 16 for the last 2 years."
+    },
+    {
+      "id": "financials2",
+      "labels": {
+        "en": "Last 2 years’ financial statements / audited balance sheets",
+        "hi": "पिछले 2 वर्षों के वित्तीय विवरण / लेखापरीक्षित बैलेंस शीट",
+        "kn": "ಕಳೆದ 2 ವರ್ಷಗಳ ಹಣಕಾಸು ವಿವರಗಳು / ಲೆಕ್ಕಪರಿಶೋಧಿತ ಬ್ಯಾಲೆನ್ಸ್ ಶೀಟ್‌ಗಳು"
+      },
+      "condition": "self_employed",
+      "evidence": "Audited Balance sheet, P&L statement for 2 years"
+    },
+    {
+      "id": "business",
+      "labels": {
+        "en": "Business registration / business proof",
+        "hi": "व्यवसाय पंजीकरण / व्यवसाय प्रमाण",
+        "kn": "ವ್ಯಾಪಾರ ನೋಂದಣಿ / ವ್ಯಾಪಾರದ ದಾಖಲೆ"
+      },
+      "condition": "self_employed",
+      "evidence": "Shop & establishment act certificate / sales tax certificate / SSI registered certificate"
+    }
+  ],
+  "source": {
+    "url": "https://sbi.bank.in/web/personal-banking/loans/auto-loans/sbi-new-car-loan-scheme",
+    "retrieved_at_utc": "2026-11-17T06:42:49.220457+00:00",
+    "source_file": "data/raw/multi_category/monthly_855da3ebeb01d9f8_20261117T064249Z.html",
+    "sha256": "cad438a0d8e5542abd6fd4ea4ca0d6ba9191b59649751f677c7274312634aa50"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.415229+00:00"
+}

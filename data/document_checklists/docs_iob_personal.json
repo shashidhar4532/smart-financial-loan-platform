@@ -1,0 +1,50 @@
+{
+  "id": "docs_iob_personal",
+  "category": "personal",
+  "lender": "Indian Overseas Bank",
+  "product_ids": [
+    "indian_overseas_clean"
+  ],
+  "scope": "personal",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "loan_application",
+      "labels": {
+        "en": "Completed loan application form",
+        "hi": "भरा हुआ ऋण आवेदन पत्र",
+        "kn": "ಪೂರ್ಣಗೊಳಿಸಿದ ಸಾಲದ ಅರ್ಜಿ"
+      },
+      "condition": "all",
+      "evidence": "Documents Required Application Form"
+    },
+    {
+      "id": "salary",
+      "labels": {
+        "en": "Latest salary slip / salary certificate",
+        "hi": "नवीनतम वेतन पर्ची / वेतन प्रमाणपत्र",
+        "kn": "ಇತ್ತೀಚಿನ ವೇತನ ಚೀಟಿ / ವೇತನ ಪ್ರಮಾಣಪತ್ರ"
+      },
+      "condition": "salaried",
+      "evidence": "Salary certificate of applicant and guarantor with deduction particulars"
+    },
+    {
+      "id": "employer_undertaking",
+      "labels": {
+        "en": "Employer undertaking for instalment deductions / recovery, where requested",
+        "hi": "किस्त कटौती / वसूली के लिए नियोक्ता का वचनपत्र, जहाँ माँगा जाए",
+        "kn": "ಕಂತು ಕಡಿತ / ವಸೂಲಿಗಾಗಿ ಉದ್ಯೋಗದಾತರ ಮುಚ್ಚಳಿಕೆ, ಕೇಳಿದಾಗ"
+      },
+      "condition": "salaried",
+      "evidence": "Undertaking letter from employer to deduct monthly instalment and recover the dues from terminal benefit in case of necessity"
+    }
+  ],
+  "source": {
+    "url": "https://www.iob.bank.in/en/Personal-Loans",
+    "retrieved_at_utc": "2026-11-17T06:43:49.586313+00:00",
+    "source_file": "data/raw/multi_category/monthly_5581e9c6cd39e9f2_20261117T064349Z.html",
+    "sha256": "0f0d52ae14b82e5a89e91d197274586ab46daadb98978dc99755a6daf80e40ea"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.460747+00:00"
+}

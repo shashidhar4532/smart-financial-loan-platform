@@ -1,0 +1,90 @@
+{
+  "id": "docs_axis_personal",
+  "category": "personal",
+  "lender": "Axis Bank",
+  "product_ids": [
+    "axis_bank"
+  ],
+  "scope": "personal",
+  "caveat": "axis_variants",
+  "caveat_evidence": "For Salaried One can verify their details digitally with the help of a seamless process, without any upload of document and without any paperwork",
+  "items": [
+    {
+      "id": "kyc",
+      "labels": {
+        "en": "Applicant and co-applicant KYC documents, as applicable",
+        "hi": "आवेदक और सह-आवेदक के KYC दस्तावेज़, जहाँ लागू हों",
+        "kn": "ಅರ್ಜಿದಾರ ಮತ್ತು ಸಹ ಅರ್ಜಿದಾರರ KYC ದಾಖಲೆಗಳು, ಅನ್ವಯಿಸಿದಂತೆ"
+      },
+      "condition": "all",
+      "evidence": "KYC Document Any one of the following KYC documents(OVD)"
+    },
+    {
+      "id": "age",
+      "labels": {
+        "en": "One accepted age / date-of-birth proof",
+        "hi": "एक स्वीकार्य आयु / जन्मतिथि प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಯಸ್ಸು / ಜನ್ಮದಿನಾಂಕದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Date of Birth Proof Any one of the following"
+    },
+    {
+      "id": "signature",
+      "labels": {
+        "en": "One accepted signature proof",
+        "hi": "एक स्वीकार्य हस्ताक्षर प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಸಹಿಯ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Signature Proof Any one of the following"
+    },
+    {
+      "id": "salary2",
+      "labels": {
+        "en": "Latest 2 salary slips",
+        "hi": "नवीनतम 2 वेतन पर्चियाँ",
+        "kn": "ಇತ್ತೀಚಿನ 2 ವೇತನ ಚೀಟಿಗಳು"
+      },
+      "condition": "if_applicable",
+      "evidence": "Latest 2 months pay slip"
+    },
+    {
+      "id": "salary_bank2",
+      "labels": {
+        "en": "Latest 2 months’ bank statements showing salary credits",
+        "hi": "वेतन जमा दिखाने वाला नवीनतम 2 महीनों का बैंक विवरण",
+        "kn": "ವೇತನ ಜಮೆ ತೋರಿಸುವ ಇತ್ತೀಚಿನ 2 ತಿಂಗಳ ಬ್ಯಾಂಕ್ ವಿವರ"
+      },
+      "condition": "if_applicable",
+      "evidence": "Latest 2 months bank statement showing salary credits"
+    },
+    {
+      "id": "application",
+      "labels": {
+        "en": "Completed application and photographs",
+        "hi": "भरा हुआ आवेदन और फ़ोटो",
+        "kn": "ಪೂರ್ಣ ಅರ್ಜಿ ಮತ್ತು ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Completely filled and duly signed application form along with applicants’ latest passport size colour photo"
+    },
+    {
+      "id": "salary3",
+      "labels": {
+        "en": "Latest 3 salary slips",
+        "hi": "नवीनतम 3 वेतन पर्चियाँ",
+        "kn": "ಇತ್ತೀಚಿನ 3 ವೇತನ ಚೀಟಿಗಳು"
+      },
+      "condition": "if_applicable",
+      "evidence": "Income evidence: Salary slips from the previous 3 months"
+    }
+  ],
+  "source": {
+    "url": "https://www.axis.bank.in/loans/personal-loan/eligibility-documentations",
+    "retrieved_at_utc": "2026-11-17T06:43:09.802806+00:00",
+    "source_file": "data/raw/multi_category/monthly_ddb8ad590e9aeb55_20261117T064309Z.html",
+    "sha256": "cbbd7cd55e52b9165c2565725acf034417d8af0cbf157c3b07b64b354722fa95"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.303705+00:00"
+}

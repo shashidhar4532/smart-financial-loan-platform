@@ -1,0 +1,89 @@
+{
+  "schema_version": "category-v1",
+  "id": "bank_of_baroda_home",
+  "category": "home",
+  "lender": "Bank of Baroda",
+  "product_name": "Baroda Home Loan",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan",
+      "final_url": "https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan",
+      "retrieved_at_utc": "2026-11-17T06:39:08.199689+00:00",
+      "source_file": "data/raw/multi_category/monthly_b29b231a48424405_20261117T063908Z.html",
+      "sha256": "42580262a62751ec0cc49c3bec3ca5376164325e95a6a6d662c17702f0029f84",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "interest_rate": {
+      "starting_rate": 7.4,
+      "maximum_rate": 9.15,
+      "rate_type": "floating",
+      "quote_type": "published_range",
+      "personalized": false,
+      "status": "published",
+      "original_text": "Floating Rate: Product Conditions Repo Rate + Spread Effective Rate of Interest Baroda Home Loan to Non-Staff members Conditions For Salaried* Repo Rate + Spread BRLLR – 0.75% to BRLLR + 1.00% Effective Rate of Interest From 7.40% to 9.15%",
+      "source_index": 0,
+      "conditions": "Non-staff floating-rate table; credit score, amount and insurance-related premium affect the quote. Fixed-rate zero placeholders are not valid rates."
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 360,
+      "status": "partially_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 21.0,
+      "source_index": 0,
+      "evidence": "Minimum Age: Applicant:- 21 Years",
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 360.0,
+      "source_index": 0,
+      "evidence": "Loan Tenure: up to 30 years",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "age",
+      "operator": "confirmation",
+      "value": null,
+      "source_index": 0,
+      "evidence": "Maximum Age: 70 years",
+      "label": "Maximum age applicability",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Record is for the primary applicant; the co-applicant minimum is 18.",
+    "Maximum amount varies by city. Employment history, income deductions, property and maximum-age applicability require assessment.",
+    "Published fixed-rate cells contain 0.00% and fee percentages appear malformed; neither is interpreted as a free loan or a reliable fee. Construction moratorium and agricultural repayment variants require separate calculations."
+  ],
+  "documents": {}
+}

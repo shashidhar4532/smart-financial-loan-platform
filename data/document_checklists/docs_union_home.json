@@ -1,0 +1,100 @@
+{
+  "id": "docs_union_home",
+  "category": "home",
+  "lender": "Union Bank of India",
+  "product_ids": [
+    "union_home"
+  ],
+  "scope": "home",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "home_application",
+      "labels": {
+        "en": "Completed home-loan application forms",
+        "hi": "भरे हुए गृह ऋण आवेदन पत्र",
+        "kn": "ಪೂರ್ಣಗೊಳಿಸಿದ ಗೃಹ ಸಾಲ ಅರ್ಜಿಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Duly filled in the application form & credit information"
+    },
+    {
+      "id": "kyc",
+      "labels": {
+        "en": "Applicant and co-applicant KYC documents, as applicable",
+        "hi": "आवेदक और सह-आवेदक के KYC दस्तावेज़, जहाँ लागू हों",
+        "kn": "ಅರ್ಜಿದಾರ ಮತ್ತು ಸಹ ಅರ್ಜಿದಾರರ KYC ದಾಖಲೆಗಳು, ಅನ್ವಯಿಸಿದಂತೆ"
+      },
+      "condition": "all",
+      "evidence": "KYC documents of applicant and co-applicant/guarantor(if any)"
+    },
+    {
+      "id": "photos",
+      "labels": {
+        "en": "Passport-size photographs",
+        "hi": "पासपोर्ट आकार के फ़ोटो",
+        "kn": "ಪಾಸ್‌ಪೋರ್ಟ್ ಗಾತ್ರದ ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Latest passport size two photographs"
+    },
+    {
+      "id": "salary3",
+      "labels": {
+        "en": "Latest 3 salary slips",
+        "hi": "नवीनतम 3 वेतन पर्चियाँ",
+        "kn": "ಇತ್ತೀಚಿನ 3 ವೇತನ ಚೀಟಿಗಳು"
+      },
+      "condition": "salaried",
+      "evidence": "latest 3 salary slips"
+    },
+    {
+      "id": "itr_form16_2",
+      "labels": {
+        "en": "Two years’ ITR / Form 16, as applicable",
+        "hi": "2 वर्षों के ITR / फॉर्म 16, जहाँ लागू हों",
+        "kn": "2 ವರ್ಷಗಳ ITR / ಫಾರ್ಮ್ 16, ಅನ್ವಯಿಸಿದಂತೆ"
+      },
+      "condition": "salaried",
+      "evidence": "last 2 years ITR/Form 16"
+    },
+    {
+      "id": "itr3",
+      "labels": {
+        "en": "Three years’ income-tax returns",
+        "hi": "3 वर्षों के आयकर रिटर्न",
+        "kn": "3 ವರ್ಷಗಳ ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್‌ಗಳು"
+      },
+      "condition": "self_employed",
+      "evidence": "last 3 years ITR"
+    },
+    {
+      "id": "bank6",
+      "labels": {
+        "en": "Last 6 months’ bank statements",
+        "hi": "पिछले 6 महीनों का बैंक विवरण",
+        "kn": "ಕಳೆದ 6 ತಿಂಗಳ ಬ್ಯಾಂಕ್ ವಿವರ"
+      },
+      "condition": "all",
+      "evidence": "Bank statement of last 6 months."
+    },
+    {
+      "id": "property",
+      "labels": {
+        "en": "Property-related documents",
+        "hi": "संपत्ति संबंधी दस्तावेज़",
+        "kn": "ಆಸ್ತಿಗೆ ಸಂಬಂಧಿಸಿದ ದಾಖಲೆಗಳು"
+      },
+      "condition": "property_purpose",
+      "evidence": "Property documents (based on the proposed property i.e. Flat/House/Plot)"
+    }
+  ],
+  "source": {
+    "url": "https://www.unionbankofindia.bank.in/en/details/home-loan-documents-required",
+    "retrieved_at_utc": "2026-11-17T06:43:32.290955+00:00",
+    "source_file": "data/raw/multi_category/monthly_7f1b1629b45bd0ae_20261117T064332Z.html",
+    "sha256": "270e274018495ec3793e3f83d2d598f00617428f3575e6fe19133d9db33b0404"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.432749+00:00"
+}

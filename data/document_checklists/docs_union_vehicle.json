@@ -1,0 +1,111 @@
+{
+  "id": "docs_union_vehicle",
+  "category": "vehicle",
+  "lender": "Union Bank of India",
+  "product_ids": [
+    "union_vehicle_new_car",
+    "union_vehicle_used_car"
+  ],
+  "scope": "vehicle",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "loan_application",
+      "labels": {
+        "en": "Completed loan application form",
+        "hi": "भरा हुआ ऋण आवेदन पत्र",
+        "kn": "ಪೂರ್ಣಗೊಳಿಸಿದ ಸಾಲದ ಅರ್ಜಿ"
+      },
+      "condition": "all",
+      "evidence": "A duly filled application form and credit information"
+    },
+    {
+      "id": "photos",
+      "labels": {
+        "en": "Passport-size photographs",
+        "hi": "पासपोर्ट आकार के फ़ोटो",
+        "kn": "ಪಾಸ್‌ಪೋರ್ಟ್ ಗಾತ್ರದ ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "two latest passport size photographs"
+    },
+    {
+      "id": "kyc",
+      "labels": {
+        "en": "Applicant and co-applicant KYC documents, as applicable",
+        "hi": "आवेदक और सह-आवेदक के KYC दस्तावेज़, जहाँ लागू हों",
+        "kn": "ಅರ್ಜಿದಾರ ಮತ್ತು ಸಹ ಅರ್ಜಿದಾರರ KYC ದಾಖಲೆಗಳು, ಅನ್ವಯಿಸಿದಂತೆ"
+      },
+      "condition": "all",
+      "evidence": "KYC documents of the applicant"
+    },
+    {
+      "id": "vehicle_quote",
+      "labels": {
+        "en": "Quotation from an authorised vehicle dealer",
+        "hi": "अधिकृत वाहन डीलर का कोटेशन",
+        "kn": "ಅಧಿಕೃತ ವಾಹನ ಮಾರಾಟಗಾರರ ಕೊಟೇಶನ್"
+      },
+      "condition": "all",
+      "evidence": "Performa invoice from an authorized vehicle dealer"
+    },
+    {
+      "id": "booking",
+      "labels": {
+        "en": "Vehicle advance / booking-payment receipt",
+        "hi": "वाहन अग्रिम / बुकिंग भुगतान की रसीद",
+        "kn": "ವಾಹನ ಮುಂಗಡ / ಬುಕ್ಕಿಂಗ್ ಪಾವತಿ ರಸೀದಿ"
+      },
+      "condition": "all",
+      "evidence": "Receipt of advance/booking amount payment"
+    },
+    {
+      "id": "salary3",
+      "labels": {
+        "en": "Latest 3 salary slips",
+        "hi": "नवीनतम 3 वेतन पर्चियाँ",
+        "kn": "ಇತ್ತೀಚಿನ 3 ವೇತನ ಚೀಟಿಗಳು"
+      },
+      "condition": "salaried",
+      "evidence": "the latest three salary slips"
+    },
+    {
+      "id": "itr_form16_2",
+      "labels": {
+        "en": "Two years’ ITR / Form 16, as applicable",
+        "hi": "2 वर्षों के ITR / फॉर्म 16, जहाँ लागू हों",
+        "kn": "2 ವರ್ಷಗಳ ITR / ಫಾರ್ಮ್ 16, ಅನ್ವಯಿಸಿದಂತೆ"
+      },
+      "condition": "salaried",
+      "evidence": "last two year's ITR/Form 16"
+    },
+    {
+      "id": "itr2",
+      "labels": {
+        "en": "Last 2 years’ income-tax returns",
+        "hi": "पिछले 2 वर्षों के आयकर रिटर्न",
+        "kn": "ಕಳೆದ 2 ವರ್ಷಗಳ ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್‌ಗಳು"
+      },
+      "condition": "self_employed",
+      "evidence": "For non-salaried individuals, income proof such as the last two year's ITR"
+    },
+    {
+      "id": "bank6",
+      "labels": {
+        "en": "Last 6 months’ bank statements",
+        "hi": "पिछले 6 महीनों का बैंक विवरण",
+        "kn": "ಕಳೆದ 6 ತಿಂಗಳ ಬ್ಯಾಂಕ್ ವಿವರ"
+      },
+      "condition": "all",
+      "evidence": "Bank statement for the last six months"
+    }
+  ],
+  "source": {
+    "url": "https://www.unionbankofindia.bank.in/en/details/vehicle-loan-documents-required",
+    "retrieved_at_utc": "2026-11-17T06:43:47.475419+00:00",
+    "source_file": "data/raw/multi_category/monthly_cc2a0489e4998aa0_20261117T064347Z.html",
+    "sha256": "c609537aa2897c374780f43adab1ddd4b752f5ff5bc662553e293c9efdd56d55"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.437752+00:00"
+}

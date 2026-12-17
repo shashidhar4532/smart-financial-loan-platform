@@ -1,0 +1,100 @@
+{
+  "id": "docs_saved_bank_of_maharashtra_personal",
+  "category": "personal",
+  "lender": "Bank of Maharashtra",
+  "product_ids": [
+    "bank_of_maharashtra_personal"
+  ],
+  "scope": "personal",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of Identification : (any one)"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of Residence : (any one)"
+    },
+    {
+      "id": "salary3",
+      "labels": {
+        "en": "Latest 3 salary slips",
+        "hi": "नवीनतम 3 वेतन पर्चियाँ",
+        "kn": "ಇತ್ತೀಚಿನ 3 ವೇತನ ಚೀಟಿಗಳು"
+      },
+      "condition": "salaried",
+      "evidence": "latest salary slips for the past 3 months"
+    },
+    {
+      "id": "itr_form16_2",
+      "labels": {
+        "en": "Two years’ ITR / Form 16, as applicable",
+        "hi": "2 वर्षों के ITR / फॉर्म 16, जहाँ लागू हों",
+        "kn": "2 ವರ್ಷಗಳ ITR / ಫಾರ್ಮ್ 16, ಅನ್ವಯಿಸಿದಂತೆ"
+      },
+      "condition": "salaried",
+      "evidence": "Copies of IT returns of last 2 years duly acknowledged by IT Dept/IT assessment orders or Form 16 for last 2 years"
+    },
+    {
+      "id": "bank",
+      "labels": {
+        "en": "Bank statements",
+        "hi": "बैंक विवरण",
+        "kn": "ಬ್ಯಾಂಕ್ ವಿವರಗಳು"
+      },
+      "condition": "salaried",
+      "evidence": "Bank Account (Salaried Account) statement for the last 6 months (in case of other Bank)"
+    },
+    {
+      "id": "itr",
+      "labels": {
+        "en": "Income-tax returns, as requested for the applicant",
+        "hi": "आवेदक के लिए माँगे गए आयकर रिटर्न",
+        "kn": "ಅರ್ಜಿದಾರರಿಗೆ ಕೇಳಿರುವ ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್‌ಗಳು"
+      },
+      "condition": "self_employed",
+      "evidence": "Latest 3 years of IT returns (2 years in case of Professionals)"
+    },
+    {
+      "id": "business",
+      "labels": {
+        "en": "Business registration / business proof",
+        "hi": "व्यवसाय पंजीकरण / व्यवसाय प्रमाण",
+        "kn": "ವ್ಯಾಪಾರ ನೋಂದಣಿ / ವ್ಯಾಪಾರದ ದಾಖಲೆ"
+      },
+      "condition": "self_employed",
+      "evidence": "Shop Establishment Act Tax Registration Copy Company Registration License"
+    },
+    {
+      "id": "bank12",
+      "labels": {
+        "en": "Last 12 months’ bank statements",
+        "hi": "पिछले 12 महीनों का बैंक विवरण",
+        "kn": "ಕಳೆದ 12 ತಿಂಗಳ ಬ್ಯಾಂಕ್ ವಿವರಗಳು"
+      },
+      "condition": "self_employed",
+      "evidence": "Bank statement for past one year"
+    }
+  ],
+  "source": {
+    "url": "https://bankofmaharashtra.bank.in/personal-banking/loans/personal-loan",
+    "retrieved_at_utc": "2026-11-17T06:40:31.080370+00:00",
+    "source_file": "data/raw/multi_category/monthly_80c9c81747816139_20261117T064031Z.html",
+    "sha256": "ccf141818a18160e2ad207741403825a8846697f8380da1639b32809954f0411"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.341230+00:00"
+}

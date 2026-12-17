@@ -1,0 +1,78 @@
+{
+  "schema_version": "category-v1",
+  "id": "union_home",
+  "category": "home",
+  "lender": "Union Bank of India",
+  "product_name": "Union Home",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://www.unionbankofindia.bank.in/en/details/union-home",
+      "final_url": "https://www.unionbankofindia.bank.in/en/details/union-home",
+      "retrieved_at_utc": "2026-11-17T06:39:13.426408+00:00",
+      "source_file": "data/raw/multi_category/monthly_045f4c5cb7230e1a_20261117T063913Z.html",
+      "sha256": "cd54bacee8360664cf90ba78522d56286d76dc404e7cc72ff96cae3c8f8b77cf",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    },
+    {
+      "url": "https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf",
+      "final_url": "https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf",
+      "retrieved_at_utc": "2026-11-17T06:38:55.172615+00:00",
+      "source_file": "data/raw/multi_category/monthly_f93017b0c3bae064_20261117T063855Z.pdf",
+      "sha256": "379b05874753f5f8507e59566c57b54438dc9cc9b417170b51bd157915e32187",
+      "fetch_method": "public_pdf",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "interest_rate": {
+      "starting_rate": 7.4,
+      "maximum_rate": 9.6,
+      "rate_type": "floating",
+      "quote_type": "published_range",
+      "personalized": false,
+      "status": "published",
+      "original_text": "1.1. UNION HOME / AWAS/ REPAIR & RENOVATIO N Loan Amount LTV CIC Score ROI for Government / PSU Employees Irrespective of Loan amount As per quantum wise LTV Norms 750 & above EBLR – 0.85% = 7.40% Loan amount LTV CIC Score Applicable ROI category wise Salaried / Professional Non-Salaried Male Female* Male Female* Irrespective of Loan amount As per quantum wise LTV Norms 825 & above EBLR – 0.85% = 7. 40% 800 to 824 EBLR - 0.80% = 7.45% 750 to 799 EBLR - 0.65% = 7.60% EBLR - 0.60% = 7.65% -1 & 1 to 5 EBLR - 0.60% = 7.65% EBLR - 0.50% = 7.75% 700 to 749 EBLR-0.25% = 8.00% EBLR-0.30% = 7.95% EBLR-0.15% = 8.10% EBLR-0.20% = 8.05% 680 to 699 EBLR = 8.25% EBLR-0.05% = 8.20% EBLR+0. 10% = 8.35% EBLR+0.05% = 8.30% 650 to 6 79 EBLR + 0.85% = 9.10% 600 to 649 EBLR + 1.35% = 9.60%",
+      "source_index": 1,
+      "conditions": "Floating general-home table. Rates vary by credit score, employment and ownership. CRE, Smart Save and fixed-rate variants excluded."
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "screening_available": false
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "confirmation",
+      "value": null,
+      "source_index": 0,
+      "evidence": "Other important factors include your age, co-applicants' income, margin offered by you",
+      "label": "Borrower eligibility",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Official page confirms the product, but numeric age, amount and tenure boundaries were not established from its accessible text. Screening is limited to unresolved lender conditions.",
+    "Income, repayment capacity, occupation, credit history, property title and margin require assessment. No calculator range is treated as an offer."
+  ],
+  "documents": {}
+}

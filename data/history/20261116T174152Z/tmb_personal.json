@@ -1,0 +1,84 @@
+{
+  "schema_version": "category-v1",
+  "id": "tmb_personal",
+  "category": "personal",
+  "lender": "Tamilnad Mercantile Bank",
+  "product_name": "TMB Personal Loan",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 60
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "processing_fee": {
+      "percentage": null,
+      "minimum_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 21,
+      "label": "Age",
+      "employment_types": [
+        "corporate",
+        "government",
+        "salaried"
+      ],
+      "exhaustive": false,
+      "evidence": "Between 21 and 54 years",
+      "source_index": 0
+    },
+    {
+      "field": "age",
+      "operator": "confirmation",
+      "value": null,
+      "label": "Age",
+      "employment_types": [
+        "corporate",
+        "government",
+        "salaried"
+      ],
+      "exhaustive": false,
+      "evidence": "age should be below 54 years",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 60,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Maximum Repayment Tenure Up to 60 EMIs",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.tmb.bank.in/personal/loans/tmb-personal_loan",
+      "final_url": "https://www.tmb.bank.in/personal/loans/tmb-personal_loan",
+      "retrieved_at_utc": "2026-11-16T17:32:42.583327+00:00",
+      "source_file": "data/raw/personal_expansion/tmb_personal_20261116T173242Z.html",
+      "sha256": "2004afef55be21a916a7f9778fa314873aaccface08e4a35537d0b3a27236143",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "The page gives both \"between 21 and 54\" and \"below 54\"; the exact upper-age boundary is not silently chosen.",
+    "Salary-based income and employer rules apply. Loans above INR 5 lakh require property collateral; that threshold is not misrepresented as the overall maximum loan amount.",
+    "The page includes several benchmark and product-rate tables; no unrelated benchmark rate is treated as a personal-loan starting rate.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

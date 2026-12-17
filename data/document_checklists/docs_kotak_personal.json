@@ -1,0 +1,80 @@
+{
+  "id": "docs_kotak_personal",
+  "category": "personal",
+  "lender": "Kotak Mahindra Bank",
+  "product_ids": [
+    "kotak_mahindra_bank"
+  ],
+  "scope": "personal",
+  "caveat": "preapproved",
+  "caveat_evidence": "This does not require any collateral/ documents.",
+  "items": [
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Identity proof like PAN Card"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Address proof like utility bills"
+    },
+    {
+      "id": "age",
+      "labels": {
+        "en": "One accepted age / date-of-birth proof",
+        "hi": "एक स्वीकार्य आयु / जन्मतिथि प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಯಸ್ಸು / ಜನ್ಮದಿನಾಂಕದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Age proof like voter’s ID card"
+    },
+    {
+      "id": "bank3",
+      "labels": {
+        "en": "Last 3 months’ bank statements",
+        "hi": "पिछले 3 महीनों का बैंक विवरण",
+        "kn": "ಕಳೆದ 3 ತಿಂಗಳ ಬ್ಯಾಂಕ್ ವಿವರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Bank statement and salary slips of the last 3 months"
+    },
+    {
+      "id": "salary3",
+      "labels": {
+        "en": "Latest 3 salary slips",
+        "hi": "नवीनतम 3 वेतन पर्चियाँ",
+        "kn": "ಇತ್ತೀಚಿನ 3 ವೇತನ ಚೀಟಿಗಳು"
+      },
+      "condition": "salaried",
+      "evidence": "Bank statement and salary slips of the last 3 months"
+    },
+    {
+      "id": "photos",
+      "labels": {
+        "en": "Passport-size photographs",
+        "hi": "पासपोर्ट आकार के फ़ोटो",
+        "kn": "ಪಾಸ್‌ಪೋರ್ಟ್ ಗಾತ್ರದ ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "2-3 Passport size photographs"
+    }
+  ],
+  "source": {
+    "url": "https://www.kotak.bank.in/en/get-help/personal-loan-docs.html",
+    "retrieved_at_utc": "2026-11-17T06:43:10.390618+00:00",
+    "source_file": "data/raw/multi_category/monthly_685ecc150b9934cf_20261117T064310Z.html",
+    "sha256": "5247666e267c455c778cf57c9ab6e66fcd346021ec69010a23b01b631543ac4a"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.316714+00:00"
+}

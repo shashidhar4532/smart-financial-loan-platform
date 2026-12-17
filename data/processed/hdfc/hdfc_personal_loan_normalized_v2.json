@@ -1,0 +1,149 @@
+{
+  "lender": "HDFC Bank",
+  "category": "Personal Loan",
+  "product_name": "HDFC Bank Personal Loan",
+  "product": {
+    "loan_amount": {
+      "min": 25000,
+      "max": 5000000,
+      "currency": "INR",
+      "original_text": "₹25,000 to ₹50 lakh",
+      "source_page": "main_product"
+    },
+    "interest_rate": {
+      "starting_rate": 9.99,
+      "maximum_rate": 24.0,
+      "rate_type": "published_range",
+      "original_text": "Interest Rate Salaried: 9.99% - 24.00%",
+      "source_page": "rates_and_fees"
+    },
+    "tenure": {
+      "min_months": 3,
+      "max_months": 72,
+      "original_text": [
+        "03 Months to 72 Months",
+        "12-60 months"
+      ],
+      "source_page": "salaried",
+      "published_ranges": [
+        {
+          "min_months": 3,
+          "max_months": 72,
+          "original_text": "03 Months to 72 Months",
+          "source_page": "salaried"
+        },
+        {
+          "min_months": 12,
+          "max_months": 60,
+          "original_text": "12-60 months",
+          "source_page": "salaried"
+        }
+      ],
+      "status": "conflicting_source_values"
+    },
+    "processing_fee": {
+      "original_text": "Processing Fee/Loan Processing Charges Up to ₹ 6,500",
+      "percentage": null,
+      "fixed_amount": null,
+      "minimum_amount": null,
+      "maximum_amount": 6500,
+      "source_page": "rates_and_fees"
+    }
+  },
+  "eligibility": {
+    "age": {
+      "min": 21,
+      "max": 60,
+      "original_text": "Age: 21 to 60 years",
+      "source_page": "eligibility"
+    },
+    "income": {
+      "general_minimum": 25000,
+      "employment_specific": {},
+      "original_text": [
+        "Minimum monthly net income of ₹25,000"
+      ],
+      "source_page": "eligibility"
+    },
+    "experience": {
+      "total_months_minimum": 24,
+      "current_employer_months_minimum": 12,
+      "employment_specific": {},
+      "original_text": [
+        "Minimum of 2 years of total work experience",
+        "at least 1 year in the current organisation"
+      ],
+      "source_page": "eligibility"
+    },
+    "credit_score": {
+      "minimum": null,
+      "ideal": 720,
+      "type": "ideal",
+      "original_text": "above 720 is ideal",
+      "source_page": "eligibility"
+    },
+    "employment": {
+      "salaried": true,
+      "self_employed": false,
+      "allowed_employment_text": [
+        "Employees of private limited companies",
+        "Employees of public sector undertakings"
+      ],
+      "source_pages": [
+        "eligibility",
+        "main_product",
+        "salaried"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "page": "main_product",
+      "url": "https://www.hdfc.bank.in/personal-loan",
+      "status_code": 200,
+      "success": true,
+      "retrieved_at_utc": "2026-09-17T11:10:05.782489+00:00",
+      "title": "Apply for Instant Personal Loan up to ₹50 Lakh starting at 9.99%* | HDFC Bank"
+    },
+    {
+      "page": "eligibility",
+      "url": "https://www.hdfc.bank.in/personal-loan/eligibility-criteria",
+      "status_code": 200,
+      "success": true,
+      "retrieved_at_utc": "2026-09-17T11:10:06.583033+00:00",
+      "title": "Check Eligibility Criteria for Personal Loans | HDFC Bank"
+    },
+    {
+      "page": "rates_and_fees",
+      "url": "https://www.hdfc.bank.in/personal-loan/interest-rates-and-charges",
+      "status_code": 200,
+      "success": true,
+      "retrieved_at_utc": "2026-09-17T11:10:07.653172+00:00",
+      "title": "Personal Loan Interest Rates, Fees & Charges in India (September 2026)| HDFC Bank"
+    },
+    {
+      "page": "documentation",
+      "url": "https://www.hdfc.bank.in/personal-loan/documentation",
+      "status_code": 200,
+      "success": true,
+      "retrieved_at_utc": "2026-09-17T11:10:08.557366+00:00",
+      "title": "Know the Documents Required for Personal Loan | HDFC Bank"
+    },
+    {
+      "page": "salaried",
+      "url": "https://www.hdfc.bank.in/personal-loan/loan-for-salaried",
+      "status_code": 200,
+      "success": true,
+      "retrieved_at_utc": "2026-09-17T11:10:09.465842+00:00",
+      "title": "Loan for Salaried Employees - Apply Loan for Salaried Person | HDFC Bank"
+    }
+  ],
+  "normalized_at_utc": "2026-09-17T17:23:39.103718+00:00",
+  "scraped_json_file": "data\\processed\\hdfc_personal_loan_v2.json",
+  "validation": {
+    "valid": false,
+    "warnings": [
+      "Multiple published tenure ranges were found on HDFC pages."
+    ]
+  }
+}

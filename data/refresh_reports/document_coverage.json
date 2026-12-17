@@ -1,0 +1,1595 @@
+{
+  "generated_at_utc": "2026-11-17T06:25:31.405235+00:00",
+  "total_products": 68,
+  "products_with_published_excerpts": 56,
+  "products": [
+    {
+      "id": "axis_bank",
+      "lender": "Axis Bank",
+      "product_name": "Axis Bank Personal Loan",
+      "checklist_ids": [
+        "docs_axis_personal"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.axisbank.com/retail/loans/personal-loan",
+          "retrieved_at_utc": "2026-09-17T17:06:09.063037+00:00",
+          "page": "main",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/axis_personal_loan_v1.json"
+        },
+        {
+          "url": "https://www.axisbank.com/retail/loans/personal-loan/types-of-personal-loans",
+          "retrieved_at_utc": "2026-09-17T17:06:11.994605+00:00",
+          "page": "types",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/axis_personal_loan_v1.json"
+        },
+        {
+          "url": "https://www.axisbank.com/retail/loans/personal-loan/personal-loan-lsp",
+          "retrieved_at_utc": "2026-09-17T17:06:13.975213+00:00",
+          "page": "lsp",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/axis_personal_loan_v1.json"
+        },
+        {
+          "url": "https://www.axisbank.com/docs/default-source/downloadforms-productguide/pl-login-document-checklist.pdf",
+          "retrieved_at_utc": "2026-09-17T17:06:16.162286+00:00",
+          "page": "documents_pdf",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/axis_personal_loan_v1.json"
+        },
+        {
+          "url": "https://www.axisbank.com/docs/default-source/default-document-library/personal-loans-tc.pdf",
+          "retrieved_at_utc": "2026-09-17T17:06:17.685295+00:00",
+          "page": "terms_pdf",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/axis_personal_loan_v1.json"
+        }
+      ]
+    },
+    {
+      "id": "bandhan_personal",
+      "lender": "Bandhan Bank",
+      "product_name": "Bandhan Bank Personal Loan",
+      "checklist_ids": [
+        "docs_saved_bandhan_personal"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.bandhan.bank.in/bandhan-personal-loan",
+          "final_url": "https://www.bandhan.bank.in/bandhan-personal-loan",
+          "retrieved_at_utc": "2026-11-16T17:32:41.080554+00:00",
+          "source_file": "data/raw/personal_expansion/bandhan_personal_20261116T173241Z.html",
+          "sha256": "7f64605f2be9a43e558459bba7f5c7d0f4bfbed28516a22a05b55b8d651e6fa1",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "bank_of_baroda",
+      "lender": "Bank of Baroda",
+      "product_name": "Bank of Baroda Personal Loan",
+      "checklist_ids": [
+        "docs_bob_personal"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://bankofbaroda.bank.in/loans/personal-loan/baroda-personal-loan",
+          "retrieved_at_utc": "2026-09-17T17:14:26.342495+00:00",
+          "page": "main",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/bankofbaroda_personal_loan_v1.json"
+        },
+        {
+          "url": "https://bankofbaroda.bank.in/loans/personal-loan",
+          "retrieved_at_utc": "2026-09-17T17:14:28.773270+00:00",
+          "page": "personal_loan_overview",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/bankofbaroda_personal_loan_v1.json"
+        },
+        {
+          "url": "https://bankofbaroda.bank.in/loans/digital-loans/retail/baroda-digital-personal-loan",
+          "retrieved_at_utc": "2026-09-17T17:14:30.453762+00:00",
+          "page": "digital_personal_loan",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/bankofbaroda_personal_loan_v1.json"
+        },
+        {
+          "url": "https://bankofbaroda.bank.in/interest-rate-and-service-charges/retail-loans-interest-rates",
+          "retrieved_at_utc": "2026-09-17T17:14:32.379038+00:00",
+          "page": "interest_rates",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/bankofbaroda_personal_loan_v1.json"
+        },
+        {
+          "url": "https://bankofbaroda.bank.in/interest-rate-and-service-charges/service-charges",
+          "retrieved_at_utc": "2026-09-17T17:14:35.460851+00:00",
+          "page": "service_charges",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/bankofbaroda_personal_loan_v1.json"
+        }
+      ]
+    },
+    {
+      "id": "bank_of_maharashtra_personal",
+      "lender": "Bank of Maharashtra",
+      "product_name": "Maha Bank Personal Loan",
+      "checklist_ids": [
+        "docs_saved_bank_of_maharashtra_personal"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://bankofmaharashtra.bank.in/personal-banking/loans/personal-loan",
+          "final_url": "https://bankofmaharashtra.bank.in/personal-banking/loans/personal-loan",
+          "retrieved_at_utc": "2026-11-16T17:32:56.469353+00:00",
+          "source_file": "data/raw/personal_expansion/bank_of_maharashtra_personal_20261116T173256Z.html",
+          "sha256": "dbae5fa79a655e535ee546c2183b4e3a2a03aba74027357b0561893b31559965",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "canara_ready_cash",
+      "lender": "Canara Bank",
+      "product_name": "Canara Ready Cash",
+      "checklist_ids": [
+        "docs_saved_canara_ready_cash"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.canarabank.bank.in/pages/canara-ready-cash",
+          "final_url": "https://www.canarabank.bank.in/pages/canara-ready-cash",
+          "retrieved_at_utc": "2026-11-16T17:32:36.517103+00:00",
+          "source_file": "data/raw/personal_expansion/canara_ready_cash_20261116T173236Z.html",
+          "sha256": "400c33671bc6a1438a8d632f31d0ebf8c819b591372ce2c03024aad6dcec1e3b",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "canara_bank",
+      "lender": "Canara Bank",
+      "product_name": "PERSONAL LOANS",
+      "checklist_ids": [
+        "docs_canara_personal"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://canarabank.com/personal-loans",
+          "retrieved_at_utc": "2026-09-17T17:31:45.314008+00:00",
+          "page": "main",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/canara_personal_loan_v1.json"
+        }
+      ]
+    },
+    {
+      "id": "city_union_pqpl_personal",
+      "lender": "City Union Bank",
+      "product_name": "CUB Pre-Qualified Unsecured Personal Loan",
+      "checklist_ids": [
+        "docs_saved_city_union_pqpl_personal"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.cityunionbank.bank.in/pre-qualified-unsecured-personal-loan",
+          "final_url": "https://www.cityunionbank.bank.in/pre-qualified-unsecured-personal-loan",
+          "retrieved_at_utc": "2026-11-16T17:32:44.949055+00:00",
+          "source_file": "data/raw/personal_expansion/city_union_pqpl_personal_20261116T173244Z.html",
+          "sha256": "3db9aa5f1c2fb5841e4025aaf56721ef4a8f3907c47aee670b01cb350a61f3b0",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "federal_digital_personal",
+      "lender": "Federal Bank",
+      "product_name": "Federal Bank Digital Personal Loan",
+      "checklist_ids": [
+        "docs_saved_federal_digital_personal"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.federal.bank.in/digital-personal-loans",
+          "final_url": "https://validate.perfdrive.com/?ssa=4ffc2f9f-7090-4498-876f-3c09f8f77198&ssb=73914366860&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fdigital-personal-loans&ssi=b1207d2f-e42i-49fb-b9b4-18fe7313048d&ssk=botmanager_support@radware.com&ssm=52136341685165532108508498422348&ssn=c8246e7749b5f5a99a6fdc1c89dd37c0fb49c31ae4d2-47d4-4e30-a89575&sso=1d6ccef7-1d539be2996863f131ae415e14f5713718bb8684f625f621&ssp=77054029101794863032179480556683910&ssq=22860695035628588685450356646774745814659&ssr=MTA2LjIwMi4xMDMuMjI0&sst=SmartLoanAcademicProject/1.0%20(public%20product%20data;%20manual%20refresh)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjMzFhZTRkMi00N2Q0LTRlMzAtYWVmNy0xZDUzOWJlMjk5NjgxLTE3OTQ4NTAzNTY2NDMwLTAwMWRhZjg0ZTk3ZDljNzlmMDAxMCIsInV6bXgiOiI3ZmMwMDAwZmMxYzRmMy1iYTc1LTQ4MTUtYTYwYi02MGRiZDJkMzFkYTkxLTE3OTQ4NTAzNTY2NDMwLTAwZWFhMGZmYjczNGY5OTBlODYxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0=",
+          "retrieved_at_utc": "2026-11-16T17:25:17+00:00",
+          "source_file": "data/raw/personal_expansion/federal_digital_personal_20261116T172517Z.html",
+          "sha256": "4fef8f62ded335241976a35e6ce63fecee7533dd3d5eee423de5966b36bfb199",
+          "restored_from_prior_fetched_snapshot": true,
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "hdfc_bank",
+      "lender": "HDFC Bank",
+      "product_name": "HDFC Bank Personal Loan",
+      "checklist_ids": [
+        "docs_hdfc_personal"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "page": "main_product",
+          "url": "https://www.hdfc.bank.in/personal-loan",
+          "status_code": 200,
+          "success": true,
+          "retrieved_at_utc": "2026-09-17T11:10:05.782489+00:00",
+          "title": "Apply for Instant Personal Loan up to ₹50 Lakh starting at 9.99%* | HDFC Bank"
+        },
+        {
+          "page": "eligibility",
+          "url": "https://www.hdfc.bank.in/personal-loan/eligibility-criteria",
+          "status_code": 200,
+          "success": true,
+          "retrieved_at_utc": "2026-09-17T11:10:06.583033+00:00",
+          "title": "Check Eligibility Criteria for Personal Loans | HDFC Bank"
+        },
+        {
+          "page": "rates_and_fees",
+          "url": "https://www.hdfc.bank.in/personal-loan/interest-rates-and-charges",
+          "status_code": 200,
+          "success": true,
+          "retrieved_at_utc": "2026-09-17T11:10:07.653172+00:00",
+          "title": "Personal Loan Interest Rates, Fees & Charges in India (September 2026)| HDFC Bank"
+        },
+        {
+          "page": "documentation",
+          "url": "https://www.hdfc.bank.in/personal-loan/documentation",
+          "status_code": 200,
+          "success": true,
+          "retrieved_at_utc": "2026-09-17T11:10:08.557366+00:00",
+          "title": "Know the Documents Required for Personal Loan | HDFC Bank"
+        },
+        {
+          "page": "salaried",
+          "url": "https://www.hdfc.bank.in/personal-loan/loan-for-salaried",
+          "status_code": 200,
+          "success": true,
+          "retrieved_at_utc": "2026-09-17T11:10:09.465842+00:00",
+          "title": "Loan for Salaried Employees - Apply Loan for Salaried Person | HDFC Bank"
+        }
+      ]
+    },
+    {
+      "id": "icici_bank",
+      "lender": "ICICI Bank",
+      "product_name": "ICICI Bank Personal Loan",
+      "checklist_ids": [
+        "docs_icici_personal"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan",
+          "retrieved_at_utc": "2026-09-17T17:00:43.995626+00:00",
+          "page": "main",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/icici_personal_loan_v1.json"
+        },
+        {
+          "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/eligibility",
+          "retrieved_at_utc": "2026-09-17T17:00:46.843662+00:00",
+          "page": "eligibility",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/icici_personal_loan_v1.json"
+        },
+        {
+          "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-interest-rates",
+          "retrieved_at_utc": "2026-09-17T17:00:49.164982+00:00",
+          "page": "interest_charges",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/icici_personal_loan_v1.json"
+        },
+        {
+          "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/eligibility/eligibility-faqs",
+          "retrieved_at_utc": "2026-09-17T17:00:51.504348+00:00",
+          "page": "eligibility_faqs",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/icici_personal_loan_v1.json"
+        },
+        {
+          "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loans-faqs",
+          "retrieved_at_utc": "2026-09-17T17:00:53.798621+00:00",
+          "page": "faqs",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/icici_personal_loan_v1.json"
+        }
+      ]
+    },
+    {
+      "id": "idbi_personal",
+      "lender": "IDBI Bank",
+      "product_name": "IDBI Personal Loan (existing-customer FAQ scheme)",
+      "checklist_ids": [
+        "docs_saved_idbi_personal"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.idbi.bank.in/faq-personal-loan.aspx",
+          "final_url": null,
+          "retrieved_at_utc": "2026-11-16T17:39:13.917196+00:00",
+          "source_file": "data/raw/personal_expansion/idbi_personal_20261116T173913Z.html",
+          "sha256": "7a1235f93970e54f828c359571e6620f7aa0ad085901dd828af8bc2ac98e5e73",
+          "fetch_method": "public_page_rendered_with_normal_browser_TLS_validation",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "idfc_firstmoney_personal",
+      "lender": "IDFC FIRST Bank",
+      "product_name": "FIRSTmoney Personal Loan",
+      "checklist_ids": [
+        "docs_saved_idfc_firstmoney_personal"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan",
+          "final_url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan",
+          "retrieved_at_utc": "2026-11-16T17:32:40.360211+00:00",
+          "source_file": "data/raw/personal_expansion/idfc_firstmoney_personal_20261116T173240Z.html",
+          "sha256": "7b1c17da87041495e8e5bd11375fa956051b4daf7304b4257d43eb427c176609",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "indian_bank_salary",
+      "lender": "Indian Bank",
+      "product_name": "Salary Loan - IB Clean Loan to Salaried Class",
+      "checklist_ids": [
+        "docs_saved_indian_bank_salary"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://indianbank.bank.in/en/salary-loan-ib-clean-loan-to-salaried-class",
+          "final_url": "https://indianbank.bank.in/en/salary-loan-ib-clean-loan-to-salaried-class",
+          "retrieved_at_utc": "2026-11-16T17:32:35.358552+00:00",
+          "source_file": "data/raw/personal_expansion/indian_bank_salary_20261116T173235Z.html",
+          "sha256": "ba314ffad4450ad78249ede5481101d9095cfadb915ca4f9e2a15e889fb939a0",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "indian_overseas_clean",
+      "lender": "Indian Overseas Bank",
+      "product_name": "IOB Personal Loan (salaried FAQ scheme)",
+      "checklist_ids": [
+        "docs_iob_personal"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.iob.bank.in/en/FAQs-on-Personal-Loan",
+          "final_url": "https://www.iob.bank.in/en/FAQs-on-Personal-Loan",
+          "retrieved_at_utc": "2026-11-16T17:32:35.358552+00:00",
+          "source_file": "data/raw/personal_expansion/indian_overseas_clean_20261116T173235Z.html",
+          "sha256": "f234ee97b4d646c1191520bdf58a9919c953eedae3080ee1b48794a2df40994c",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "indusind_personal",
+      "lender": "IndusInd Bank",
+      "product_name": "IndusInd Bank Personal Loan",
+      "checklist_ids": [
+        "docs_saved_indusind_personal"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.indusind.bank.in/in/en/personal/loans/personal-loan.html",
+          "final_url": "https://www.indusind.bank.in/in/en/personal/loans/personal-loan.html",
+          "retrieved_at_utc": "2026-11-16T17:32:39.664073+00:00",
+          "source_file": "data/raw/personal_expansion/indusind_personal_20261116T173239Z.html",
+          "sha256": "02780c16b402b3ecc3dc77b471de3494c3add880ec5688ee40b32740f9947ac6",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "kvb_unsecured_personal",
+      "lender": "Karur Vysya Bank",
+      "product_name": "KVB Personal Loan (Unsecured)",
+      "checklist_ids": [
+        "docs_saved_kvb_unsecured_personal"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.kvb.bank.in/personal/loans/personal-loans/personal-loan-unsecured/",
+          "final_url": "https://www.kvb.bank.in/personal/loans/personal-loans/personal-loan-unsecured/",
+          "retrieved_at_utc": "2026-11-16T17:32:42.062501+00:00",
+          "source_file": "data/raw/personal_expansion/kvb_unsecured_personal_20261116T173242Z.html",
+          "sha256": "dec2fa06ccce32d7b5e5cfdfd5c086163c5096c1a2f29400eb7c14fd69683163",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "kotak_mahindra_bank",
+      "lender": "Kotak Mahindra Bank",
+      "product_name": "Kotak Mahindra Bank Personal Loan",
+      "checklist_ids": [
+        "docs_kotak_personal"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.kotak.bank.in/en/personal-banking/loans/personal-loan.html",
+          "retrieved_at_utc": "2026-09-17T17:10:16.769435+00:00",
+          "page": "main",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/kotak_personal_loan_v1.json"
+        },
+        {
+          "url": "https://www.kotak.bank.in/en/personal-banking/loans/personal-loan/eligibility.html",
+          "retrieved_at_utc": "2026-09-17T17:10:18.550601+00:00",
+          "page": "eligibility",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/kotak_personal_loan_v1.json"
+        },
+        {
+          "url": "https://www.kotak.bank.in/en/personal-banking/loans/personal-loan/interest-rates.html",
+          "retrieved_at_utc": "2026-09-17T17:10:19.967581+00:00",
+          "page": "interest_rates",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/kotak_personal_loan_v1.json"
+        },
+        {
+          "url": "https://www.kotak.bank.in/en/personal-banking/loans/personal-loan/fees-and-charges.html",
+          "retrieved_at_utc": "2026-09-17T17:10:21.369408+00:00",
+          "page": "fees_charges",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/kotak_personal_loan_v1.json"
+        },
+        {
+          "url": "https://www.kotak.bank.in/en/personal-banking/loans/personal-loan/required-documents.html",
+          "retrieved_at_utc": "2026-09-17T17:10:22.800850+00:00",
+          "page": "documents",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/kotak_personal_loan_v1.json"
+        },
+        {
+          "url": "https://www.kotak.bank.in/en/personal-banking/loans/personal-loan/faqs.html",
+          "retrieved_at_utc": "2026-09-17T17:10:24.260493+00:00",
+          "page": "faqs",
+          "verification_status": "historical_scraped_source",
+          "source_file": "data/processed/other_banks/kotak_personal_loan_v1.json"
+        }
+      ]
+    },
+    {
+      "id": "rbl_personal",
+      "lender": "RBL Bank",
+      "product_name": "RBL Bank Pre-Qualified Personal Loan",
+      "checklist_ids": [
+        "docs_saved_rbl_personal"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.rbl.bank.in/personal-banking/loans/personal-loan",
+          "final_url": "https://www.rbl.bank.in/personal-banking/loans/personal-loan",
+          "retrieved_at_utc": "2026-11-16T17:32:40.459250+00:00",
+          "source_file": "data/raw/personal_expansion/rbl_personal_20261116T173240Z.html",
+          "sha256": "f15b7183c997784f64a4a3af3f7c9b1bb4a887a9c73a79422a5299c40b341943",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "state_bank_of_india",
+      "lender": "State Bank of India",
+      "product_name": "SBI Personal Loan",
+      "checklist_ids": [
+        "docs_sbi_personal"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://sbi.co.in/web/personal-banking/loans/personal-loans/sbi-personal-loan",
+          "retrieved_at": "2026-09-17T23:20:19.971250",
+          "source_type": "web_scraped",
+          "verification_status": "raw_source"
+        }
+      ]
+    },
+    {
+      "id": "uco_cash_personal",
+      "lender": "UCO Bank",
+      "product_name": "UCO Cash Personal Loan",
+      "checklist_ids": [
+        "docs_uco_personal"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.uco.bank.in/en/web/guest/personal-loans-advances",
+          "final_url": "https://www.uco.bank.in/en/web/guest/personal-loans-advances",
+          "retrieved_at_utc": "2026-11-16T17:32:36.038582+00:00",
+          "source_file": "data/raw/personal_expansion/uco_cash_personal_20261116T173236Z.html",
+          "sha256": "c22526e2ec56d6539431c95cbcab604c0e6ab29f655b04b16a97ad49eec9b710",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "union_personal_private",
+      "lender": "Union Bank of India",
+      "product_name": "Union Personal - Salaried Individuals other than Government Employees",
+      "checklist_ids": [
+        "docs_saved_union_personal_private"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.unionbankofindia.bank.in/en/details/union-personal-scheme-for-salaried-individual-other-than-government-employees",
+          "final_url": "https://www.unionbankofindia.bank.in/en/details/union-personal-scheme-for-salaried-individual-other-than-government-employees",
+          "retrieved_at_utc": "2026-11-16T17:32:44.356653+00:00",
+          "source_file": "data/raw/personal_expansion/union_personal_private_20261116T173244Z.html",
+          "sha256": "946b3a8cf0adb233ef01888f129c5fedf977456bb7620909ea2e81bc1991cac8",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "csb_personal",
+      "lender": "CSB Bank",
+      "product_name": "CSB Personal Loan",
+      "checklist_ids": [],
+      "document_status": "NOT_VERIFIED",
+      "sources": [
+        {
+          "url": "https://csb.bank.in/personal-loans",
+          "final_url": "https://csb.bank.in/personal-loans",
+          "retrieved_at_utc": "2026-11-16T17:32:41.159695+00:00",
+          "source_file": "data/raw/personal_expansion/csb_personal_20261116T173241Z.html",
+          "sha256": "a0cd8da7194576dbbe263a22a3a85b0399c9607e6f32b13328f9847593c09fe4",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "central_bank_cent_personal",
+      "lender": "Central Bank of India",
+      "product_name": "Cent Personal Loan",
+      "checklist_ids": [],
+      "document_status": "NOT_VERIFIED",
+      "sources": [
+        {
+          "url": "https://centralbank.bank.in/en/node/420",
+          "final_url": "https://centralbank.bank.in/en/node/420",
+          "retrieved_at_utc": "2026-11-16T17:32:34.935521+00:00",
+          "source_file": "data/raw/personal_expansion/central_bank_cent_personal_20261116T173234Z.html",
+          "sha256": "6f72a85c86be63f3d1cf5474a20eb4ede98fb3cb906a996530aa24a7ca55174b",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "dhanlaxmi_dhanam_personal",
+      "lender": "Dhanlaxmi Bank",
+      "product_name": "Dhanam Personal Loan",
+      "checklist_ids": [],
+      "document_status": "NOT_VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.dhan.bank.in/pdf/Pricing-of-Loan-products-effective-from-01-Jul-2026.pdf",
+          "final_url": "https://www.dhan.bank.in/pdf/Pricing-of-Loan-products-effective-from-01-Jul-2026.pdf",
+          "retrieved_at_utc": "2026-11-16T17:32:45.801079+00:00",
+          "source_file": "data/raw/personal_expansion/dhanlaxmi_dhanam_personal_20261116T173245Z.pdf",
+          "sha256": "1536f4639dc9631a7b04d50edabdb3009214161ddce8bd330611401b2a816fc4",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "jk_personal_consumption",
+      "lender": "Jammu & Kashmir Bank",
+      "product_name": "J&K Bank Personal Consumption Loan (Employees)",
+      "checklist_ids": [],
+      "document_status": "NOT_VERIFIED",
+      "sources": [
+        {
+          "url": "https://jkb.bank.in/jk-bank-personal-consumption-loan-scheme-employees",
+          "final_url": "https://jkb.bank.in/jk-bank-personal-consumption-loan-scheme-employees",
+          "retrieved_at_utc": "2026-11-16T17:40:08.056759+00:00",
+          "source_file": "data/raw/personal_expansion/jk_personal_consumption_20261116T174008Z.html",
+          "sha256": "afefa8cea0752bfb03ca7d97b278aa96d45e0a0ba28659d49f3841298baa965d",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "nainital_sahyog_personal",
+      "lender": "Nainital Bank",
+      "product_name": "Naini Sahyog Personal Term Loan",
+      "checklist_ids": [],
+      "document_status": "NOT_VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.nainitalbank.bank.in/en/naini-sahyog",
+          "final_url": "https://www.nainitalbank.bank.in/en/naini-sahyog",
+          "retrieved_at_utc": "2026-11-16T17:32:42.238222+00:00",
+          "source_file": "data/raw/personal_expansion/nainital_sahyog_personal_20261116T173242Z.html",
+          "sha256": "f21095ad94ff8f963902d0f8ff6d0c4b0ab383302c58c3feddffcf310e0ad8d2",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "punjab_sind_personal",
+      "lender": "Punjab & Sind Bank",
+      "product_name": "PSB Personal Loan",
+      "checklist_ids": [],
+      "document_status": "NOT_VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.punjabandsind.bank.in/content/psbpersonal-loan",
+          "final_url": "https://www.punjabandsind.bank.in/content/psbpersonal-loan",
+          "retrieved_at_utc": "2026-11-16T17:32:38.336935+00:00",
+          "source_file": "data/raw/personal_expansion/punjab_sind_personal_20261116T173238Z.html",
+          "sha256": "35b7a65dbd92b8d2636250c8fe685e09461dcd1f8c541b2554be264c5d44aa16",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "pnb_swaagat_personal",
+      "lender": "Punjab National Bank",
+      "product_name": "PNB Swaagat - New to Bank Personal Loan",
+      "checklist_ids": [],
+      "document_status": "NOT_VERIFIED",
+      "sources": [
+        {
+          "url": "https://pnb.bank.in/NTBPL.html",
+          "final_url": "https://pnb.bank.in/NTBPL.html",
+          "retrieved_at_utc": "2026-11-16T17:32:36.032580+00:00",
+          "source_file": "data/raw/personal_expansion/pnb_swaagat_personal_20261116T173235Z.html",
+          "sha256": "f8cb0f4f218c7048a644844013f5ce9bf820f3589a2856c54e32cf3f7b6fb090",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "south_indian_onescore_personal",
+      "lender": "South Indian Bank",
+      "product_name": "SIB-OneScore Personal Loan",
+      "checklist_ids": [],
+      "document_status": "NOT_VERIFIED",
+      "sources": [
+        {
+          "url": "https://online.southindianbank.bank.in/OneScore/docs/",
+          "final_url": "https://online.southindianbank.bank.in/OneScore/docs/",
+          "retrieved_at_utc": "2026-11-16T17:32:41.486783+00:00",
+          "source_file": "data/raw/personal_expansion/south_indian_onescore_personal_20261116T173241Z.html",
+          "sha256": "4a5d620756f986c83cf9134c4644a32ccdcb13b602490f809cb7e094c11f9790",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "tmb_personal",
+      "lender": "Tamilnad Mercantile Bank",
+      "product_name": "TMB Personal Loan",
+      "checklist_ids": [],
+      "document_status": "NOT_VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.tmb.bank.in/personal/loans/tmb-personal_loan",
+          "final_url": "https://www.tmb.bank.in/personal/loans/tmb-personal_loan",
+          "retrieved_at_utc": "2026-11-16T17:32:42.583327+00:00",
+          "source_file": "data/raw/personal_expansion/tmb_personal_20261116T173242Z.html",
+          "sha256": "2004afef55be21a916a7f9778fa314873aaccface08e4a35537d0b3a27236143",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "axis_bank_home",
+      "lender": "Axis Bank",
+      "product_name": "Axis Bank Home Loan",
+      "checklist_ids": [
+        "axis_bank_home"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.axis.bank.in/loans/home-loan",
+          "final_url": "https://www.axis.bank.in/loans/home-loan",
+          "retrieved_at_utc": "2026-11-16T18:25:05.383866+00:00",
+          "source_file": "data/raw/multi_category/axis_bank_home_20261116T182505Z.html",
+          "sha256": "4bc98ae1242317ec1c6d51d82b94755a55b9b6fa0110b6dabf52024ee243974c",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "bank_of_baroda_home",
+      "lender": "Bank of Baroda",
+      "product_name": "Baroda Home Loan",
+      "checklist_ids": [
+        "bank_of_baroda_home"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan",
+          "final_url": "https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan",
+          "retrieved_at_utc": "2026-11-16T18:25:05.385870+00:00",
+          "source_file": "data/raw/multi_category/bank_of_baroda_home_20261116T182505Z.html",
+          "sha256": "b85e9c73581d7b1d334419cedda25930a63072205652ac66c9fa448beab401c7",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "canara_home",
+      "lender": "Canara Bank",
+      "product_name": "Canara Housing Loan",
+      "checklist_ids": [
+        "canara_home"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.canarabank.bank.in/pages/housing-loan",
+          "final_url": "https://www.canarabank.bank.in/pages/housing-loan",
+          "retrieved_at_utc": "2026-11-16T18:34:03.192722+00:00",
+          "source_file": "data/raw/multi_category/canara_home_20261116T183403Z.html",
+          "sha256": "eac956e467be6fc2ea68235a792936ac5bbf442863bfca05f9ab047bc347aea6",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "hdfc_home",
+      "lender": "HDFC Bank",
+      "product_name": "HDFC Bank Home Loan (resident offering)",
+      "checklist_ids": [
+        "docs_saved_hdfc_home"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://homeloans.hdfc.bank.in/ps/home-loans-in-india",
+          "final_url": "https://homeloans.hdfc.bank.in/ps/home-loans-in-india",
+          "retrieved_at_utc": "2026-11-16T18:25:06.814798+00:00",
+          "source_file": "data/raw/multi_category/hdfc_home_20261116T182506Z.html",
+          "sha256": "4dbb27eded1784b1d8626ea6ba4761e109a218b956b040bb6b616681167389e4",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "icici_home",
+      "lender": "ICICI Bank",
+      "product_name": "ICICI Bank Home Loan",
+      "checklist_ids": [
+        "docs_icici_home"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.icici.bank.in/personal-banking/loans/home-loan/eligibility-calculator",
+          "final_url": "https://www.icici.bank.in/personal-banking/loans/home-loan/eligibility-calculator",
+          "retrieved_at_utc": "2026-11-16T17:05:08.560115+00:00",
+          "verification_status": "published_facts_checked",
+          "source_file": "data/raw/categories/icici_home_20261116T170508.html",
+          "sha256": "bc7a67d813d36c09d331903047b4ce48f0e08cae189db361c728c46286ec95da"
+        }
+      ]
+    },
+    {
+      "id": "indian_home",
+      "lender": "Indian Bank",
+      "product_name": "IB General Home Loan (purchase/construction)",
+      "checklist_ids": [
+        "indian_home"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://indianbank.bank.in/en/ib-home-loan",
+          "final_url": "https://indianbank.bank.in/en/ib-home-loan",
+          "retrieved_at_utc": "2026-11-16T18:34:03.593207+00:00",
+          "source_file": "data/raw/multi_category/indian_home_20261116T183403Z.html",
+          "sha256": "8e51e862d40d89a152face7b3a39e41656b1875d582c6641daee7d182584eb49",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        },
+        {
+          "url": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products",
+          "final_url": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products",
+          "retrieved_at_utc": "2026-11-16T18:42:46.592513+00:00",
+          "source_file": "data/raw/multi_category/indian_rates_20261116T184246Z.html",
+          "sha256": "1d419cfa8c92f89f7ceeabf38bd75bc7be9373881aea5f2310568d483b227fa7",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        },
+        {
+          "url": "https://indianbank.bank.in/en/processing-fee-on-personal-segment-loan-products",
+          "final_url": "https://indianbank.bank.in/en/processing-fee-on-personal-segment-loan-products",
+          "retrieved_at_utc": "2026-11-16T18:42:47.534189+00:00",
+          "source_file": "data/raw/multi_category/indian_fees_20261116T184247Z.html",
+          "sha256": "6409eb293b0b5fb11153cdd18e697206ee6efea9cff79424222fdb58578c3335",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "pnb_home",
+      "lender": "Punjab National Bank",
+      "product_name": "PNB Housing Loan for Public (purchase/construction)",
+      "checklist_ids": [
+        "docs_pnb_home"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.pnb.bank.in/housingloanforpublic.html",
+          "final_url": "https://www.pnb.bank.in/housingloanforpublic.html",
+          "retrieved_at_utc": "2026-11-16T18:26:02.167173+00:00",
+          "source_file": "data/raw/multi_category/pnb_home_20261116T182602Z.html",
+          "sha256": "e7c5183bfc4b486c5d51cc4bc2e2f8c28a9f0b4bed1c7adc33e1f1bca97800cd",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "union_home",
+      "lender": "Union Bank of India",
+      "product_name": "Union Home",
+      "checklist_ids": [
+        "docs_union_home"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.unionbankofindia.bank.in/en/details/union-home",
+          "final_url": "https://www.unionbankofindia.bank.in/en/details/union-home",
+          "retrieved_at_utc": "2026-11-16T18:34:11.577809+00:00",
+          "source_file": "data/raw/multi_category/union_home_20261116T183411Z.html",
+          "sha256": "cd54bacee8360664cf90ba78522d56286d76dc404e7cc72ff96cae3c8f8b77cf",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        },
+        {
+          "url": "https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf",
+          "final_url": "https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf",
+          "retrieved_at_utc": "2026-11-16T18:43:11.617746+00:00",
+          "source_file": "data/raw/multi_category/union_rates_20261116T184311Z.pdf",
+          "sha256": "379b05874753f5f8507e59566c57b54438dc9cc9b417170b51bd157915e32187",
+          "fetch_method": "public_pdf",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "sbi_yono_home",
+      "lender": "State Bank of India",
+      "product_name": "SBI YONO Home Loan",
+      "checklist_ids": [],
+      "document_status": "NOT_VERIFIED",
+      "sources": [
+        {
+          "url": "https://sbi.bank.in/web/yono/home-loan",
+          "final_url": "https://sbi.bank.in/web/yono/home-loan",
+          "retrieved_at_utc": "2026-11-16T17:05:04.266005+00:00",
+          "verification_status": "published_facts_checked",
+          "source_file": "data/raw/categories/sbi_yono_home_20261116T170504.html",
+          "sha256": "2bba2509c0a0640c827d4ae9b85a218b1514df6fad218e37f56d6962c56058c2"
+        }
+      ]
+    },
+    {
+      "id": "axis_bank_education",
+      "lender": "Axis Bank",
+      "product_name": "Axis Bank Education Loan",
+      "checklist_ids": [
+        "axis_bank_education"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.axis.bank.in/loans/education-loan",
+          "final_url": "https://www.axis.bank.in/loans/education-loan",
+          "retrieved_at_utc": "2026-11-16T18:25:07.190210+00:00",
+          "source_file": "data/raw/multi_category/axis_bank_education_20261116T182507Z.html",
+          "sha256": "c925a5afe62180f3e94d882f57af7c0cf14e09ce7194b7e423126702ef1ab30b",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "bank_of_baroda_education",
+      "lender": "Bank of Baroda",
+      "product_name": "Baroda Gyan (study in India)",
+      "checklist_ids": [
+        "bank_of_baroda_education"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://bankofbaroda.bank.in/loans/education-loan/baroda-gyan",
+          "final_url": "https://bankofbaroda.bank.in/loans/education-loan/baroda-gyan",
+          "retrieved_at_utc": "2026-11-16T18:25:06.252031+00:00",
+          "source_file": "data/raw/multi_category/bank_of_baroda_education_20261116T182506Z.html",
+          "sha256": "8a31921d516dfaff60ba692eaa15ad375c79da981c09be115ccc73820b2e6795",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "canara_education",
+      "lender": "Canara Bank",
+      "product_name": "Canara IBA Model Education Loan",
+      "checklist_ids": [
+        "canara_education"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.canarabank.bank.in/iba-model-education-loan-scheme",
+          "final_url": "https://www.canarabank.bank.in/iba-model-education-loan-scheme",
+          "retrieved_at_utc": "2026-11-16T18:34:35.678327+00:00",
+          "source_file": "data/raw/multi_category/canara_education_20261116T183435Z.html",
+          "sha256": "db7d02974e2492caff527888cc8874f1e53a071b35906869cef4a46e83eeb28a",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "hdfc_bank_education",
+      "lender": "HDFC Bank",
+      "product_name": "HDFC Bank Education Loan (Indian education)",
+      "checklist_ids": [
+        "hdfc_bank_education"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.hdfc.bank.in/education-loan",
+          "final_url": "https://www.hdfc.bank.in/education-loan",
+          "retrieved_at_utc": "2026-11-16T18:25:04.941013+00:00",
+          "source_file": "data/raw/multi_category/hdfc_bank_education_20261116T182504Z.html",
+          "sha256": "e4aed398bcc4feb1955d70c9f651227b6782cf4969ffa837e8aac3186647f962",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "icici_education",
+      "lender": "ICICI Bank",
+      "product_name": "ICICI Bank Education Loan",
+      "checklist_ids": [
+        "docs_saved_icici_education"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.icici.bank.in/personal-banking/loans/education-loan",
+          "final_url": "https://www.icici.bank.in/personal-banking/loans/education-loan",
+          "retrieved_at_utc": "2026-11-16T17:05:08.935431+00:00",
+          "verification_status": "published_facts_checked",
+          "source_file": "data/raw/categories/icici_education_20261116T170508.html",
+          "sha256": "9ae0ac5f95c81ea08fcab0aba394436712f2285250ea3c0d6779bc81d775a1f5"
+        }
+      ]
+    },
+    {
+      "id": "indian_education",
+      "lender": "Indian Bank",
+      "product_name": "IB Education Loan IBA (regular higher education)",
+      "checklist_ids": [
+        "indian_education"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://indianbank.bank.in/en/ib-education-loan-iba",
+          "final_url": "https://indianbank.bank.in/en/ib-education-loan-iba",
+          "retrieved_at_utc": "2026-11-16T18:34:37.502107+00:00",
+          "source_file": "data/raw/multi_category/indian_education_20261116T183437Z.html",
+          "sha256": "d8d60101400ec1fd23ee004df48cd704617a1941874c17b09e7fe1ae5ec61ce8",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        },
+        {
+          "url": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products",
+          "final_url": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products",
+          "retrieved_at_utc": "2026-11-16T18:42:46.592513+00:00",
+          "source_file": "data/raw/multi_category/indian_rates_20261116T184246Z.html",
+          "sha256": "1d419cfa8c92f89f7ceeabf38bd75bc7be9373881aea5f2310568d483b227fa7",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        },
+        {
+          "url": "https://indianbank.bank.in/en/processing-fee-on-personal-segment-loan-products",
+          "final_url": "https://indianbank.bank.in/en/processing-fee-on-personal-segment-loan-products",
+          "retrieved_at_utc": "2026-11-16T18:42:47.534189+00:00",
+          "source_file": "data/raw/multi_category/indian_fees_20261116T184247Z.html",
+          "sha256": "6409eb293b0b5fb11153cdd18e697206ee6efea9cff79424222fdb58578c3335",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "pnb_education",
+      "lender": "Punjab National Bank",
+      "product_name": "PNB Saraswati (study in India)",
+      "checklist_ids": [
+        "docs_pnb_education"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://pnb.bank.in/pnbsaraswatiloan.html",
+          "final_url": "https://pnb.bank.in/pnbsaraswatiloan.html",
+          "retrieved_at_utc": "2026-11-16T18:26:02.777728+00:00",
+          "source_file": "data/raw/multi_category/pnb_education_20261116T182602Z.html",
+          "sha256": "cd44baf9206e14771f4b6795002e775604153f13e1cba8ccd0d749339331cc27",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "sbi_student_education",
+      "lender": "State Bank of India",
+      "product_name": "SBI Student Loan Scheme",
+      "checklist_ids": [
+        "docs_saved_sbi_student_education"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://sbi.bank.in/web/personal-banking/loans/education-loans/student-loan-scheme",
+          "final_url": "https://sbi.bank.in/web/personal-banking/loans/education-loans/student-loan-scheme",
+          "retrieved_at_utc": "2026-11-16T17:05:04.924518+00:00",
+          "verification_status": "published_facts_checked",
+          "source_file": "data/raw/categories/sbi_student_education_20261116T170504.html",
+          "sha256": "45e5e34326ef6bb420a1c8955d01d7900a1483567147b2dc17f3c139a8522b8f"
+        }
+      ]
+    },
+    {
+      "id": "union_education",
+      "lender": "Union Bank of India",
+      "product_name": "Union Special Education Loan (premier abroad, Category A)",
+      "checklist_ids": [
+        "docs_union_education"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.unionbankofindia.bank.in/en/details/special-union-education-loan-schemes-for-premier-institute-abroad-studies",
+          "final_url": "https://www.unionbankofindia.bank.in/en/details/special-union-education-loan-schemes-for-premier-institute-abroad-studies",
+          "retrieved_at_utc": "2026-11-16T18:34:52.211262+00:00",
+          "source_file": "data/raw/multi_category/union_education_20261116T183452Z.html",
+          "sha256": "5cab84c35371c734bb484e78eb82e316992fe9566b9f704475aa1e1e04c3daa0",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        },
+        {
+          "url": "https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf",
+          "final_url": "https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf",
+          "retrieved_at_utc": "2026-11-16T18:43:11.617746+00:00",
+          "source_file": "data/raw/multi_category/union_rates_20261116T184311Z.pdf",
+          "sha256": "379b05874753f5f8507e59566c57b54438dc9cc9b417170b51bd157915e32187",
+          "fetch_method": "public_pdf",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "axis_bank_vehicle",
+      "lender": "Axis Bank",
+      "product_name": "Axis Bank New Car Loan",
+      "checklist_ids": [
+        "axis_bank_vehicle"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.axis.bank.in/loans/car-loan",
+          "final_url": "https://www.axis.bank.in/loans/car-loan",
+          "retrieved_at_utc": "2026-11-16T18:25:09.395482+00:00",
+          "source_file": "data/raw/multi_category/axis_bank_vehicle_20261116T182509Z.html",
+          "sha256": "bce8084b253e43bd22e818bce8b1741ae4d5680dabc2312c41ecbc052098c3d3",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "bank_of_baroda_vehicle",
+      "lender": "Bank of Baroda",
+      "product_name": "Baroda Car Loan (new car, fixed rate)",
+      "checklist_ids": [
+        "bank_of_baroda_vehicle"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://bankofbaroda.bank.in/loans/vehicle-loan/baroda-car-loan",
+          "final_url": "https://bankofbaroda.bank.in/loans/vehicle-loan/baroda-car-loan",
+          "retrieved_at_utc": "2026-11-16T18:26:01.570630+00:00",
+          "source_file": "data/raw/multi_category/bank_of_baroda_vehicle_20261116T182601Z.html",
+          "sha256": "ee5380919c32a938e7943cebc08ada351c530968726e92c48bbb8993e879deb5",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "canara_vehicle_new_car",
+      "lender": "Canara Bank",
+      "product_name": "Canara Vehicle (new four-wheeler)",
+      "checklist_ids": [
+        "canara_vehicle"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.canarabank.bank.in/canara-vehicle",
+          "final_url": "https://www.canarabank.bank.in/canara-vehicle",
+          "retrieved_at_utc": "2026-11-16T18:34:34.482083+00:00",
+          "source_file": "data/raw/multi_category/canara_vehicle_20261116T183434Z.html",
+          "sha256": "e7fa332300341c6e9cbf854390238e4233d97f16024ff3fc9361e3b655927381",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "canara_vehicle_used_car",
+      "lender": "Canara Bank",
+      "product_name": "Canara Vehicle (pre-owned four-wheeler)",
+      "checklist_ids": [
+        "canara_vehicle"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.canarabank.bank.in/canara-vehicle",
+          "final_url": "https://www.canarabank.bank.in/canara-vehicle",
+          "retrieved_at_utc": "2026-11-16T18:34:34.482083+00:00",
+          "source_file": "data/raw/multi_category/canara_vehicle_20261116T183434Z.html",
+          "sha256": "e7fa332300341c6e9cbf854390238e4233d97f16024ff3fc9361e3b655927381",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "icici_car_vehicle",
+      "lender": "ICICI Bank",
+      "product_name": "ICICI Bank Car Loan",
+      "checklist_ids": [
+        "docs_icici_vehicle"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.icici.bank.in/personal-banking/loans/car-loan/faqs",
+          "final_url": "https://www.icici.bank.in/personal-banking/loans/car-loan/faqs",
+          "retrieved_at_utc": "2026-11-16T17:05:09.776767+00:00",
+          "verification_status": "published_facts_checked",
+          "source_file": "data/raw/categories/icici_car_vehicle_20261116T170509.html",
+          "sha256": "4fc6ccd39de16140a8626db945c13e180e83476f91abb59cf3b248d28d306408"
+        }
+      ]
+    },
+    {
+      "id": "indian_vehicle_new_car",
+      "lender": "Indian Bank",
+      "product_name": "IB Vehicle Loan (new car)",
+      "checklist_ids": [
+        "indian_vehicle"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://indianbank.bank.in/en/ib-vehicle-loan",
+          "final_url": "https://indianbank.bank.in/en/ib-vehicle-loan",
+          "retrieved_at_utc": "2026-11-16T18:34:36.693634+00:00",
+          "source_file": "data/raw/multi_category/indian_vehicle_20261116T183436Z.html",
+          "sha256": "352c94b8bc8ea6375b8fc811378dea29b65ee95f0b9cff90a28992c56d0374f4",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        },
+        {
+          "url": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products",
+          "final_url": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products",
+          "retrieved_at_utc": "2026-11-16T18:42:46.592513+00:00",
+          "source_file": "data/raw/multi_category/indian_rates_20261116T184246Z.html",
+          "sha256": "1d419cfa8c92f89f7ceeabf38bd75bc7be9373881aea5f2310568d483b227fa7",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        },
+        {
+          "url": "https://indianbank.bank.in/en/processing-fee-on-personal-segment-loan-products",
+          "final_url": "https://indianbank.bank.in/en/processing-fee-on-personal-segment-loan-products",
+          "retrieved_at_utc": "2026-11-16T18:42:47.534189+00:00",
+          "source_file": "data/raw/multi_category/indian_fees_20261116T184247Z.html",
+          "sha256": "6409eb293b0b5fb11153cdd18e697206ee6efea9cff79424222fdb58578c3335",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "indian_vehicle_two_wheeler",
+      "lender": "Indian Bank",
+      "product_name": "IB Vehicle Loan (new two-wheeler)",
+      "checklist_ids": [
+        "indian_vehicle"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://indianbank.bank.in/en/ib-vehicle-loan",
+          "final_url": "https://indianbank.bank.in/en/ib-vehicle-loan",
+          "retrieved_at_utc": "2026-11-16T18:34:36.693634+00:00",
+          "source_file": "data/raw/multi_category/indian_vehicle_20261116T183436Z.html",
+          "sha256": "352c94b8bc8ea6375b8fc811378dea29b65ee95f0b9cff90a28992c56d0374f4",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        },
+        {
+          "url": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products",
+          "final_url": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products",
+          "retrieved_at_utc": "2026-11-16T18:42:46.592513+00:00",
+          "source_file": "data/raw/multi_category/indian_rates_20261116T184246Z.html",
+          "sha256": "1d419cfa8c92f89f7ceeabf38bd75bc7be9373881aea5f2310568d483b227fa7",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        },
+        {
+          "url": "https://indianbank.bank.in/en/processing-fee-on-personal-segment-loan-products",
+          "final_url": "https://indianbank.bank.in/en/processing-fee-on-personal-segment-loan-products",
+          "retrieved_at_utc": "2026-11-16T18:42:47.534189+00:00",
+          "source_file": "data/raw/multi_category/indian_fees_20261116T184247Z.html",
+          "sha256": "6409eb293b0b5fb11153cdd18e697206ee6efea9cff79424222fdb58578c3335",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "indian_vehicle_used_car",
+      "lender": "Indian Bank",
+      "product_name": "IB Vehicle Loan (used car)",
+      "checklist_ids": [
+        "indian_vehicle"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://indianbank.bank.in/en/ib-vehicle-loan",
+          "final_url": "https://indianbank.bank.in/en/ib-vehicle-loan",
+          "retrieved_at_utc": "2026-11-16T18:34:36.693634+00:00",
+          "source_file": "data/raw/multi_category/indian_vehicle_20261116T183436Z.html",
+          "sha256": "352c94b8bc8ea6375b8fc811378dea29b65ee95f0b9cff90a28992c56d0374f4",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        },
+        {
+          "url": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products",
+          "final_url": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products",
+          "retrieved_at_utc": "2026-11-16T18:42:46.592513+00:00",
+          "source_file": "data/raw/multi_category/indian_rates_20261116T184246Z.html",
+          "sha256": "1d419cfa8c92f89f7ceeabf38bd75bc7be9373881aea5f2310568d483b227fa7",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        },
+        {
+          "url": "https://indianbank.bank.in/en/processing-fee-on-personal-segment-loan-products",
+          "final_url": "https://indianbank.bank.in/en/processing-fee-on-personal-segment-loan-products",
+          "retrieved_at_utc": "2026-11-16T18:42:47.534189+00:00",
+          "source_file": "data/raw/multi_category/indian_fees_20261116T184247Z.html",
+          "sha256": "6409eb293b0b5fb11153cdd18e697206ee6efea9cff79424222fdb58578c3335",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "sbi_new_car_vehicle",
+      "lender": "State Bank of India",
+      "product_name": "SBI New Car Loan",
+      "checklist_ids": [
+        "docs_saved_sbi_new_car_vehicle"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://sbi.bank.in/web/personal-banking/loans/auto-loans/sbi-new-car-loan-scheme",
+          "final_url": "https://sbi.bank.in/web/personal-banking/loans/auto-loans/sbi-new-car-loan-scheme",
+          "retrieved_at_utc": "2026-11-16T17:05:06.276351+00:00",
+          "verification_status": "published_facts_checked",
+          "source_file": "data/raw/categories/sbi_new_car_vehicle_20261116T170506.html",
+          "sha256": "73a5d224b9599b331b18c33e62d2d710e0a5b306294b0ee58089032347ee0940"
+        }
+      ]
+    },
+    {
+      "id": "union_vehicle_new_car",
+      "lender": "Union Bank of India",
+      "product_name": "Union Miles (new non-electric four-wheeler)",
+      "checklist_ids": [
+        "docs_union_vehicle"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.unionbankofindia.bank.in/en/details/union-vehicle",
+          "final_url": "https://www.unionbankofindia.bank.in/en/details/union-vehicle",
+          "retrieved_at_utc": "2026-11-16T18:34:19.065223+00:00",
+          "source_file": "data/raw/multi_category/union_vehicle_20261116T183419Z.html",
+          "sha256": "41c4e5a8741e76206021db26a7a85fa3eb45bc5b2a0db4347f30fc9962d7579f",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        },
+        {
+          "url": "https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf",
+          "final_url": "https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf",
+          "retrieved_at_utc": "2026-11-16T18:43:11.617746+00:00",
+          "source_file": "data/raw/multi_category/union_rates_20261116T184311Z.pdf",
+          "sha256": "379b05874753f5f8507e59566c57b54438dc9cc9b417170b51bd157915e32187",
+          "fetch_method": "public_pdf",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "union_vehicle_used_car",
+      "lender": "Union Bank of India",
+      "product_name": "Union Miles (used non-electric four-wheeler)",
+      "checklist_ids": [
+        "docs_union_vehicle"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.unionbankofindia.bank.in/en/details/union-vehicle",
+          "final_url": "https://www.unionbankofindia.bank.in/en/details/union-vehicle",
+          "retrieved_at_utc": "2026-11-16T18:34:19.065223+00:00",
+          "source_file": "data/raw/multi_category/union_vehicle_20261116T183419Z.html",
+          "sha256": "41c4e5a8741e76206021db26a7a85fa3eb45bc5b2a0db4347f30fc9962d7579f",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        },
+        {
+          "url": "https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf",
+          "final_url": "https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf",
+          "retrieved_at_utc": "2026-11-16T18:43:11.617746+00:00",
+          "source_file": "data/raw/multi_category/union_rates_20261116T184311Z.pdf",
+          "sha256": "379b05874753f5f8507e59566c57b54438dc9cc9b417170b51bd157915e32187",
+          "fetch_method": "public_pdf",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "union_vehicle_two_wheeler",
+      "lender": "Union Bank of India",
+      "product_name": "Union Miles (new non-electric two-wheeler)",
+      "checklist_ids": [],
+      "document_status": "NOT_VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.unionbankofindia.bank.in/en/details/union-vehicle",
+          "final_url": "https://www.unionbankofindia.bank.in/en/details/union-vehicle",
+          "retrieved_at_utc": "2026-11-16T18:34:19.065223+00:00",
+          "source_file": "data/raw/multi_category/union_vehicle_20261116T183419Z.html",
+          "sha256": "41c4e5a8741e76206021db26a7a85fa3eb45bc5b2a0db4347f30fc9962d7579f",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        },
+        {
+          "url": "https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf",
+          "final_url": "https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf",
+          "retrieved_at_utc": "2026-11-16T18:43:11.617746+00:00",
+          "source_file": "data/raw/multi_category/union_rates_20261116T184311Z.pdf",
+          "sha256": "379b05874753f5f8507e59566c57b54438dc9cc9b417170b51bd157915e32187",
+          "fetch_method": "public_pdf",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "hdfc_bank_gold",
+      "lender": "HDFC Bank",
+      "product_name": "HDFC Bank Gold Loan (variant to be confirmed)",
+      "checklist_ids": [
+        "hdfc_bank_gold"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.hdfc.bank.in/gold-loan",
+          "final_url": "https://www.hdfc.bank.in/gold-loan",
+          "retrieved_at_utc": "2026-11-16T18:25:06.097275+00:00",
+          "source_file": "data/raw/multi_category/hdfc_bank_gold_20261116T182506Z.html",
+          "sha256": "b7bed05e6da275e90ff9b6b566fe678f68c7d15cfef7930d1e7ee7948e783d7c",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "icici_gold",
+      "lender": "ICICI Bank",
+      "product_name": "ICICI Bank Gold Loan",
+      "checklist_ids": [
+        "docs_icici_gold"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://www.icici.bank.in/personal-banking/loans/gold-loan",
+          "final_url": "https://www.icici.bank.in/personal-banking/loans/gold-loan",
+          "retrieved_at_utc": "2026-11-16T17:05:10.048638+00:00",
+          "verification_status": "published_facts_checked",
+          "source_file": "data/raw/categories/icici_gold_20261116T170510.html",
+          "sha256": "4ee41cc6ce21667cedf927eccd88639c04b0860bd9561d22d351579b32c3f97d"
+        }
+      ]
+    },
+    {
+      "id": "indian_gold_bullet",
+      "lender": "Indian Bank",
+      "product_name": "Indian Bank Retail Jewel Loan (bullet)",
+      "checklist_ids": [
+        "docs_saved_indian_gold_bullet"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://indianbank.bank.in/en/jewel-loan1",
+          "final_url": "https://indianbank.bank.in/en/jewel-loan1",
+          "retrieved_at_utc": "2026-11-16T18:34:04.376654+00:00",
+          "source_file": "data/raw/multi_category/indian_gold_20261116T183404Z.html",
+          "sha256": "f1af3c168b8746409cc61fd0e71ac0741d1e104f5f105714dccd06ac62bbfa78",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        },
+        {
+          "url": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products",
+          "final_url": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products",
+          "retrieved_at_utc": "2026-11-16T18:42:46.592513+00:00",
+          "source_file": "data/raw/multi_category/indian_rates_20261116T184246Z.html",
+          "sha256": "1d419cfa8c92f89f7ceeabf38bd75bc7be9373881aea5f2310568d483b227fa7",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "indian_gold_emi",
+      "lender": "Indian Bank",
+      "product_name": "Indian Bank Retail Jewel Loan (emi)",
+      "checklist_ids": [
+        "docs_saved_indian_gold_bullet"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://indianbank.bank.in/en/jewel-loan1",
+          "final_url": "https://indianbank.bank.in/en/jewel-loan1",
+          "retrieved_at_utc": "2026-11-16T18:34:04.376654+00:00",
+          "source_file": "data/raw/multi_category/indian_gold_20261116T183404Z.html",
+          "sha256": "f1af3c168b8746409cc61fd0e71ac0741d1e104f5f105714dccd06ac62bbfa78",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "pnb_gold_bullet",
+      "lender": "Punjab National Bank",
+      "product_name": "PNB Digital Gold Loan (retail bullet)",
+      "checklist_ids": [
+        "docs_pnb_gold"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://pnb.bank.in/DigitalGoldLoan.html",
+          "final_url": "https://pnb.bank.in/DigitalGoldLoan.html",
+          "retrieved_at_utc": "2026-11-16T18:26:03.701531+00:00",
+          "source_file": "data/raw/multi_category/pnb_gold_20261116T182603Z.html",
+          "sha256": "8b8c3a16f39b7ed5bbdca2cf9455b572df720862cc6cdeaac3eb17c0eddc4792",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "pnb_gold_emi",
+      "lender": "Punjab National Bank",
+      "product_name": "PNB Digital Gold Loan (retail emi)",
+      "checklist_ids": [
+        "docs_pnb_gold"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://pnb.bank.in/DigitalGoldLoan.html",
+          "final_url": "https://pnb.bank.in/DigitalGoldLoan.html",
+          "retrieved_at_utc": "2026-11-16T18:26:03.701531+00:00",
+          "source_file": "data/raw/multi_category/pnb_gold_20261116T182603Z.html",
+          "sha256": "8b8c3a16f39b7ed5bbdca2cf9455b572df720862cc6cdeaac3eb17c0eddc4792",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    },
+    {
+      "id": "sbi_gold_emi",
+      "lender": "State Bank of India",
+      "product_name": "SBI Personal Gold Loan (EMI variant)",
+      "checklist_ids": [
+        "docs_sbi_gold"
+      ],
+      "document_status": "PUBLISHED_EXCERPT",
+      "sources": [
+        {
+          "url": "https://sbi.bank.in/web/personal-banking/loans/gold-loan/personal-gold-loans",
+          "final_url": "https://sbi.bank.in/web/personal-banking/loans/gold-loan/personal-gold-loans",
+          "retrieved_at_utc": "2026-11-16T17:05:07.475278+00:00",
+          "verification_status": "published_facts_checked",
+          "source_file": "data/raw/categories/sbi_gold_emi_20261116T170507.html",
+          "sha256": "83c3ec36d5811d7697715cbb3f5b9cd0a67ac20eb082b29d065e3ebc7831a61c"
+        }
+      ]
+    },
+    {
+      "id": "canara_gold",
+      "lender": "Canara Bank",
+      "product_name": "Canara Swarna Loan (bullet)",
+      "checklist_ids": [],
+      "document_status": "NOT_VERIFIED",
+      "sources": [
+        {
+          "url": "https://www.canarabank.bank.in/web/guest/swarna-loan",
+          "final_url": "https://www.canarabank.bank.in/swarna-loan",
+          "retrieved_at_utc": "2026-11-16T18:26:04.642849+00:00",
+          "source_file": "data/raw/multi_category/canara_gold_20261116T182604Z.html",
+          "sha256": "bfa7e078bab830b61c090e1721fa45bdfe2bbb686f743f0902a5d11a8e50daf2",
+          "fetch_method": "public_html",
+          "verification_status": "published_facts_checked"
+        }
+      ]
+    }
+  ]
+}

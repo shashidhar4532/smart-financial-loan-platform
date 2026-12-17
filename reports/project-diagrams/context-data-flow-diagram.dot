@@ -1,0 +1,18 @@
+digraph G {
+      graph [bgcolor="white",pad=.35,nodesep=.4,ranksep=.65,fontname="Arial",fontsize=19,compound=true];
+      node [shape=box,style="rounded,filled",fillcolor="#EDF3FC",color="#486C96",penwidth=1.3,fontname="Arial",fontsize=17,margin=".19,.14"];
+      edge [color="#486C96",fontcolor="#34475F",fontname="Arial",fontsize=13,arrowsize=.8];
+      rankdir=LR;
+      
+  user [label="E1  Borrower",shape=box,fillcolor="#FFFFFF"];
+  platform [label="0\nSmart Financial Loan\nComparison and Recommendation\nPlatform",shape=ellipse,fillcolor="#E7F0FC"];
+  banks [label="E2  Official lender\nwebsites / PDFs",shape=box,fillcolor="#FFFFFF"];
+  operator [label="E3  Data-maintenance\noperator",shape=box,fillcolor="#FFFFFF"];
+  user -> platform [label="category / query / selected products\nprofile / priority / chat answers"];
+  platform -> user [label="published terms / estimates\ncriterion explanations / document guidance"];
+  platform -> banks [label="configured source requests"];
+  banks -> platform [label="published product evidence\nor collection failure"];
+  operator -> platform [label="refresh / review / import commands"];
+  platform -> operator [label="validation reports / changes\nretained records / errors"];
+
+    }

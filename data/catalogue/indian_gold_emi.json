@@ -1,0 +1,84 @@
+{
+  "schema_version": "category-v1",
+  "id": "indian_gold_emi",
+  "category": "gold",
+  "lender": "Indian Bank",
+  "product_name": "Indian Bank Retail Jewel Loan (emi)",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://indianbank.bank.in/en/jewel-loan1",
+      "final_url": "https://indianbank.bank.in/en/jewel-loan1",
+      "retrieved_at_utc": "2026-11-17T06:38:57.877518+00:00",
+      "source_file": "data/raw/multi_category/monthly_6bf07ffa45fc1c16_20261117T063857Z.html",
+      "sha256": "a8c919916c7d9de27adc221f07cd12084fe0be47c59e5c734998f600c3cf5f48",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown",
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 35,
+      "status": "partially_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 21.0,
+      "source_index": 0,
+      "evidence": "Entry Age – Minimum 21 years",
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "age",
+      "operator": "max_at_maturity",
+      "value": 70.0,
+      "source_index": 0,
+      "evidence": "Exit Age – Maximum 70 years",
+      "label": "Age at maturity",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 35.0,
+      "source_index": 0,
+      "evidence": "EMI Repayment Maximum Tenor upto 35 months",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Retail jewel-loan variant only. Aggregate exposure across agriculture, retail and MSME and multiple accounts requires confirmation; the cross-column exposure table is not converted into a universal new-loan limit.",
+    "Gold ownership, purity, appraisal, margin and repayment capacity require assessment. Income declaration/proof rules vary by amount and repayment type. Bullet schedules do not use monthly EMI."
+  ],
+  "documents": {}
+}

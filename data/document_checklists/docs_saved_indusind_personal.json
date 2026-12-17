@@ -1,0 +1,70 @@
+{
+  "id": "docs_saved_indusind_personal",
+  "category": "personal",
+  "lender": "IndusInd Bank",
+  "product_ids": [
+    "indusind_personal"
+  ],
+  "scope": "personal",
+  "caveat": "online_offline",
+  "caveat_evidence": "No physical documentation is required for online personal loan",
+  "items": [
+    {
+      "id": "pan_aadhaar",
+      "labels": {
+        "en": "PAN and Aadhaar details",
+        "hi": "पैन और आधार विवरण",
+        "kn": "ಪ್ಯಾನ್ ಮತ್ತು ಆಧಾರ್ ವಿವರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Keep your PAN number and Aadhaar number handy"
+    },
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "offline",
+      "evidence": "For an offline personal loan application, you may need to submit identity proof"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "offline",
+      "evidence": "identity proof, address proof, income proof"
+    },
+    {
+      "id": "income",
+      "labels": {
+        "en": "Income proof",
+        "hi": "आय प्रमाण",
+        "kn": "ಆದಾಯದ ದಾಖಲೆ"
+      },
+      "condition": "offline",
+      "evidence": "address proof, income proof and recent bank statements"
+    },
+    {
+      "id": "bank",
+      "labels": {
+        "en": "Bank statements",
+        "hi": "बैंक विवरण",
+        "kn": "ಬ್ಯಾಂಕ್ ವಿವರಗಳು"
+      },
+      "condition": "offline",
+      "evidence": "recent bank statements showing salary credits or business income"
+    }
+  ],
+  "source": {
+    "url": "https://www.indusind.bank.in/in/en/personal/loans/personal-loan.html",
+    "retrieved_at_utc": "2026-11-17T06:41:32.542248+00:00",
+    "source_file": "data/raw/multi_category/monthly_fac886238cd746c5_20261117T064132Z.html",
+    "sha256": "02780c16b402b3ecc3dc77b471de3494c3add880ec5688ee40b32740f9947ac6"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.389229+00:00"
+}

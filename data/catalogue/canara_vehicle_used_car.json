@@ -1,0 +1,79 @@
+{
+  "schema_version": "category-v1",
+  "id": "canara_vehicle_used_car",
+  "category": "vehicle",
+  "lender": "Canara Bank",
+  "product_name": "Canara Vehicle (pre-owned four-wheeler)",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://www.canarabank.bank.in/canara-vehicle",
+      "final_url": "https://www.canarabank.bank.in/canara-vehicle",
+      "retrieved_at_utc": "2026-11-17T06:42:46.590864+00:00",
+      "source_file": "data/raw/multi_category/monthly_7d7f0ae12de986d5_20261117T064246Z.html",
+      "sha256": "8c8de716bbf62670fafd39c0092c302cb150cc872ff998f3546bbfd27cd2f783",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown",
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 60,
+      "status": "partially_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "processing_fee": {
+      "percentage": 0.25,
+      "fixed_amount": null,
+      "maximum_amount": 5000,
+      "minimum_amount": 1000,
+      "fee_type": "standard_before_waiver",
+      "taxes_excluded": true,
+      "status": "published",
+      "original_text": "Processing charges 0.25% on the loan amount with a minimum of Rs.1000/-+GST and maximum of Rs.5000/-+GST",
+      "source_index": 0,
+      "conditions": "Standard schedule before the conditional festival waiver advertised for 1 October–31 December 2026. GST extra."
+    }
+  },
+  "rules": [
+    {
+      "field": "vehicle_type",
+      "operator": "equals",
+      "value": "used_car",
+      "source_index": 0,
+      "evidence": "Purchase of Pre-Owned 4-Wheeler",
+      "label": "Vehicle type",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 60.0,
+      "source_index": 0,
+      "evidence": "60 months for Preowned vehicles",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Pre-owned cars must be no more than three years old; useful remaining life can shorten tenure. Ownership/vehicle-age evidence requires confirmation.",
+    "Income, credit history, employment, valuation and financing margin require assessment. New-vehicle terms do not establish two-wheeler eligibility. Published pre-owned margin descriptions differ and remain conditional."
+  ],
+  "documents": {}
+}

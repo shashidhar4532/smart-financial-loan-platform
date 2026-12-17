@@ -1,0 +1,56 @@
+{
+  "schema_version": "category-v1",
+  "id": "axis_bank_education",
+  "category": "education",
+  "lender": "Axis Bank",
+  "product_name": "Axis Bank Education Loan",
+  "repayment_type": "deferred_emi",
+  "sources": [
+    {
+      "url": "https://www.axis.bank.in/loans/education-loan",
+      "final_url": "https://www.axis.bank.in/loans/education-loan",
+      "retrieved_at_utc": "2026-11-16T18:25:07.190210+00:00",
+      "source_file": "data/raw/multi_category/axis_bank_education_20261116T182507Z.html",
+      "sha256": "c925a5afe62180f3e94d882f57af7c0cf14e09ce7194b7e423126702ef1ab30b",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": null
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_tenure_months",
+      "operator": "confirmation",
+      "value": null,
+      "source_index": 0,
+      "evidence": "Loan tenure up to 15 years",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Page includes Prime variants up to 15 years and income-based/working-professional variants up to 10; a universal maximum is not imposed.",
+    "Institution, study location, course, admission, co-applicant, security and moratorium determine applicability. Accrued moratorium interest prevents a standard immediate-EMI total-cost estimate."
+  ],
+  "documents": {}
+}

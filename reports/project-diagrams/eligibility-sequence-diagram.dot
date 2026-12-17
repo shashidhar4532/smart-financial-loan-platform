@@ -1,0 +1,76 @@
+digraph G {
+      graph [bgcolor="white",pad=.35,nodesep=.4,ranksep=.65,fontname="Arial",fontsize=19,compound=true];
+      node [shape=box,style="rounded,filled",fillcolor="#EDF3FC",color="#486C96",penwidth=1.3,fontname="Arial",fontsize=17,margin=".19,.14"];
+      edge [color="#486C96",fontcolor="#34475F",fontname="Arial",fontsize=13,arrowsize=.8];
+      rankdir=TB;nodesep=.65;ranksep=.60;
+      
+  graph [splines=polyline];node [shape=box];
+  u [label="Borrower"];m [label="Android app"];e [label="Express API"];p [label="Python service"];d [label="Reviewed catalogue"];
+  {rank=same;u;m;e;p;d;} u -> m -> e -> p -> d [style=invis,weight=100];
+  node [shape=point,width=.035,label="",color="#8091A8"];
+  {rank=same;u1;m1;e1;p1;d1;} {rank=same;u2;m2;e2;p2;d2;}
+  {rank=same;u3;m3;e3;p3;d3;} {rank=same;u4;m4;e4;p4;d4;}
+  {rank=same;u5;m5;e5;p5;d5;} {rank=same;u6;m6;e6;p6;d6;}
+  {rank=same;u7;m7;e7;p7;d7;} {rank=same;u8;m8;e8;p8;d8;}
+  edge [style=dashed,arrowhead=none,color="#B2BDCC",weight=20];
+  u -> u1 -> u2 -> u3 -> u4 -> u5 -> u6 -> u7 -> u8;
+  m -> m1 -> m2 -> m3 -> m4 -> m5 -> m6 -> m7 -> m8;
+  e -> e1 -> e2 -> e3 -> e4 -> e5 -> e6 -> e7 -> e8;
+  p -> p1 -> p2 -> p3 -> p4 -> p5 -> p6 -> p7 -> p8;
+  d -> d1 -> d2 -> d3 -> d4 -> d5 -> d6 -> d7 -> d8;
+  edge [style=solid,arrowhead=normal,color="#245B80",weight=1,constraint=false];
+  u1 -> m1 [label="1. Submit category, profile, priority"];
+  m2 -> e2 [label="2. POST /api/eligibility"];
+  e3 -> p3 [label="3. Validate; forward evaluation"];
+  p4 -> d4 [label="4. Load terms, rules, evidence"];
+  d5 -> p5 [label="5. Reviewed product records"];
+  p6 -> e6 [label="6. Criteria + supported costs + ranking"];
+  e7 -> m7 [label="7. Consistent JSON response"];
+  m8 -> u8 [label="8. Show candidates and explanations"];
+
+u [group="u"];
+u1 [group="u"];
+u2 [group="u"];
+u3 [group="u"];
+u4 [group="u"];
+u5 [group="u"];
+u6 [group="u"];
+u7 [group="u"];
+u8 [group="u"];
+m [group="m"];
+m1 [group="m"];
+m2 [group="m"];
+m3 [group="m"];
+m4 [group="m"];
+m5 [group="m"];
+m6 [group="m"];
+m7 [group="m"];
+m8 [group="m"];
+e [group="e"];
+e1 [group="e"];
+e2 [group="e"];
+e3 [group="e"];
+e4 [group="e"];
+e5 [group="e"];
+e6 [group="e"];
+e7 [group="e"];
+e8 [group="e"];
+p [group="p"];
+p1 [group="p"];
+p2 [group="p"];
+p3 [group="p"];
+p4 [group="p"];
+p5 [group="p"];
+p6 [group="p"];
+p7 [group="p"];
+p8 [group="p"];
+d [group="d"];
+d1 [group="d"];
+d2 [group="d"];
+d3 [group="d"];
+d4 [group="d"];
+d5 [group="d"];
+d6 [group="d"];
+d7 [group="d"];
+d8 [group="d"];
+    }

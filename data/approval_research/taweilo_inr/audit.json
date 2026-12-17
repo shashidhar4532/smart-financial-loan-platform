@@ -1,0 +1,116 @@
+{
+  "original_rows": 45000,
+  "used_rows": 44993,
+  "excluded_rows": 7,
+  "original_missing": 0,
+  "original_duplicates": 0,
+  "labels": {
+    "0": 34993,
+    "1": 10000
+  },
+  "split": {
+    "training": 26995,
+    "calibration": 8999,
+    "test": 8999,
+    "method": "Grouped 60/20/20 random split; identical feature profiles stay in one partition; seeds 42/43"
+  },
+  "heldout": {
+    "roc_auc": 0.8557246432016964,
+    "brier_score": 0.11839124902891168,
+    "log_loss": 0.33107006967889063,
+    "balanced_accuracy": 0.7122124166284909,
+    "confusion_matrix": [
+      [
+        5997,
+        1024
+      ],
+      [
+        850,
+        1128
+      ]
+    ]
+  },
+  "baseline": {
+    "roc_auc": 0.5,
+    "brier_score": 0.17149639389054608,
+    "log_loss": 0.5266783725438454,
+    "balanced_accuracy": 0.5,
+    "confusion_matrix": [
+      [
+        7021,
+        0
+      ],
+      [
+        1978,
+        0
+      ]
+    ]
+  },
+  "group_overlap": false,
+  "default_flag_outcomes": {
+    "0": {
+      "false": 12137,
+      "true": 22856
+    },
+    "1": {
+      "false": 10000,
+      "true": 0
+    }
+  },
+  "raw_credit_score_means": {
+    "0": 632.8149142857143,
+    "1": 631.8872
+  },
+  "excluded_inputs": [
+    "age",
+    "gender",
+    "education",
+    "customer_id",
+    "interest_rate",
+    "provided debt/payment/loan ratios",
+    "home_ownership (removed synthetic housing association)"
+  ],
+  "source_license": "Apache 2.0",
+  "calibration_bins": [
+    {
+      "lower": 0.0,
+      "count": 4604,
+      "mean_probability": 7.319935282973472e-05,
+      "observed_approval": 0.0
+    },
+    {
+      "lower": 0.3,
+      "count": 1496,
+      "mean_probability": 0.34670757593078877,
+      "observed_approval": 0.3629679144385027
+    },
+    {
+      "lower": 0.4,
+      "count": 747,
+      "mean_probability": 0.4102612769134178,
+      "observed_approval": 0.4109772423025435
+    },
+    {
+      "lower": 0.5,
+      "count": 2152,
+      "mean_probability": 0.5411648610065443,
+      "observed_approval": 0.5241635687732342
+    }
+  ],
+  "unconstrained_comparator": {
+    "roc_auc": 0.9198983289910709,
+    "brier_score": 0.09370378846208531,
+    "log_loss": 0.27625092580894406,
+    "balanced_accuracy": 0.7701216731144138,
+    "confusion_matrix": [
+      [
+        6512,
+        509
+      ],
+      [
+        766,
+        1212
+      ]
+    ]
+  }
+}

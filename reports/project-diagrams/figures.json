@@ -1,0 +1,62 @@
+[
+  {
+    "number": "4.1",
+    "name": "system-block-diagram",
+    "title": "System block diagram"
+  },
+  {
+    "number": "4.2",
+    "name": "application-workflow",
+    "title": "Application workflow"
+  },
+  {
+    "number": "5.1",
+    "name": "system-architecture",
+    "title": "Layered architecture"
+  },
+  {
+    "number": "5.2",
+    "name": "use-case-diagram",
+    "title": "Borrower and maintenance use cases"
+  },
+  {
+    "number": "6.1",
+    "name": "component-diagram",
+    "title": "Software component interfaces"
+  },
+  {
+    "number": "6.2",
+    "name": "eligibility-flowchart",
+    "title": "Published-criteria evaluation"
+  },
+  {
+    "number": "6.3",
+    "name": "chat-state-diagram",
+    "title": "Conversation state model"
+  },
+  {
+    "number": "6.4",
+    "name": "eligibility-sequence-diagram",
+    "title": "Eligibility request sequence"
+  },
+  {
+    "number": "6.5",
+    "name": "loan-selection-activity-diagram",
+    "title": "Loan selection activity"
+  },
+  {
+    "number": "6.6",
+    "name": "context-data-flow-diagram",
+    "title": "Context data-flow diagram"
+  },
+  {
+    "number": "6.7",
+    "name": "level-one-data-flow-diagram",
+    "title": "Level-one data-flow diagram"
+  },
+  {
+    "number": "6.8",
+    "name": "deployment-diagram",
+    "title": "Same-Wi-Fi college deployment"
+  }
+]

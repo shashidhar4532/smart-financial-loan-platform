@@ -1,0 +1,48 @@
+node_modules/
+.expo/
+dist/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+!.env.*.example
+.venv/
+*.apk
+*.aab
+/data/source_browser_cache/
+
+# Local tools and machine-specific files
+/.report-tools/
+/.vscode/
+/Microsoft/
+*.log
+*.pid
+*.tmp
+.DS_Store
+Thumbs.db
+/.document-audit.txt
+/.document-source-review.json
+/.monthly-plan.json
+
+# Credentials and signing keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials.json
+
+# Build downloads and report bundles (report sources remain tracked)
+/artifacts/
+/reports/*.zip
+
+# Runtime staging and duplicate refresh history
+/data/debug/
+/data/refresh_runs/
+/data/history/monthly/
+
+# Download training CSVs from publishers; author metadata remains tracked
+/data/raw/user_datasets/*.csv
+/data/approval_research/model_dataset.csv

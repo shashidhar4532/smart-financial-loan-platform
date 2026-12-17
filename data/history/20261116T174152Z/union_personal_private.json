@@ -1,0 +1,78 @@
+{
+  "schema_version": "category-v1",
+  "id": "union_personal_private",
+  "category": "personal",
+  "lender": "Union Bank of India",
+  "product_name": "Union Personal - Salaried Individuals other than Government Employees",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 60
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "processing_fee": {
+      "percentage": null,
+      "minimum_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 18,
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Minimum – 18 years",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 60,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "maximum repayment period will be five years (60 months)",
+      "source_index": 0
+    },
+    {
+      "field": "employment_type",
+      "operator": "in",
+      "value": [
+        "corporate",
+        "salaried"
+      ],
+      "label": "Employment",
+      "employment_types": null,
+      "exhaustive": true,
+      "evidence": "No, only salaried employees",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.unionbankofindia.bank.in/en/details/union-personal-scheme-for-salaried-individual-other-than-government-employees",
+      "final_url": "https://www.unionbankofindia.bank.in/en/details/union-personal-scheme-for-salaried-individual-other-than-government-employees",
+      "retrieved_at_utc": "2026-11-16T17:32:44.356653+00:00",
+      "source_file": "data/raw/personal_expansion/union_personal_private_20261116T173244Z.html",
+      "sha256": "946b3a8cf0adb233ef01888f129c5fedf977456bb7620909ea2e81bc1991cac8",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "This is specifically the non-government salaried scheme. Generic salaried input still needs employer-category confirmation.",
+    "Amount depends on tie-up scheme, borrowing history and repayment record. Maximum age is linked to retirement; no fixed retirement age is invented.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

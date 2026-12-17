@@ -1,0 +1,90 @@
+{
+  "id": "docs_pnb_home",
+  "category": "home",
+  "lender": "Punjab National Bank",
+  "product_ids": [
+    "pnb_home"
+  ],
+  "scope": "home",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "application",
+      "labels": {
+        "en": "Completed application and photographs",
+        "hi": "भरा हुआ आवेदन और फ़ोटो",
+        "kn": "ಪೂರ್ಣ ಅರ್ಜಿ ಮತ್ತು ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Loan application form duly completed with Photograph"
+    },
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Identity proof."
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Address/Residence proof."
+    },
+    {
+      "id": "age",
+      "labels": {
+        "en": "One accepted age / date-of-birth proof",
+        "hi": "एक स्वीकार्य आयु / जन्मतिथि प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಯಸ್ಸು / ಜನ್ಮದಿನಾಂಕದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Age proof."
+    },
+    {
+      "id": "income",
+      "labels": {
+        "en": "Income proof",
+        "hi": "आय प्रमाण",
+        "kn": "ಆದಾಯದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Income proof."
+    },
+    {
+      "id": "property",
+      "labels": {
+        "en": "Property-related documents",
+        "hi": "संपत्ति संबंधी दस्तावेज़",
+        "kn": "ಆಸ್ತಿಗೆ ಸಂಬಂಧಿಸಿದ ದಾಖಲೆಗಳು"
+      },
+      "condition": "property_purpose",
+      "evidence": "Property documents as per Property Check-List"
+    },
+    {
+      "id": "asset_statement",
+      "labels": {
+        "en": "Assets and liabilities statement / supporting evidence",
+        "hi": "संपत्ति और देनदारियों का विवरण / संबंधित प्रमाण",
+        "kn": "ಆಸ್ತಿ ಮತ್ತು ಹೊಣೆಗಾರಿಕೆಗಳ ವಿವರ / ಬೆಂಬಲ ದಾಖಲೆಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Statement of Assets and Liabilities with supportive documents"
+    }
+  ],
+  "source": {
+    "url": "https://pnb.bank.in/checklist.html",
+    "retrieved_at_utc": "2026-11-17T06:43:48.619093+00:00",
+    "source_file": "data/raw/multi_category/monthly_509426e3011c7d02_20261117T064348Z.html",
+    "sha256": "6f2fdf777dc215239a1a4dec373291710eadc832ff78b62885025dc91d8e45dc"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.447766+00:00"
+}

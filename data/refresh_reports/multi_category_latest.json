@@ -1,0 +1,193 @@
+[
+  {
+    "source_id": "axis_bank_home",
+    "product_ids": [
+      "axis_bank_home"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "hdfc_home",
+    "product_ids": [
+      "hdfc_home"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "bank_of_baroda_home",
+    "product_ids": [
+      "bank_of_baroda_home"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "pnb_home",
+    "product_ids": [
+      "pnb_home"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "axis_bank_education",
+    "product_ids": [
+      "axis_bank_education"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "hdfc_bank_education",
+    "product_ids": [
+      "hdfc_bank_education"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "bank_of_baroda_education",
+    "product_ids": [
+      "bank_of_baroda_education"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "pnb_education",
+    "product_ids": [
+      "pnb_education"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "axis_bank_vehicle",
+    "product_ids": [
+      "axis_bank_vehicle"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "bank_of_baroda_vehicle",
+    "product_ids": [
+      "bank_of_baroda_vehicle"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "hdfc_bank_gold",
+    "product_ids": [
+      "hdfc_bank_gold"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "canara_gold",
+    "product_ids": [
+      "canara_gold"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "pnb_gold",
+    "product_ids": [
+      "pnb_gold_emi",
+      "pnb_gold_bullet"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "canara_home",
+    "product_ids": [
+      "canara_home"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "indian_home",
+    "product_ids": [
+      "indian_home"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "union_home",
+    "product_ids": [
+      "union_home"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "canara_education",
+    "product_ids": [
+      "canara_education"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "indian_education",
+    "product_ids": [
+      "indian_education"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "union_education",
+    "product_ids": [
+      "union_education"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "indian_vehicle",
+    "product_ids": [
+      "indian_vehicle_new_car",
+      "indian_vehicle_two_wheeler",
+      "indian_vehicle_used_car"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "canara_vehicle",
+    "product_ids": [
+      "canara_vehicle_new_car",
+      "canara_vehicle_used_car"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "union_vehicle",
+    "product_ids": [
+      "union_vehicle_new_car",
+      "union_vehicle_used_car",
+      "union_vehicle_two_wheeler"
+    ],
+    "success": true,
+    "activated": true
+  },
+  {
+    "source_id": "indian_gold",
+    "product_ids": [
+      "indian_gold_bullet",
+      "indian_gold_emi"
+    ],
+    "success": true,
+    "activated": true
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "schema_version": "category-v1",
+  "id": "uco_cash_personal",
+  "category": "personal",
+  "lender": "UCO Bank",
+  "product_name": "UCO Cash Personal Loan",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": 1000000
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 60
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "processing_fee": {
+      "percentage": 1.0,
+      "minimum_amount": 750,
+      "maximum_amount": null,
+      "original_text": "Processing Charge 1% of loan amount (minimum Rs.750"
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_amount",
+      "operator": "max",
+      "value": 1000000,
+      "label": "Loan Amount",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "maximum 10.00 Lacs",
+      "source_index": 0
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 60,
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false,
+      "evidence": "Repayment Maximum in 60 monthly instalments",
+      "source_index": 0
+    },
+    {
+      "field": "current_employer_experience_months",
+      "operator": "min",
+      "value": 24,
+      "label": "Current Employer Experience",
+      "employment_types": [
+        "corporate",
+        "government",
+        "salaried"
+      ],
+      "exhaustive": false,
+      "evidence": "minimum 2 years of service in the same organization",
+      "source_index": 0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.uco.bank.in/en/web/guest/personal-loans-advances",
+      "final_url": "https://www.uco.bank.in/en/web/guest/personal-loans-advances",
+      "retrieved_at_utc": "2026-11-16T17:32:36.038582+00:00",
+      "source_file": "data/raw/personal_expansion/uco_cash_personal_20261116T173236Z.html",
+      "sha256": "c22526e2ec56d6539431c95cbcab604c0e6ab29f655b04b16a97ad49eec9b710",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "notes": [
+    "Permanent/confirmed employees with a UCO salary account only. The amount is also constrained by a gross-income multiple and a post-EMI take-home ratio.",
+    "The source expresses interest as UCO Float Rate plus a spread. No benchmark or neighboring pensioner/shopper product rate is substituted for this scheme.",
+    "Published product limits are not guaranteed offers. Final amount, rate, fees, internal credit assessment and underwriting require lender confirmation."
+  ]
+}

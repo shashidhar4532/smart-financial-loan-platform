@@ -1,0 +1,77 @@
+{
+  "schema_version": "category-v1",
+  "id": "sbi_student_education",
+  "category": "education",
+  "lender": "State Bank of India",
+  "product_name": "SBI Student Loan Scheme",
+  "repayment_type": "deferred_emi",
+  "sources": [
+    {
+      "url": "https://sbi.bank.in/web/personal-banking/loans/education-loans/student-loan-scheme",
+      "final_url": "https://sbi.bank.in/web/personal-banking/loans/education-loans/student-loan-scheme",
+      "retrieved_at_utc": "2026-11-17T06:38:52.562555+00:00",
+      "source_file": "data/raw/multi_category/monthly_431d38a92053000d_20261117T063852Z.html",
+      "sha256": "321558383f573790af63ad10bc24bd7967ee44251456e877350c029312c53292",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 180
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "indian_national",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "term loan granted to Indian Nationals",
+      "label": "Indian nationality",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "admission_secured",
+      "operator": "equals",
+      "value": true,
+      "source_index": 0,
+      "evidence": "where admission has been secured",
+      "label": "Admission secured",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 180.0,
+      "source_index": 0,
+      "evidence": "Loan to be repaid in 15 years after the commencement of repayment",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Amount limits depend on course, institution and study location; do not treat one limit as universal.",
+    "Course eligibility, co-borrower, margin and collateral requirements need lender confirmation.",
+    "Repayment starts after study and the repayment holiday. Accrued interest may be capitalized, so an immediate-EMI calculation is not a total-cost estimate."
+  ],
+  "documents": {}
+}

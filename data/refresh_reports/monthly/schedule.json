@@ -1,0 +1,8 @@
+﻿{
+    "catch_up":  "Daily 11 AM and at logon, if due",
+    "python":  "C:\\Users\\shash\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "project_root":  "C:\\Users\\shash\\Downloads\\sbi_loan_scraper_phase1\\sbi_loan_scraper",
+    "task_name":  "SmartLoans-MonthlyRefresh-09542555",
+    "interval_days":  30,
+    "first_timer_check":  "2026-11-18T11:00:00.0000000+05:30"
+}

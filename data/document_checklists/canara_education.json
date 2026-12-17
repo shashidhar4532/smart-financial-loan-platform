@@ -1,0 +1,80 @@
+{
+  "id": "canara_education",
+  "category": "education",
+  "lender": "Canara Bank",
+  "product_ids": [
+    "canara_education"
+  ],
+  "scope": "education",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of Identity PAN CARD/Driver’s License/Voter ID /Passport/ Aadhar Card etc."
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of Residence Driver’s License/Voter Id/Passport / Aadhar Card / Electricity Bill/Telephone Bill etc."
+    },
+    {
+      "id": "admission",
+      "labels": {
+        "en": "Admission / offer letter",
+        "hi": "प्रवेश / ऑफ़र पत्र",
+        "kn": "ಪ್ರವೇಶ / ಆಫರ್ ಪತ್ರ"
+      },
+      "condition": "all",
+      "evidence": "Proof of admission to the course."
+    },
+    {
+      "id": "expenses",
+      "labels": {
+        "en": "Course fee / study-expense schedule",
+        "hi": "पाठ्यक्रम शुल्क / पढ़ाई खर्च का विवरण",
+        "kn": "ಪಠ್ಯಕ್ರಮ ಶುಲ್ಕ / ಶಿಕ್ಷಣ ವೆಚ್ಚದ ವಿವರ"
+      },
+      "condition": "all",
+      "evidence": "Schedule of expenses for the course."
+    },
+    {
+      "id": "academic",
+      "labels": {
+        "en": "Academic records / qualifying marksheets",
+        "hi": "शैक्षणिक रिकॉर्ड / योग्यता अंकपत्र",
+        "kn": "ಶೈಕ್ಷಣಿಕ ದಾಖಲೆಗಳು / ಅರ್ಹತಾ ಅಂಕಪಟ್ಟಿಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Mark sheet of last qualifying examination."
+    },
+    {
+      "id": "co_income",
+      "labels": {
+        "en": "Co-applicant / guarantor income proof",
+        "hi": "सह-आवेदक / गारंटर का आय प्रमाण",
+        "kn": "ಸಹ ಅರ್ಜಿದಾರ / ಖಾತರಿದಾರರ ಆದಾಯ ದಾಖಲೆ"
+      },
+      "condition": "if_applicable",
+      "evidence": "Income Proof for Co-applicant/guarantor (if any)."
+    }
+  ],
+  "source": {
+    "url": "https://www.canarabank.bank.in/iba-model-education-loan-scheme",
+    "retrieved_at_utc": "2026-11-17T06:38:45.704283+00:00",
+    "source_file": "data/raw/multi_category/monthly_017758726bdeb611_20261117T063845Z.html",
+    "sha256": "3c42b7b62a31444cd76eaf0c22b83dc6aed28c8bbeff858a7ef7948725d063f9"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.240704+00:00"
+}

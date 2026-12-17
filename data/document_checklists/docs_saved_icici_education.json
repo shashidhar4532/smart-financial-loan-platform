@@ -1,0 +1,60 @@
+{
+  "id": "docs_saved_icici_education",
+  "category": "education",
+  "lender": "ICICI Bank",
+  "product_ids": [
+    "icici_education"
+  ],
+  "scope": "education",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "kyc",
+      "labels": {
+        "en": "Applicant and co-applicant KYC documents, as applicable",
+        "hi": "आवेदक और सह-आवेदक के KYC दस्तावेज़, जहाँ लागू हों",
+        "kn": "ಅರ್ಜಿದಾರ ಮತ್ತು ಸಹ ಅರ್ಜಿದಾರರ KYC ದಾಖಲೆಗಳು, ಅನ್ವಯಿಸಿದಂತೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of Identity or Proof of Current Address (Any one)"
+    },
+    {
+      "id": "academic",
+      "labels": {
+        "en": "Academic records / qualifying marksheets",
+        "hi": "शैक्षणिक रिकॉर्ड / योग्यता अंकपत्र",
+        "kn": "ಶೈಕ್ಷಣಿಕ ದಾಖಲೆಗಳು / ಅರ್ಹತಾ ಅಂಕಪಟ್ಟಿಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Academic Documents: Marksheets, Degree Certificate(s), Entrance Scores"
+    },
+    {
+      "id": "admission",
+      "labels": {
+        "en": "Admission / offer letter",
+        "hi": "प्रवेश / ऑफ़र पत्र",
+        "kn": "ಪ್ರವೇಶ / ಆಫರ್ ಪತ್ರ"
+      },
+      "condition": "all",
+      "evidence": "Admission Proof: Acceptance Letter, Confirmation of Acceptance, I20 (for USA)"
+    },
+    {
+      "id": "co_financials_general",
+      "labels": {
+        "en": "Co-applicant income evidence: salary slip and bank statement, or ITR, GST and bank statement for self-employed",
+        "hi": "सह-आवेदक की आय: वेतन पर्ची और बैंक विवरण; स्वरोजगार में ITR, GST और बैंक विवरण",
+        "kn": "ಸಹ ಅರ್ಜಿದಾರರ ಆದಾಯ: ವೇತನ ಚೀಟಿ ಮತ್ತು ಬ್ಯಾಂಕ್ ವಿವರ; ಸ್ವಯಂ ಉದ್ಯೋಗಿಗಳಿಗೆ ITR, GST ಮತ್ತು ಬ್ಯಾಂಕ್ ವಿವರ"
+      },
+      "condition": "all",
+      "evidence": "Financial documents For Salaried (Salary slip, Bank statement, etc.) For Self-employed (ITR, GST, Bank statement, etc.)"
+    }
+  ],
+  "source": {
+    "url": "https://www.icici.bank.in/personal-banking/loans/education-loan",
+    "retrieved_at_utc": "2026-11-17T06:38:46.655824+00:00",
+    "source_file": "data/raw/multi_category/monthly_980d7f5b0c5d3df2_20261117T063846Z.html",
+    "sha256": "9ae0ac5f95c81ea08fcab0aba394436712f2285250ea3c0d6779bc81d775a1f5"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.405260+00:00"
+}

@@ -1,0 +1,184 @@
+{
+  "schema_version": "approval-research-v1",
+  "model_id": "loanapp-logistic-sigmoid-v1",
+  "trained_at_utc": "2026-11-16T19:55:05.504556+00:00",
+  "status": "experimental",
+  "market": "US_historical_Boston",
+  "category": "home",
+  "currency": "USD",
+  "features": [
+    "loan_to_annual_income",
+    "loan_to_price",
+    "term_months",
+    "self_employed",
+    "bankruptcy_record",
+    "credit_history_clean"
+  ],
+  "scaler_mean": [
+    2.067195297893353,
+    0.7691229316524718,
+    341.06980656013457,
+    0.12699747687132043,
+    0.06812447434819176,
+    0.8418839360807401
+  ],
+  "scaler_scale": [
+    1.4970082494029935,
+    0.1773944641518172,
+    64.47703319765102,
+    0.33297014541793213,
+    0.2519593823277361,
+    0.36484979683417723
+  ],
+  "coefficients": [
+    -0.04581214495609037,
+    -0.42359389376017986,
+    -0.06584195352065617,
+    -0.13214857869967883,
+    -0.23710300247369467,
+    0.5232765281021355
+  ],
+  "intercept": 2.2502863582793506,
+  "calibration_coefficient": 1.391388902001935,
+  "calibration_intercept": -0.521394582328255,
+  "feature_ranges": {
+    "loan_to_annual_income": [
+      0.09009009009009009,
+      45.25
+    ],
+    "loan_to_price": [
+      0.08771929824561403,
+      1.8333333333333333
+    ],
+    "term_months": [
+      6.0,
+      480.0
+    ],
+    "self_employed": [
+      0.0,
+      1.0
+    ],
+    "bankruptcy_record": [
+      0.0,
+      1.0
+    ],
+    "credit_history_clean": [
+      0.0,
+      1.0
+    ]
+  },
+  "limitations": [
+    "Historical US mortgage sample; not valid for Indian banks or other loan categories.",
+    "No external, temporal or lender-specific validation.",
+    "Historical lending outcomes may reflect discrimination; excluding protected features does not establish fairness.",
+    "Public teaching sample and complete-case filtering may not represent applicants today.",
+    "Predicts an observed approval label, not disbursement, repayment or a lender commitment."
+  ],
+  "evaluation": {
+    "source": {
+      "url": "https://raw.githubusercontent.com/justinmshea/wooldridge/master/data/loanapp.RData",
+      "retrieved_at_utc": "2026-11-16T19:50:34.041533+00:00",
+      "sha256": "c4fda6949571ca3a699655fb2dc84749a4835df90b7c1de6c16a3034f4ec2960",
+      "file": "loanapp.RData"
+    },
+    "documentation_url": "https://justinmshea.github.io/wooldridge/reference/loanapp.html",
+    "original_rows": 1989,
+    "used_rows": 1981,
+    "excluded_rows": 8,
+    "split": {
+      "training": 1189,
+      "calibration": 396,
+      "test": 396,
+      "method": "60/20/20 grouped random split; identical feature vectors cannot cross splits; seeds 42/43"
+    },
+    "label_counts": {
+      "1": 1743,
+      "0": 238
+    },
+    "heldout": {
+      "roc_auc": 0.6897976878612716,
+      "brier_score": 0.101974554145866,
+      "log_loss": 0.35648985721146503,
+      "accuracy": 0.8838383838383839,
+      "balanced_accuracy": 0.565664739884393,
+      "confusion_matrix": [
+        [
+          7,
+          43
+        ],
+        [
+          3,
+          343
+        ]
+      ]
+    },
+    "baseline": {
+      "roc_auc": 0.5,
+      "brier_score": 0.11036708634643448,
+      "log_loss": 0.379438376889598,
+      "accuracy": 0.8737373737373737,
+      "balanced_accuracy": 0.5,
+      "confusion_matrix": [
+        [
+          0,
+          50
+        ],
+        [
+          0,
+          346
+        ]
+      ]
+    },
+    "uncalibrated_brier_score": 0.10049084350283535,
+    "calibration_bins": [
+      {
+        "lower": 0.2,
+        "count": 5,
+        "mean_prediction": 0.26532465589207666,
+        "observed_approval": 0.2
+      },
+      {
+        "lower": 0.3,
+        "count": 3,
+        "mean_prediction": 0.3361801335218031,
+        "observed_approval": 0.6666666666666666
+      },
+      {
+        "lower": 0.4,
+        "count": 2,
+        "mean_prediction": 0.42094290700324766,
+        "observed_approval": 0.0
+      },
+      {
+        "lower": 0.5,
+        "count": 1,
+        "mean_prediction": 0.5835052375088665,
+        "observed_approval": 0.0
+      },
+      {
+        "lower": 0.6,
+        "count": 20,
+        "mean_prediction": 0.6424863055653218,
+        "observed_approval": 0.85
+      },
+      {
+        "lower": 0.7,
+        "count": 24,
+        "mean_prediction": 0.7486213191159606,
+        "observed_approval": 0.7916666666666666
+      },
+      {
+        "lower": 0.8,
+        "count": 21,
+        "mean_prediction": 0.844022463496257,
+        "observed_approval": 0.7142857142857143
+      },
+      {
+        "lower": 0.9,
+        "count": 320,
+        "mean_prediction": 0.9500946230025706,
+        "observed_approval": 0.9125
+      }
+    ]
+  }
+}

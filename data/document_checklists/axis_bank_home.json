@@ -1,0 +1,70 @@
+{
+  "id": "axis_bank_home",
+  "category": "home",
+  "lender": "Axis Bank",
+  "product_ids": [
+    "axis_bank_home"
+  ],
+  "scope": "home_purpose",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of Identity Proof of Address"
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of Address Proof of Income"
+    },
+    {
+      "id": "income",
+      "labels": {
+        "en": "Income proof",
+        "hi": "आय प्रमाण",
+        "kn": "ಆದಾಯದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of Income Property Documents"
+    },
+    {
+      "id": "property",
+      "labels": {
+        "en": "Property-related documents",
+        "hi": "संपत्ति संबंधी दस्तावेज़",
+        "kn": "ಆಸ್ತಿಗೆ ಸಂಬಂಧಿಸಿದ ದಾಖಲೆಗಳು"
+      },
+      "condition": "property_purpose",
+      "evidence": "Property Documents Employment Details"
+    },
+    {
+      "id": "employment",
+      "labels": {
+        "en": "Employer ID / service or employment evidence",
+        "hi": "नियोक्ता पहचान / सेवा या रोजगार प्रमाण",
+        "kn": "ಉದ್ಯೋಗದಾತರ ಗುರುತು / ಸೇವೆ ಅಥವಾ ಉದ್ಯೋಗದ ದಾಖಲೆ"
+      },
+      "condition": "if_applicable",
+      "evidence": "Employment Details Notes"
+    }
+  ],
+  "source": {
+    "url": "https://www.axis.bank.in/loans/home-loan",
+    "retrieved_at_utc": "2026-11-17T06:39:00.535227+00:00",
+    "source_file": "data/raw/multi_category/monthly_226fe21e3305007b_20261117T063900Z.html",
+    "sha256": "1a5df06fb2aed715457cb54e868cbc49f0cf9c8b16b637eccfeef89319523186"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.261709+00:00"
+}

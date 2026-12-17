@@ -1,0 +1,76 @@
+{
+  "schema_version": "category-v1",
+  "id": "sbi_yono_home",
+  "category": "home",
+  "lender": "State Bank of India",
+  "product_name": "SBI YONO Home Loan",
+  "repayment_type": "emi",
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 360
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 18,
+      "label": "Age",
+      "source_index": 0,
+      "evidence": "Min Age : 18 years"
+    },
+    {
+      "field": "age",
+      "operator": "max",
+      "value": 70,
+      "label": "Age",
+      "source_index": 0,
+      "evidence": "Max. Age : 70 years"
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 360,
+      "label": "Loan Tenure",
+      "source_index": 0,
+      "evidence": "Loan Tenure: up to 30 years"
+    },
+    {
+      "field": "resident_indian",
+      "operator": "equals",
+      "value": true,
+      "label": "Resident Indian",
+      "source_index": 0,
+      "evidence": "Resident Status: For Resident Indian only"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://sbi.bank.in/web/yono/home-loan",
+      "final_url": "https://sbi.bank.in/web/yono/home-loan",
+      "retrieved_at_utc": "2026-11-16T16:55:36.362367+00:00",
+      "verification_status": "published_facts_checked",
+      "source_file": "data/raw/categories/sbi_yono_home_20261116T165536.html",
+      "sha256": "fd3b576f2e2ce1cdedd29d1c8b85a19dddbb78a7c4e86cf6f1f369d3ea01e115"
+    }
+  ],
+  "notes": [
+    "Property title, valuation, repayment capacity and final age-at-maturity applicability require lender confirmation.",
+    "No numeric interest rate or unconditional amount limit was established from this product page."
+  ]
+}

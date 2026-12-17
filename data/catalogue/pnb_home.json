@@ -1,0 +1,64 @@
+{
+  "schema_version": "category-v1",
+  "id": "pnb_home",
+  "category": "home",
+  "lender": "Punjab National Bank",
+  "product_name": "PNB Housing Loan for Public (purchase/construction)",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://www.pnb.bank.in/housingloanforpublic.html",
+      "final_url": "https://www.pnb.bank.in/housingloanforpublic.html",
+      "retrieved_at_utc": "2026-11-17T06:39:11.550918+00:00",
+      "source_file": "data/raw/multi_category/monthly_0a33d4d1b210a477_20261117T063911Z.html",
+      "sha256": "1a44352043a749b8b8b3a6d49381b2f0ed308ab2e96ca7bf01110735f0a91f0b",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown",
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 360,
+      "status": "partially_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null,
+      "status": "not_collected",
+      "missing_reason": "Not yet established from the reviewed official sources; confirm with lender."
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 360.0,
+      "source_index": 0,
+      "evidence": "Loan for Others: Max. 30 years inclusive of moratorium period",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Purchase/construction scope only. Repairs/renovation have a separate 15-year maximum and are not included.",
+    "Property purpose, age, income, margin, security and any moratorium require lender assessment; 30 years includes moratorium."
+  ],
+  "documents": {}
+}

@@ -1,0 +1,34 @@
+digraph G {
+      graph [bgcolor="white",pad=.35,nodesep=.4,ranksep=.65,fontname="Arial",fontsize=19,compound=true];
+      node [shape=box,style="rounded,filled",fillcolor="#EDF3FC",color="#486C96",penwidth=1.3,fontname="Arial",fontsize=17,margin=".19,.14"];
+      edge [color="#486C96",fontcolor="#34475F",fontname="Arial",fontsize=13,arrowsize=.8];
+      rankdir=TB;
+      
+  subgraph cluster_client {label="MOBILE";
+    screens [label="Screens and Router\nForms | Compare | Details"];
+    chat [label="Chat and voice UI\nCanonical profile answers"];
+    client [label="API client\nTimeouts | Retry | Demo endpoint"];
+    screens -> client;chat -> client;
+  }
+  subgraph cluster_server {label="EXPRESS";
+    validate [label="Request schemas\nREST route handlers"];
+    active [label="Active catalogue provider\nLocal or MongoDB"];
+    assistant [label="Chat orchestration\nShared profile contract"];
+    validate -> active [label="product comparison"];
+    validate -> assistant [label="chat"];
+  }
+  subgraph cluster_py {label="PYTHON";
+    service [label="FastAPI service adapter"];
+    fields [label="Category fields\nand rule evaluators"];
+    ranking [label="Financial calculations\nand ranking"];
+    documents [label="Document checklist resolver"];
+    research [label="Approval inference\nSeparate feature contract",fillcolor="#E9F6F4"];
+    service -> fields; service -> ranking;service -> documents;service -> research;
+  }
+  client -> validate [label="JSON requests"];
+  validate -> service [label="financial / document / model calls"];
+  assistant -> service [label="same evaluation logic"];
+  records [label="Reviewed records and evidence",shape=cylinder];
+  records -> fields;records -> documents;records -> active;
+
+    }

@@ -1,0 +1,56 @@
+{
+  "schema_version": "category-v1",
+  "id": "union_home",
+  "category": "home",
+  "lender": "Union Bank of India",
+  "product_name": "Union Home",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://www.unionbankofindia.bank.in/en/details/union-home",
+      "final_url": "https://www.unionbankofindia.bank.in/en/details/union-home",
+      "retrieved_at_utc": "2026-11-16T18:34:11.577809+00:00",
+      "source_file": "data/raw/multi_category/union_home_20261116T183411Z.html",
+      "sha256": "cd54bacee8360664cf90ba78522d56286d76dc404e7cc72ff96cae3c8f8b77cf",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": null
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "confirmation",
+      "value": null,
+      "source_index": 0,
+      "evidence": "Other important factors include your age, co-applicants' income, margin offered by you",
+      "label": "Borrower eligibility",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Official page confirms the product, but numeric age, amount and tenure boundaries were not established from its accessible text. Screening is limited to unresolved lender conditions.",
+    "Income, repayment capacity, occupation, credit history, property title and margin require assessment. No calculator range is treated as an offer."
+  ],
+  "documents": {}
+}

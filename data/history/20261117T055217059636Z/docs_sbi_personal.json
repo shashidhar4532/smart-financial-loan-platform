@@ -1,0 +1,69 @@
+{
+  "id": "docs_sbi_personal",
+  "category": "personal",
+  "lender": "State Bank of India",
+  "product_ids": [
+    "state_bank_of_india"
+  ],
+  "scope": "salaried_personal",
+  "caveat": null,
+  "items": [
+    {
+      "id": "pan",
+      "labels": {
+        "en": "PAN card",
+        "hi": "पैन कार्ड",
+        "kn": "ಪ್ಯಾನ್ ಕಾರ್ಡ್"
+      },
+      "condition": "all",
+      "evidence": "Permanent Account Number (PAN)"
+    },
+    {
+      "id": "salary6",
+      "labels": {
+        "en": "Last 6 months’ salary slips",
+        "hi": "पिछले 6 महीनों की वेतन पर्चियाँ",
+        "kn": "ಕಳೆದ 6 ತಿಂಗಳ ವೇತನ ಚೀಟಿಗಳು"
+      },
+      "condition": "salaried",
+      "evidence": "6 months’ Salary Slips"
+    },
+    {
+      "id": "employment",
+      "labels": {
+        "en": "Employer ID / service or employment evidence",
+        "hi": "नियोक्ता पहचान / सेवा या रोजगार प्रमाण",
+        "kn": "ಉದ್ಯೋಗದಾತರ ಗುರುತು / ಸೇವೆ ಅಥವಾ ಉದ್ಯೋಗದ ದಾಖಲೆ"
+      },
+      "condition": "salaried",
+      "evidence": "Documentary evidence for ascertaining the employment details viz. Identity Card issued by Employer/ Service Certificate/ Contract Letter/ Canteen ID"
+    },
+    {
+      "id": "itr_form16",
+      "labels": {
+        "en": "Latest ITR / Form 16, where applicable",
+        "hi": "नवीनतम आयकर रिटर्न / फॉर्म 16, जहाँ लागू हो",
+        "kn": "ಇತ್ತೀಚಿನ ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್ / ಫಾರ್ಮ್ 16, ಅನ್ವಯಿಸಿದರೆ"
+      },
+      "condition": "if_applicable",
+      "evidence": "Latest ITR/ Form 16, if applicable."
+    },
+    {
+      "id": "salary_bank6",
+      "labels": {
+        "en": "Salary-account statement for 6 months",
+        "hi": "6 महीनों का वेतन खाते का विवरण",
+        "kn": "6 ತಿಂಗಳ ವೇತನ ಖಾತೆಯ ವಿವರ"
+      },
+      "condition": "salaried",
+      "evidence": "6 months’ Salary Account Statement"
+    }
+  ],
+  "source": {
+    "url": "https://sbi.co.in/web/personal-banking/loans/personal-loans/sbi-personal-loan",
+    "retrieved_at_utc": "2026-11-17T05:46:31.659686+00:00",
+    "source_file": "data/raw/multi_category/docs_sbi_personal_20261117T054631Z.html",
+    "sha256": "aae443450aacd6ef5f75d05b9f4f99f457c37484918557b51b030db778712d0f"
+  },
+  "reviewed_at_utc": "2026-11-17T05:48:34.539033+00:00"
+}

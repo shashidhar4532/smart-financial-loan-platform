@@ -1,0 +1,135 @@
+{
+  "original_rows": 45000,
+  "used_rows": 44993,
+  "excluded_rows": 7,
+  "original_missing": 0,
+  "original_duplicates": 0,
+  "labels": {
+    "0": 34993,
+    "1": 10000
+  },
+  "split": {
+    "training": 26995,
+    "calibration": 8999,
+    "test": 8999,
+    "method": "Grouped 60/20/20 random split; identical feature profiles stay in one partition; seeds 42/43"
+  },
+  "heldout": {
+    "roc_auc": 0.9335574162418262,
+    "brier_score": 0.08507067761113814,
+    "log_loss": 0.2541955066223791,
+    "balanced_accuracy": 0.7944185234108053,
+    "confusion_matrix": [
+      [
+        6564,
+        486
+      ],
+      [
+        667,
+        1282
+      ]
+    ]
+  },
+  "baseline": {
+    "roc_auc": 0.5,
+    "brier_score": 0.16972007362999597,
+    "log_loss": 0.5226816611070071,
+    "balanced_accuracy": 0.5,
+    "confusion_matrix": [
+      [
+        7050,
+        0
+      ],
+      [
+        1949,
+        0
+      ]
+    ]
+  },
+  "group_overlap": false,
+  "default_flag_outcomes": {
+    "0": {
+      "false": 12137,
+      "true": 22856
+    },
+    "1": {
+      "false": 10000,
+      "true": 0
+    }
+  },
+  "raw_credit_score_means": {
+    "0": 632.8149142857143,
+    "1": 631.8872
+  },
+  "excluded_inputs": [
+    "age",
+    "gender",
+    "education",
+    "customer_id",
+    "interest_rate",
+    "provided debt/payment/loan ratios"
+  ],
+  "source_license": "Apache 2.0",
+  "calibration_bins": [
+    {
+      "lower": 0.0,
+      "count": 5007,
+      "mean_probability": 0.005185774169464725,
+      "observed_approval": 0.006990213700818854
+    },
+    {
+      "lower": 0.1,
+      "count": 628,
+      "mean_probability": 0.15060460224510033,
+      "observed_approval": 0.18789808917197454
+    },
+    {
+      "lower": 0.2,
+      "count": 599,
+      "mean_probability": 0.2469201996099425,
+      "observed_approval": 0.24874791318864775
+    },
+    {
+      "lower": 0.3,
+      "count": 532,
+      "mean_probability": 0.34996668384372426,
+      "observed_approval": 0.33646616541353386
+    },
+    {
+      "lower": 0.4,
+      "count": 465,
+      "mean_probability": 0.44846548377014306,
+      "observed_approval": 0.4
+    },
+    {
+      "lower": 0.5,
+      "count": 397,
+      "mean_probability": 0.5505668532406318,
+      "observed_approval": 0.4634760705289673
+    },
+    {
+      "lower": 0.6,
+      "count": 361,
+      "mean_probability": 0.6492061740498228,
+      "observed_approval": 0.628808864265928
+    },
+    {
+      "lower": 0.7,
+      "count": 348,
+      "mean_probability": 0.7481435163946222,
+      "observed_approval": 0.735632183908046
+    },
+    {
+      "lower": 0.8,
+      "count": 330,
+      "mean_probability": 0.8526425262518798,
+      "observed_approval": 0.8818181818181818
+    },
+    {
+      "lower": 0.9,
+      "count": 332,
+      "mean_probability": 0.9437980975974345,
+      "observed_approval": 0.9759036144578314
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "docs_saved_rbl_personal",
+  "category": "personal",
+  "lender": "RBL Bank",
+  "product_ids": [
+    "rbl_personal"
+  ],
+  "scope": "personal",
+  "caveat": "existing_customer",
+  "caveat_evidence": "No KYC Documents required No salary slip or bank statement required",
+  "items": [
+    {
+      "id": "application",
+      "labels": {
+        "en": "Completed application and photographs",
+        "hi": "भरा हुआ आवेदन और फ़ोटो",
+        "kn": "ಪೂರ್ಣ ಅರ್ಜಿ ಮತ್ತು ಛಾಯಾಚಿತ್ರಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Application Form duly signed with coloured photograph of the applicant."
+    }
+  ],
+  "source": {
+    "url": "https://www.rbl.bank.in/personal-banking/loans/personal-loan",
+    "retrieved_at_utc": "2026-11-17T06:41:47.900148+00:00",
+    "source_file": "data/raw/multi_category/monthly_74d449fde3f51465_20261117T064147Z.html",
+    "sha256": "3fd6748c9ad59be4ab7f58b55cf564cd2eea7f8589ddfc18a341744aa1499a56"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.394234+00:00"
+}

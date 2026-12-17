@@ -1,0 +1,89 @@
+{
+  "id": "indian_education",
+  "category": "education",
+  "lender": "Indian Bank",
+  "product_ids": [
+    "indian_education"
+  ],
+  "scope": "education",
+  "caveat": null,
+  "items": [
+    {
+      "id": "identity",
+      "labels": {
+        "en": "One accepted identity proof",
+        "hi": "एक स्वीकार्य पहचान प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ಗುರುತಿನ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of identity and address as per KYC norms."
+    },
+    {
+      "id": "address",
+      "labels": {
+        "en": "One accepted address proof",
+        "hi": "एक स्वीकार्य पता प्रमाण",
+        "kn": "ಒಂದು ಸ್ವೀಕಾರಾರ್ಹ ವಿಳಾಸದ ದಾಖಲೆ"
+      },
+      "condition": "all",
+      "evidence": "Proof of identity and address as per KYC norms."
+    },
+    {
+      "id": "academic",
+      "labels": {
+        "en": "Academic records / qualifying marksheets",
+        "hi": "शैक्षणिक रिकॉर्ड / योग्यता अंकपत्र",
+        "kn": "ಶೈಕ್ಷಣಿಕ ದಾಖಲೆಗಳು / ಅರ್ಹತಾ ಅಂಕಪಟ್ಟಿಗಳು"
+      },
+      "condition": "all",
+      "evidence": "Proof of academic records."
+    },
+    {
+      "id": "admission",
+      "labels": {
+        "en": "Admission / offer letter",
+        "hi": "प्रवेश / ऑफ़र पत्र",
+        "kn": "ಪ್ರವೇಶ / ಆಫರ್ ಪತ್ರ"
+      },
+      "condition": "all",
+      "evidence": "Proof of admission offer letter or admission letter from the institution."
+    },
+    {
+      "id": "expenses",
+      "labels": {
+        "en": "Course fee / study-expense schedule",
+        "hi": "पाठ्यक्रम शुल्क / पढ़ाई खर्च का विवरण",
+        "kn": "ಪಠ್ಯಕ್ರಮ ಶುಲ್ಕ / ಶಿಕ್ಷಣ ವೆಚ್ಚದ ವಿವರ"
+      },
+      "condition": "all",
+      "evidence": "Statement of cost of study/ schedule of expenses."
+    },
+    {
+      "id": "passport",
+      "labels": {
+        "en": "Passport for overseas studies",
+        "hi": "विदेश में पढ़ाई के लिए पासपोर्ट",
+        "kn": "ವಿದೇಶದ ಶಿಕ್ಷಣಕ್ಕಾಗಿ ಪಾಸ್‌ಪೋರ್ಟ್"
+      },
+      "condition": "overseas",
+      "evidence": "Passport to be mandatorily submitted in case of Studies Abroad."
+    },
+    {
+      "id": "pan",
+      "labels": {
+        "en": "PAN card",
+        "hi": "पैन कार्ड",
+        "kn": "ಪ್ಯಾನ್ ಕಾರ್ಡ್"
+      },
+      "condition": "all",
+      "evidence": "Permanent Account Number (PAN) is a mandatory document and to be submitted along-with application or before 1 st disbursement."
+    }
+  ],
+  "source": {
+    "url": "https://indianbank.bank.in/en/ib-education-loan-iba",
+    "retrieved_at_utc": "2026-11-16T18:34:37.502107+00:00",
+    "source_file": "data/raw/multi_category/indian_education_20261116T183437Z.html",
+    "sha256": "d8d60101400ec1fd23ee004df48cd704617a1941874c17b09e7fe1ae5ec61ce8"
+  },
+  "reviewed_at_utc": "2026-11-17T05:48:34.562112+00:00"
+}

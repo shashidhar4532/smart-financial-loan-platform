@@ -1,0 +1,66 @@
+{
+  "schema_version": "category-v1",
+  "id": "canara_home",
+  "category": "home",
+  "lender": "Canara Bank",
+  "product_name": "Canara Housing Loan",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://www.canarabank.bank.in/pages/housing-loan",
+      "final_url": "https://www.canarabank.bank.in/pages/housing-loan",
+      "retrieved_at_utc": "2026-11-16T18:34:03.192722+00:00",
+      "source_file": "data/raw/multi_category/canara_home_20261116T183403Z.html",
+      "sha256": "eac956e467be6fc2ea68235a792936ac5bbf442863bfca05f9ab047bc347aea6",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 360
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 360.0,
+      "source_index": 0,
+      "evidence": "Repayment Tenure Upto 30 years",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "age",
+      "operator": "confirmation",
+      "value": null,
+      "source_index": 0,
+      "evidence": "Entry age of the borrower shall be less than 60 years for availing the loan & shall be able to clear the liability before attaining 75 years of age. If the entry age of the main borrower is 60 years & above, the loan shall be availed jointly with earning spouse/earning legal heirs only",
+      "label": "Age and joint-borrower conditions",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Age 60 and above requires an earning spouse or legal heir as joint borrower. Liability must be cleared before age 75; strict age endpoints and joint income require confirmation.",
+    "Service history, ITR evidence, property purpose, margin and valuation require assessment. The stated 30-year ceiling does not guarantee every property purpose has that tenure."
+  ],
+  "documents": {}
+}

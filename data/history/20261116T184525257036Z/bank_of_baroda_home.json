@@ -1,0 +1,77 @@
+{
+  "schema_version": "category-v1",
+  "id": "bank_of_baroda_home",
+  "category": "home",
+  "lender": "Bank of Baroda",
+  "product_name": "Baroda Home Loan",
+  "repayment_type": "emi",
+  "sources": [
+    {
+      "url": "https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan",
+      "final_url": "https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan",
+      "retrieved_at_utc": "2026-11-16T18:25:05.385870+00:00",
+      "source_file": "data/raw/multi_category/bank_of_baroda_home_20261116T182505Z.html",
+      "sha256": "b85e9c73581d7b1d334419cedda25930a63072205652ac66c9fa448beab401c7",
+      "fetch_method": "public_html",
+      "verification_status": "published_facts_checked"
+    }
+  ],
+  "product": {
+    "loan_amount": {
+      "min": null,
+      "max": null
+    },
+    "interest_rate": {
+      "starting_rate": null,
+      "maximum_rate": null,
+      "rate_type": "unknown"
+    },
+    "tenure": {
+      "min_months": null,
+      "max_months": 360
+    },
+    "processing_fee": {
+      "percentage": null,
+      "fixed_amount": null,
+      "maximum_amount": null
+    }
+  },
+  "rules": [
+    {
+      "field": "age",
+      "operator": "min",
+      "value": 21.0,
+      "source_index": 0,
+      "evidence": "Minimum Age: Applicant:- 21 Years",
+      "label": "Age",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "loan_tenure_months",
+      "operator": "max",
+      "value": 360.0,
+      "source_index": 0,
+      "evidence": "Loan Tenure: up to 30 years",
+      "label": "Loan Tenure",
+      "employment_types": null,
+      "exhaustive": false
+    },
+    {
+      "field": "age",
+      "operator": "confirmation",
+      "value": null,
+      "source_index": 0,
+      "evidence": "Maximum Age: 70 years",
+      "label": "Maximum age applicability",
+      "employment_types": null,
+      "exhaustive": false
+    }
+  ],
+  "notes": [
+    "Record is for the primary applicant; the co-applicant minimum is 18.",
+    "Maximum amount varies by city. Employment history, income deductions, property and maximum-age applicability require assessment.",
+    "Published fixed-rate cells contain 0.00% and fee percentages appear malformed; neither is interpreted as a free loan or a reliable fee. Construction moratorium and agricultural repayment variants require separate calculations."
+  ],
+  "documents": {}
+}

@@ -1,0 +1,80 @@
+{
+  "id": "docs_saved_indian_bank_salary",
+  "category": "personal",
+  "lender": "Indian Bank",
+  "product_ids": [
+    "indian_bank_salary"
+  ],
+  "scope": "personal",
+  "caveat": null,
+  "caveat_evidence": null,
+  "items": [
+    {
+      "id": "salary_or_form16",
+      "labels": {
+        "en": "Employer-attested six months’ salary slips or latest Form 16",
+        "hi": "नियोक्ता द्वारा सत्यापित 6 महीनों की वेतन पर्चियाँ या नवीनतम फॉर्म 16",
+        "kn": "ಉದ್ಯೋಗದಾತರು ದೃಢೀಕರಿಸಿದ 6 ತಿಂಗಳ ವೇತನ ಚೀಟಿಗಳು ಅಥವಾ ಇತ್ತೀಚಿನ ಫಾರ್ಮ್ 16"
+      },
+      "condition": "salaried",
+      "evidence": "Proof of income (last six months’ Salary Slips showing all deductions or latest Form 16) duly attested by the employer"
+    },
+    {
+      "id": "employment",
+      "labels": {
+        "en": "Employer ID / service or employment evidence",
+        "hi": "नियोक्ता पहचान / सेवा या रोजगार प्रमाण",
+        "kn": "ಉದ್ಯೋಗದಾತರ ಗುರುತು / ಸೇವೆ ಅಥವಾ ಉದ್ಯೋಗದ ದಾಖಲೆ"
+      },
+      "condition": "salaried",
+      "evidence": "Proof of employment (copy of the employment order"
+    },
+    {
+      "id": "itr_form16",
+      "labels": {
+        "en": "Latest ITR / Form 16, where applicable",
+        "hi": "नवीनतम आयकर रिटर्न / फॉर्म 16, जहाँ लागू हो",
+        "kn": "ಇತ್ತೀಚಿನ ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್ / ಫಾರ್ಮ್ 16, ಅನ್ವಯಿಸಿದರೆ"
+      },
+      "condition": "salaried",
+      "evidence": "Form 16 / ITR"
+    },
+    {
+      "id": "pan",
+      "labels": {
+        "en": "PAN card",
+        "hi": "पैन कार्ड",
+        "kn": "ಪ್ಯಾನ್ ಕಾರ್ಡ್"
+      },
+      "condition": "all",
+      "evidence": "PAN Card (mandatory)"
+    },
+    {
+      "id": "kyc",
+      "labels": {
+        "en": "Applicant and co-applicant KYC documents, as applicable",
+        "hi": "आवेदक और सह-आवेदक के KYC दस्तावेज़, जहाँ लागू हों",
+        "kn": "ಅರ್ಜಿದಾರ ಮತ್ತು ಸಹ ಅರ್ಜಿದಾರರ KYC ದಾಖಲೆಗಳು, ಅನ್ವಯಿಸಿದಂತೆ"
+      },
+      "condition": "all",
+      "evidence": "KYC documents (like – Passport"
+    },
+    {
+      "id": "mandate",
+      "labels": {
+        "en": "Account debit / ECS / NACH authorisation",
+        "hi": "खाता डेबिट / ECS / NACH अनुमति",
+        "kn": "ಖಾತೆ ಡೆಬಿಟ್ / ECS / NACH ಅನುಮತಿ"
+      },
+      "condition": "all",
+      "evidence": "Authorization to debit SB account / ECS / NACH mandate"
+    }
+  ],
+  "source": {
+    "url": "https://indianbank.bank.in/en/salary-loan-ib-clean-loan-to-salaried-class",
+    "retrieved_at_utc": "2026-11-17T06:41:30.784761+00:00",
+    "source_file": "data/raw/multi_category/monthly_140dffa7f49a10a0_20261117T064130Z.html",
+    "sha256": "552db25cb55ff97d97aa324d103374422d6c5d704dc0b32cf3b53b0632799f54"
+  },
+  "reviewed_at_utc": "2026-11-17T06:44:06.384245+00:00"
+}

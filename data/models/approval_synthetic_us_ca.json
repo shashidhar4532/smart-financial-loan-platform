@@ -1,0 +1,371 @@
+{
+  "schema_version": "synthetic-approval-v1",
+  "dataset_id": "us_ca",
+  "title": "Synthetic US/Canada \u2014 50k",
+  "currency": "USD",
+  "synthetic": true,
+  "model_id": "synthetic-us_ca-logistic-sigmoid-v1",
+  "fields": [
+    {
+      "name": "annual_income",
+      "type": "number",
+      "min": 15000.0,
+      "max": 250000.0
+    },
+    {
+      "name": "loan_amount",
+      "type": "number",
+      "min": 500.0,
+      "max": 100000.0
+    },
+    {
+      "name": "credit_score",
+      "type": "number",
+      "min": 348.0,
+      "max": 850.0
+    },
+    {
+      "name": "employment_years",
+      "type": "number",
+      "min": 0.0,
+      "max": 39.9
+    },
+    {
+      "name": "credit_history_years",
+      "type": "number",
+      "min": 0.0,
+      "max": 30.0
+    },
+    {
+      "name": "savings_assets",
+      "type": "number",
+      "min": 0.0,
+      "max": 300000.0
+    },
+    {
+      "name": "current_debt",
+      "type": "number",
+      "min": 60.0,
+      "max": 163344.0
+    },
+    {
+      "name": "delinquencies",
+      "type": "number",
+      "min": 0.0,
+      "max": 9.0
+    },
+    {
+      "name": "derogatory_marks",
+      "type": "number",
+      "min": 0.0,
+      "max": 4.0
+    },
+    {
+      "name": "previous_defaults",
+      "type": "boolean"
+    },
+    {
+      "name": "loan_purpose",
+      "type": "choice",
+      "options": [
+        "Business",
+        "Debt Consolidation",
+        "Education",
+        "Home Improvement",
+        "Medical",
+        "Personal"
+      ]
+    },
+    {
+      "name": "occupation",
+      "type": "choice",
+      "options": [
+        "Employed",
+        "Self-Employed",
+        "Student"
+      ]
+    },
+    {
+      "name": "product_type",
+      "type": "choice",
+      "options": [
+        "Credit Card",
+        "Line of Credit",
+        "Personal Loan"
+      ]
+    }
+  ],
+  "features": [
+    "annual_income",
+    "loan_amount",
+    "credit_score",
+    "employment_years",
+    "credit_history_years",
+    "savings_assets",
+    "current_debt",
+    "delinquencies",
+    "derogatory_marks",
+    "previous_defaults",
+    "loan_purpose=Business",
+    "loan_purpose=Debt Consolidation",
+    "loan_purpose=Education",
+    "loan_purpose=Home Improvement",
+    "loan_purpose=Medical",
+    "loan_purpose=Personal",
+    "occupation=Employed",
+    "occupation=Self-Employed",
+    "occupation=Student",
+    "product_type=Credit Card",
+    "product_type=Line of Credit",
+    "product_type=Personal Loan",
+    "loan_to_income",
+    "debt_to_income"
+  ],
+  "log_features": [
+    "annual_income",
+    "loan_amount",
+    "savings_assets",
+    "current_debt"
+  ],
+  "derived_ranges": {
+    "loan_to_income": [
+      0.008411393614987574,
+      2.00120599984925
+    ],
+    "debt_to_income": [
+      0.0021636641082287563,
+      0.8
+    ]
+  },
+  "status": "experimental",
+  "trained_at_utc": "2026-11-16T20:19:28.792964+00:00",
+  "mean": [
+    10.64173830289626,
+    9.987196175633775,
+    643.9113,
+    7.462709999999973,
+    8.205426666666687,
+    6.25888526223014,
+    9.193821819639927,
+    0.5560333333333334,
+    0.14703333333333332,
+    0.05333333333333334,
+    0.15056666666666665,
+    0.09916666666666667,
+    0.2011,
+    0.14953333333333332,
+    0.15223333333333333,
+    0.2474,
+    0.6991,
+    0.2036,
+    0.0973,
+    0.4473666666666667,
+    0.20303333333333334,
+    0.3496,
+    0.7020552081693409,
+    0.2862519735859774
+  ],
+  "scale": [
+    0.5895003640177079,
+    1.0545666088312438,
+    64.78450148229871,
+    7.607481128636648,
+    7.223634165106033,
+    2.1261749148090106,
+    0.9180385736530446,
+    0.8470302624790164,
+    0.41305512007734974,
+    0.2246973272847295,
+    0.35762598557083103,
+    0.29888566189910676,
+    0.40082264157607556,
+    0.35661339789136115,
+    0.3592469144689643,
+    0.43150114715945487,
+    0.4586493104758921,
+    0.4026748564288079,
+    0.29636583811226,
+    0.49722201502159047,
+    0.4022571303145209,
+    0.476843622165693,
+    0.4657288543961208,
+    0.16007141478842796
+  ],
+  "coefficients": [
+    -1.4888297638787975,
+    -0.3642700296198645,
+    1.9503664712051583,
+    0.33004886283506146,
+    0.6952063250714041,
+    0.31867722151830113,
+    2.6816321608056626,
+    -0.8895385578754628,
+    -0.56237753719886,
+    -3.154030469195822,
+    -0.41817186824593855,
+    -0.6260761451273292,
+    0.6515584878544093,
+    -0.09646859786249141,
+    -0.05910122723001084,
+    0.3039362564214927,
+    -0.031332313111350374,
+    0.011596962999385438,
+    0.032732309685684635,
+    0.31856281229088046,
+    -0.22891084378335372,
+    -0.1390716395007276,
+    -0.7024137978695548,
+    -3.702940971206626
+  ],
+  "intercept": -0.2058754724523027,
+  "calibration_coefficient": 0.9693376530127032,
+  "calibration_intercept": 0.07725066099448544,
+  "evaluation": {
+    "original_rows": 50000,
+    "used_rows": 50000,
+    "excluded_rows": 0,
+    "original_missing": 0,
+    "original_duplicates": 0,
+    "labels": {
+      "1": 27523,
+      "0": 22477
+    },
+    "split": {
+      "training": 30000,
+      "calibration": 10000,
+      "test": 10000,
+      "method": "Grouped 60/20/20 random split; identical feature profiles stay in one partition; seeds 42/43"
+    },
+    "heldout": {
+      "roc_auc": 0.9516544083257669,
+      "brier_score": 0.08726652112344405,
+      "log_loss": 0.2778005294065749,
+      "balanced_accuracy": 0.8741743858004116,
+      "confusion_matrix": [
+        [
+          3824,
+          675
+        ],
+        [
+          559,
+          4942
+        ]
+      ]
+    },
+    "baseline": {
+      "roc_auc": 0.5,
+      "brier_score": 0.24749512777777777,
+      "log_loss": 0.6881290999722516,
+      "balanced_accuracy": 0.5,
+      "confusion_matrix": [
+        [
+          0,
+          4499
+        ],
+        [
+          0,
+          5501
+        ]
+      ]
+    },
+    "group_overlap": false,
+    "default_flag_outcomes": {
+      "0": {
+        "false": 19803,
+        "true": 2674
+      },
+      "1": {
+        "false": 27523,
+        "true": 0
+      }
+    },
+    "raw_credit_score_means": {
+      "0": 608.0641099790897,
+      "1": 672.647749155252
+    },
+    "excluded_inputs": [
+      "age",
+      "gender",
+      "education",
+      "customer_id",
+      "interest_rate",
+      "provided debt/payment/loan ratios"
+    ],
+    "source_license": "Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)",
+    "calibration_bins": [
+      {
+        "lower": 0.0,
+        "count": 2589,
+        "mean_probability": 0.021430580581952026,
+        "observed_approval": 0.01853997682502897
+      },
+      {
+        "lower": 0.1,
+        "count": 600,
+        "mean_probability": 0.14795599772673967,
+        "observed_approval": 0.14
+      },
+      {
+        "lower": 0.2,
+        "count": 420,
+        "mean_probability": 0.24968451872573966,
+        "observed_approval": 0.26904761904761904
+      },
+      {
+        "lower": 0.3,
+        "count": 388,
+        "mean_probability": 0.3490905010945955,
+        "observed_approval": 0.3943298969072165
+      },
+      {
+        "lower": 0.4,
+        "count": 386,
+        "mean_probability": 0.4496117071714675,
+        "observed_approval": 0.4170984455958549
+      },
+      {
+        "lower": 0.5,
+        "count": 372,
+        "mean_probability": 0.5510485535007464,
+        "observed_approval": 0.5698924731182796
+      },
+      {
+        "lower": 0.6,
+        "count": 416,
+        "mean_probability": 0.6535024508610873,
+        "observed_approval": 0.6322115384615384
+      },
+      {
+        "lower": 0.7,
+        "count": 527,
+        "mean_probability": 0.7519937528094077,
+        "observed_approval": 0.7191650853889943
+      },
+      {
+        "lower": 0.8,
+        "count": 797,
+        "mean_probability": 0.8537699003553563,
+        "observed_approval": 0.8456712672521958
+      },
+      {
+        "lower": 0.9,
+        "count": 3505,
+        "mean_probability": 0.9737224688701946,
+        "observed_approval": 0.974037089871612
+      }
+    ]
+  },
+  "source": {
+    "url": "https://www.kaggle.com/datasets/parthpatel2130/realistic-loan-approval-dataset-us-and-canada",
+    "file": "data/raw/user_datasets/Loan_Approval_US_CA_DATASET.csv",
+    "sha256": "1a71788f41d4b36a85a9b3f1f7f861971f5b30317ff4a22c2d99d34edf6e13d9",
+    "metadata_sha256": "c1e41b6945c8df3f2772c0dd85d89a4ed5bbe27af6f0e07d7a745c563541495f"
+  },
+  "limitations": [
+    "Synthetic generator labels, not real bank outcomes.",
+    "No applicability to Indian lenders, secured home loans, vehicle loans or gold loans.",
+    "Loan purpose is not a distinct bank product type.",
+    "Random synthetic holdouts do not establish external calibration, fairness or real-world approval accuracy.",
+    "Pre-generated synthetic neighbours may cross partitions even though identical feature profiles do not."
+  ]
+}
